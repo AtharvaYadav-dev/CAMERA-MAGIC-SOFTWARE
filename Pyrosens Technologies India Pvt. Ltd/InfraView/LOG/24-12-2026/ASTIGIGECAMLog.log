@@ -1,0 +1,38 @@
+192.168.1.15: Thu Dec 24 11:24:37 2026
+
+SetSystemIP() executed: Thu Dec 24 11:24:37 2026
+
+Bind error, code : 10049 for broadcast between PC IP: 192.168.1.15, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Thu Dec 24 11:24:37 2026
+
+: Thu Dec 24 12:24:45 2026
+
+SetSystemIP() executed: Thu Dec 24 12:24:45 2026
+
+Bind success, code : 0 for broadcast between PC IP: , Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Thu Dec 24 12:24:45 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Thu Dec 24 12:24:48 2026
+
+: Thu Dec 24 12:24:48 2026
+
+SetSystemIP() executed: Thu Dec 24 12:24:48 2026
+
+Bind success, code : 0 for broadcast between PC IP: , Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Thu Dec 24 12:24:48 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Thu Dec 24 12:24:51 2026
+
+: Thu Dec 24 12:24:51 2026
+
+SetSystemIP() executed: Thu Dec 24 12:24:51 2026
+
+Bind success, code : 0 for broadcast between PC IP: , Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Thu Dec 24 12:24:51 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Thu Dec 24 12:24:54 2026
+
+: Thu Dec 24 12:24:54 2026
+
+SetSystemIP() executed: Thu Dec 24 12:24:54 2026
+
+Bind success, code : 0 for broadcast between PC IP: , Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Thu Dec 24 12:24:54 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Thu Dec 24 12:24:57 2026
+

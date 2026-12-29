@@ -1,0 +1,177 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly AOThermalData, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class AOThermalData.AO_CAMERA_PARAMS: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 ID : Public
+    Int32 cameraID : Public
+    Int32 analogSetting : Public
+    Int32 alarmStatus : Public
+    Int32 alarmCondition : Public
+    Int32 alarmThreshold : Public
+    Single emissivity : Public
+Class AOThermalData.AO_CAMERA_DETAILS: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 ID : Public
+    Int32 m_cameraHandle : Public
+    System.String m_ipAddress : Public
+    System.String m_serialNumber : Public
+    System.String m_cameraModel : Public
+    Int32 m_cameraType : Public
+    Int32 m_cameraStatus : Public
+    System.String m_systemIP : Public
+    System.String m_systemMAC : Public
+Class AOThermalData.AO_CAMERA_PROPERTIES: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(Int32, System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 ID : Public
+    Int32 m_cameraID : Public
+    System.String m_cameraName : Public
+    System.String[] m_availableRange : Public
+    Int32 m_selectedTempRange : Public
+    Double m_emissivity : Public
+    Int32 m_temperatureUnit : Public
+    Int32 m_autoNUCEnabled : Public
+    Int32 m_NUCInterval : Public
+    Int32 m_selectedPalette : Public
+    Int32 m_invertPallete : Public
+    Int32 m_autoAdjust : Public
+    Double m_paletteMinTemp : Public
+    Double m_paletteMaxTemp : Public
+    Int32 m_imageFlip : Public
+    Int32 m_imageMirror : Public
+    Int32 m_cameraFPS : Public
+    Int32 m_recordFrame : Public
+    System.String m_ipAddress : Public
+    System.String m_serialNumber : Public
+    Int32 m_showCameraStatus : Public
+    Int32 m_showMaxTemp : Public
+    Int32 m_showMinTemp : Public
+    Int32 m_showVTemp : Public
+    Int32 m_showFPS : Public
+    Int32 m_showOpticalFocus : Public
+    Int32 m_showDigiZoom : Public
+    Int32 m_showFitToDisplay : Public
+    Int32 m_showMirror : Public
+    Int32 m_showFlip : Public
+    Int32 m_showInvertPalette : Public
+    Int32 m_showIsotherm : Public
+    Int32 m_showColorPalette : Public
+    Int32 m_showTempUnit : Public
+    Int32 m_showThermalScale : Public
+    Boolean m_needUpdate : Public
+    AOThermalData.AO_CAMERA_PARAMS m_cameraParameters : Public
+    System.String m_opcTagPrefix : Public
+    System.String m_cameraStatusOPCTag : Public
+    System.String m_imageCaptureOPCTag : Public
+    System.String m_videoCaptureOPCTag : Public
+    System.String m_csvExportOPCTag : Public
+    System.String m_rawCaptureOPCTag : Public
+    System.String m_frameMaxOPCTag : Public
+    System.String m_frameMinOPCTag : Public
+    System.String m_cameraTempOPCTag : Public
+  Methods:
+    getProperitesFromDatabase(Int32, String, String): PrivateScope, Public, HideBySig
+Class AOThermalData.AO_GLOBAL_CAMERA_PROPERTIES: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 id : Public
+    Boolean m_isDataFetched : Public
+    Int32 m_selectedPalette : Public
+    Int32 m_invertPalette : Public
+    Int32 m_temperatureUnit : Public
+    Single m_emissivitty : Public
+    Int32 m_displayThermalScale : Public
+    Int32 m_NUCInterval : Public
+    Int32 m_roiFontSize : Public
+    Int32 status : Public
+Class AOThermalData.AO_ThermalData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single[] temperatureBuffer : Public
+    Byte[] colorBuffer : Public
+    Double frameMinTemperature : Public
+    Double frameMaxTemperature : Public
+    Int32 frameMinTemperatureLocation : Public
+    Int32 frameMaxTemperatureLocation : Public
+    Int32[] histogramBuffer : Public
+    Boolean haveHistogramData : Public
+Class AOThermalData.AO_ROI_PROPERTIES: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 ID : Public
+    System.String m_roiName : Public
+    Single m_emissivity : Public
+    Int32 m_distance : Public
+    Int32 m_showMinTemp : Public
+    Int32 m_showMaxTemp : Public
+    Int32 m_showAvgTemp : Public
+    Int32 m_showHotColdPoint : Public
+    Int32 m_hideROI : Public
+    Int32 m_hideROIName : Public
+    System.String m_boundaryColor : Public
+    System.String m_labelColor : Public
+    System.String m_alarmColor : Public
+    System.String m_chartColor : Public
+    Int32 m_selectedTemperature : Public
+    System.String m_opcTag : Public
+Class AOThermalData.AO_ISOTHERM_SETTINGS: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 condition : Public
+    Single temperature1 : Public
+    Single temperature2 : Public
+    Byte bColor : Public
+    Byte gColor : Public
+    Byte rColor : Public
+Class AOThermalData.AO_ROI_COMPUTED_DATA: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 m_roiListID : Public
+    Single m_roiValue : Public
+    Single m_roiAverage : Public
+    Single m_roiMin : Public
+    Single m_roiMax : Public
+    Int32 m_minTempLocation : Public
+    Int32 m_maxTempLocation : Public
+Class AOThermalData.AO_ROI_LIST_DATA: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.String m_roiName : Public
+    System.String m_userDefName : Public
+    System.String m_description : Public
+    Int32 m_roiListID : Public
+    Int32 m_type : Public
+    Int32 m_startX : Public
+    Int32 m_startY : Public
+    Int32 m_endX : Public
+    Int32 m_endY : Public
+    Int32 m_width : Public
+    Int32 m_height : Public
+    Int32 m_propertyID : Public
+    Single m_emissivity : Public
+    Int32 m_distance : Public
+    Int32 m_showMinTemp : Public
+    Int32 m_showMaxTemp : Public
+    Int32 m_showAvgTemp : Public
+    Int32 m_showHotColdPoint : Public
+    Int32 m_hideROI : Public
+    Int32 m_hideROIName : Public
+    System.String m_boundaryColor : Public
+    System.String m_labelColor : Public
+    System.String m_alarmColor : Public
+    System.String m_chartColor : Public
+    Int32 m_selectedTemperature : Public
+    System.String m_opcTag : Public
+    Int32[] m_polygonVertices : Public

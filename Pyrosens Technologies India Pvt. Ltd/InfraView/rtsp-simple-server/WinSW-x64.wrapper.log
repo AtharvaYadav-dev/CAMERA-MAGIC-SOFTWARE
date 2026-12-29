@@ -1,0 +1,313 @@
+2023-03-20 14:54:59,826 DEBUG - Starting WinSW in service mode
+2023-03-20 15:12:22,934 DEBUG - Starting WinSW in console mode
+2023-03-20 15:12:23,042 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2023-03-20 15:12:23,169 INFO  - Service 'rtsp-simple-server (rtsp-simple-server)' was installed successfully.
+2023-03-21 09:12:00,043 DEBUG - Starting WinSW in service mode
+2023-03-21 09:12:00,233 INFO  - Starting G:\rtsp-simple-server_v0.21.6_windows_amd64/rtsp-simple-server.exe 
+2023-03-21 09:12:00,348 INFO  - Started process 6768
+2023-03-21 09:12:00,373 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2023-03-21 09:17:10,510 DEBUG - Starting WinSW in service mode
+2023-03-21 09:17:25,185 DEBUG - Starting WinSW in console mode
+2023-03-21 09:17:25,238 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2023-03-21 09:17:25,248 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2023-03-21 09:17:25,259 FATAL - Failed to install the service. The specified service already exists.
+2023-03-21 09:19:06,040 DEBUG - Starting WinSW in console mode
+2023-03-21 09:19:06,071 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2023-03-21 09:19:06,078 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2023-03-21 09:19:06,079 FATAL - Failed to install the service. The specified service already exists.
+2023-03-21 09:23:55,794 DEBUG - Starting WinSW in console mode
+2023-03-21 09:23:55,828 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2023-03-21 09:23:55,834 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2023-03-21 09:23:55,836 FATAL - Failed to install the service. The specified service already exists.
+2023-03-21 12:45:54,593 DEBUG - Starting WinSW in service mode
+2023-03-21 12:45:54,770 INFO  - Starting G:\rtsp-simple-server_v0.21.6_windows_amd64/rtsp-simple-server.exe 
+2023-03-21 12:45:54,869 INFO  - Started process 6540
+2023-03-21 12:45:54,892 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2023-03-22 09:04:30,690 DEBUG - Starting WinSW in service mode
+2023-03-22 09:04:30,861 INFO  - Starting G:\rtsp-simple-server_v0.21.6_windows_amd64/rtsp-simple-server.exe 
+2023-03-22 09:04:30,935 INFO  - Started process 6660
+2023-03-22 09:04:30,956 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2023-03-22 20:29:05,258 DEBUG - Starting WinSW in service mode
+2024-05-06 17:23:51,644 DEBUG - Starting WinSW in service mode
+2024-05-06 17:28:13,679 DEBUG - Starting WinSW in service mode
+2024-05-06 17:29:06,115 DEBUG - Starting WinSW in service mode
+2024-05-06 17:30:51,416 DEBUG - Starting WinSW in service mode
+2024-05-06 17:31:04,006 DEBUG - Starting WinSW in console mode
+2024-05-06 17:31:17,260 DEBUG - Starting WinSW in console mode
+2024-05-06 17:31:17,279 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2024-05-06 17:31:17,297 INFO  - Service 'rtsp-simple-server (rtsp-simple-server)' was installed successfully.
+2024-05-06 17:32:12,183 DEBUG - Starting WinSW in service mode
+2024-05-06 17:32:12,267 INFO  - Starting rtsp-simple-server.exe 
+2024-05-06 17:32:12,286 INFO  - Started process 23732
+2024-05-06 17:32:12,304 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2024-06-06 12:47:06,007 DEBUG - Starting WinSW in service mode
+2025-06-09 13:55:47,737 DEBUG - Starting WinSW in console mode
+2025-06-09 13:55:47,758 FATAL - Unhandled exception
+System.Exception: Unknown command: install\
+   at WinSW.Program.Run(String[] argsArray, IServiceConfig config)
+   at WinSW.Program.Main(String[] args)
+2025-06-09 13:55:50,123 DEBUG - Starting WinSW in console mode
+2025-06-09 13:55:52,285 DEBUG - Starting WinSW in console mode
+2025-06-09 13:55:52,303 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2025-06-09 13:55:52,322 INFO  - Service 'rtsp-simple-server (rtsp-simple-server)' was installed successfully.
+2025-06-09 15:52:48,512 DEBUG - Starting WinSW in service mode
+2025-06-09 15:52:48,584 INFO  - Starting rtsp-simple-server.exe 
+2025-06-09 15:52:48,951 INFO  - Started process 19588
+2025-06-09 15:52:48,963 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-09 16:24:36,582 INFO  - Stopping rtsp-simple-server
+2025-06-09 16:24:36,584 DEBUG - ProcessKill 19588
+2025-06-09 16:24:36,586 DEBUG - Stopping process 19588...
+2025-06-09 16:24:36,593 DEBUG - Process 19588 canceled with code 0.
+2025-06-09 16:24:36,603 INFO  - Finished rtsp-simple-server
+2025-06-09 16:24:39,443 DEBUG - Starting WinSW in service mode
+2025-06-09 16:24:39,515 INFO  - Starting rtsp-simple-server.exe 
+2025-06-09 16:24:39,529 INFO  - Started process 20632
+2025-06-09 16:24:39,543 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-10 11:56:13,200 DEBUG - Starting WinSW in service mode
+2025-06-10 11:56:13,295 INFO  - Starting rtsp-simple-server.exe 
+2025-06-10 11:56:13,313 INFO  - Started process 9176
+2025-06-10 11:56:13,324 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-11 11:33:56,421 INFO  - Stopping rtsp-simple-server
+2025-06-11 11:33:56,422 DEBUG - ProcessKill 9176
+2025-06-11 11:33:56,425 DEBUG - Stopping process 9176...
+2025-06-11 11:33:56,434 DEBUG - Process 9176 canceled with code 0.
+2025-06-11 11:33:56,441 INFO  - Finished rtsp-simple-server
+2025-06-11 11:34:00,659 DEBUG - Starting WinSW in service mode
+2025-06-11 11:34:00,726 INFO  - Starting rtsp-simple-server.exe 
+2025-06-11 11:34:01,084 INFO  - Started process 20332
+2025-06-11 11:34:01,095 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-11 13:35:55,136 DEBUG - Starting WinSW in service mode
+2025-06-11 13:35:55,226 INFO  - Starting rtsp-simple-server.exe 
+2025-06-11 13:35:55,249 INFO  - Started process 8244
+2025-06-11 13:35:55,260 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-11 14:11:28,664 INFO  - Stopping rtsp-simple-server
+2025-06-11 14:11:28,665 DEBUG - ProcessKill 8244
+2025-06-11 14:11:28,666 DEBUG - Stopping process 8244...
+2025-06-11 14:11:28,672 DEBUG - Process 8244 canceled with code 0.
+2025-06-11 14:11:28,678 INFO  - Finished rtsp-simple-server
+2025-06-11 15:23:13,003 DEBUG - Starting WinSW in service mode
+2025-06-11 15:23:13,090 INFO  - Starting rtsp-simple-server.exe 
+2025-06-11 15:23:13,106 INFO  - Started process 7956
+2025-06-11 15:23:13,115 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-12 12:23:44,198 DEBUG - Starting WinSW in service mode
+2025-06-12 12:23:44,282 INFO  - Starting rtsp-simple-server.exe 
+2025-06-12 12:23:44,311 INFO  - Started process 8600
+2025-06-12 12:23:44,320 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-12 13:36:29,967 DEBUG - Starting WinSW in service mode
+2025-06-12 13:36:30,046 INFO  - Starting rtsp-simple-server.exe 
+2025-06-12 13:36:30,063 INFO  - Started process 8052
+2025-06-12 13:36:30,072 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-13 04:07:17,063 DEBUG - Starting WinSW in service mode
+2025-06-13 04:07:17,151 INFO  - Starting rtsp-simple-server.exe 
+2025-06-13 04:07:17,174 INFO  - Started process 9088
+2025-06-13 04:07:17,184 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-14 09:08:06,823 DEBUG - Starting WinSW in service mode
+2025-06-14 09:08:06,906 INFO  - Starting rtsp-simple-server.exe 
+2025-06-14 09:08:06,923 INFO  - Started process 7680
+2025-06-14 09:08:06,932 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-14 13:53:12,794 DEBUG - Starting WinSW in service mode
+2025-06-14 13:53:12,872 INFO  - Starting rtsp-simple-server.exe 
+2025-06-14 13:53:12,890 INFO  - Started process 7948
+2025-06-14 13:53:12,898 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2025-06-24 10:16:41,339 DEBUG - Starting WinSW in console mode
+2025-06-24 10:16:43,231 DEBUG - Starting WinSW in console mode
+2025-06-24 10:16:43,248 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2025-06-24 10:16:43,252 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2025-06-24 10:16:43,255 FATAL - Failed to install the service. The specified service already exists.
+2025-11-11 10:42:28,717 DEBUG - Starting WinSW in service mode
+2025-11-15 16:24:14,450 DEBUG - Starting WinSW in console mode
+2025-11-15 16:24:16,601 DEBUG - Starting WinSW in console mode
+2025-11-15 16:24:16,625 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2025-11-15 16:24:16,629 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2025-11-15 16:24:16,631 FATAL - Failed to install the service. The specified service already exists.
+2025-11-15 16:59:07,767 DEBUG - Starting WinSW in console mode
+2025-11-15 16:59:10,331 DEBUG - Starting WinSW in console mode
+2025-11-15 16:59:10,354 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2025-11-15 16:59:10,359 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2025-11-15 16:59:10,360 FATAL - Failed to install the service. The specified service already exists.
+2026-02-10 16:54:31,167 DEBUG - Starting WinSW in console mode
+2026-02-10 16:54:31,184 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2026-02-10 16:54:31,208 INFO  - Service 'rtsp-simple-server (rtsp-simple-server)' was installed successfully.
+2026-02-10 16:54:31,523 DEBUG - Starting WinSW in service mode
+2026-02-10 16:54:31,594 INFO  - Starting rtsp-simple-server.exe 
+2026-02-10 16:54:33,687 INFO  - Started process 5156
+2026-02-10 16:54:33,700 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-02-12 15:29:02,123 DEBUG - Starting WinSW in console mode
+2026-02-12 15:29:02,140 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2026-02-12 15:29:02,143 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2026-02-12 15:29:02,147 FATAL - Failed to install the service. The specified service already exists.
+2026-02-17 11:47:36,749 DEBUG - Starting WinSW in console mode
+2026-02-17 11:47:36,766 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2026-02-17 11:47:36,769 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2026-02-17 11:47:36,771 FATAL - Failed to install the service. The specified service already exists.
+2026-02-17 11:47:44,293 DEBUG - Starting WinSW in console mode
+2026-02-17 11:47:44,311 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2026-02-17 11:47:44,315 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2026-02-17 11:47:44,316 FATAL - Failed to install the service. The specified service already exists.
+2026-07-22 12:27:01,684 DEBUG - Starting WinSW in console mode
+2026-07-22 12:27:01,703 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2026-07-22 12:27:01,728 INFO  - Service 'rtsp-simple-server (rtsp-simple-server)' was installed successfully.
+2026-07-22 12:27:02,091 DEBUG - Starting WinSW in service mode
+2026-07-22 12:27:02,172 INFO  - Starting rtsp-simple-server.exe 
+2026-07-22 12:27:05,571 INFO  - Started process 4156
+2026-07-22 12:27:05,621 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-07-22 12:28:00,264 DEBUG - Starting WinSW in service mode
+2026-07-22 12:28:00,365 INFO  - Starting rtsp-simple-server.exe 
+2026-07-22 12:28:00,389 INFO  - Started process 6268
+2026-07-22 12:28:00,402 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-07-22 15:11:22,113 DEBUG - Starting WinSW in service mode
+2026-07-22 15:11:22,210 INFO  - Starting rtsp-simple-server.exe 
+2026-07-22 15:11:22,232 INFO  - Started process 6988
+2026-07-22 15:11:22,242 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-07-28 14:57:29,699 DEBUG - Starting WinSW in service mode
+2026-07-28 14:57:29,903 INFO  - Starting rtsp-simple-server.exe 
+2026-07-28 14:57:29,942 INFO  - Started process 7892
+2026-07-28 14:57:29,957 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-08-18 17:54:42,339 DEBUG - Starting WinSW in service mode
+2026-08-18 17:54:42,625 INFO  - Starting rtsp-simple-server.exe 
+2026-08-18 17:54:42,686 INFO  - Started process 7608
+2026-08-18 17:54:42,706 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-08-18 17:55:41,555 DEBUG - Starting WinSW in service mode
+2026-08-18 17:55:41,654 INFO  - Starting rtsp-simple-server.exe 
+2026-08-18 17:55:41,674 INFO  - Started process 6936
+2026-08-18 17:55:41,685 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-03 12:09:52,202 DEBUG - Starting WinSW in service mode
+2026-09-03 12:09:52,601 INFO  - Starting rtsp-simple-server.exe 
+2026-09-03 12:09:52,651 INFO  - Started process 8740
+2026-09-03 12:09:52,670 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-03 12:13:08,096 DEBUG - Starting WinSW in service mode
+2026-09-03 12:13:08,593 INFO  - Starting rtsp-simple-server.exe 
+2026-09-03 12:13:08,641 INFO  - Started process 8664
+2026-09-03 12:13:08,660 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-04 11:32:47,245 DEBUG - Starting WinSW in service mode
+2026-09-04 11:32:47,340 INFO  - Starting rtsp-simple-server.exe 
+2026-09-04 11:32:47,361 INFO  - Started process 6916
+2026-09-04 11:32:47,374 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-10 02:59:12,641 DEBUG - Starting WinSW in service mode
+2026-09-10 02:59:12,863 INFO  - Starting rtsp-simple-server.exe 
+2026-09-10 02:59:12,895 INFO  - Started process 7760
+2026-09-10 02:59:12,915 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-10 03:00:08,892 DEBUG - Starting WinSW in service mode
+2026-09-10 03:00:09,088 INFO  - Starting rtsp-simple-server.exe 
+2026-09-10 03:00:09,123 INFO  - Started process 7832
+2026-09-10 03:00:09,139 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-10 03:00:48,007 DEBUG - Starting WinSW in service mode
+2026-09-10 03:00:48,199 INFO  - Starting rtsp-simple-server.exe 
+2026-09-10 03:00:48,229 INFO  - Started process 7796
+2026-09-10 03:00:48,250 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-12 10:35:19,836 DEBUG - Starting WinSW in service mode
+2026-09-12 10:35:20,280 INFO  - Starting rtsp-simple-server.exe 
+2026-09-12 10:35:20,385 INFO  - Started process 8828
+2026-09-12 10:35:20,435 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-13 22:14:47,468 DEBUG - Starting WinSW in service mode
+2026-09-13 22:14:47,694 INFO  - Starting rtsp-simple-server.exe 
+2026-09-13 22:14:47,749 INFO  - Started process 8148
+2026-09-13 22:14:47,768 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-15 12:05:20,541 DEBUG - Starting WinSW in service mode
+2026-09-15 12:05:20,768 INFO  - Starting rtsp-simple-server.exe 
+2026-09-15 12:05:20,812 INFO  - Started process 8000
+2026-09-15 12:05:20,831 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-23 15:30:31,713 DEBUG - Starting WinSW in service mode
+2026-09-23 15:30:31,926 INFO  - Starting rtsp-simple-server.exe 
+2026-09-23 15:30:31,969 INFO  - Started process 8152
+2026-09-23 15:30:32,007 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-23 15:31:27,026 DEBUG - Starting WinSW in service mode
+2026-09-23 15:31:27,180 INFO  - Starting rtsp-simple-server.exe 
+2026-09-23 15:31:27,205 INFO  - Started process 7308
+2026-09-23 15:31:27,219 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-23 15:32:11,804 DEBUG - Starting WinSW in service mode
+2026-09-23 15:32:12,085 INFO  - Starting rtsp-simple-server.exe 
+2026-09-23 15:32:12,136 INFO  - Started process 7476
+2026-09-23 15:32:12,171 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-25 10:05:47,232 DEBUG - Starting WinSW in service mode
+2026-09-25 10:05:47,407 INFO  - Starting rtsp-simple-server.exe 
+2026-09-25 10:05:47,457 INFO  - Started process 7596
+2026-09-25 10:05:47,471 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-28 10:18:17,610 DEBUG - Starting WinSW in service mode
+2026-09-28 10:18:17,818 INFO  - Starting rtsp-simple-server.exe 
+2026-09-28 10:18:17,870 INFO  - Started process 7888
+2026-09-28 10:18:17,888 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-09-28 17:39:00,320 DEBUG - Starting WinSW in service mode
+2026-09-28 17:39:00,633 INFO  - Starting rtsp-simple-server.exe 
+2026-09-28 17:39:00,672 INFO  - Started process 8484
+2026-09-28 17:39:00,691 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-01 10:06:29,998 DEBUG - Starting WinSW in service mode
+2026-10-01 10:06:30,314 INFO  - Starting rtsp-simple-server.exe 
+2026-10-01 10:06:30,347 INFO  - Started process 12460
+2026-10-01 10:06:30,390 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-05 15:59:30,522 DEBUG - Starting WinSW in console mode
+2026-10-05 15:59:30,545 INFO  - Installing service 'rtsp-simple-server (rtsp-simple-server)'...
+2026-10-05 15:59:30,550 ERROR - A service with ID 'rtsp-simple-server' already exists.
+2026-10-05 15:59:30,552 FATAL - Failed to install the service. The specified service already exists.
+2026-10-05 16:00:39,433 DEBUG - Starting WinSW in service mode
+2026-10-05 16:00:39,536 INFO  - Starting rtsp-simple-server.exe 
+2026-10-05 16:00:39,567 INFO  - Started process 7120
+2026-10-05 16:00:39,581 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-06 10:29:27,453 DEBUG - Starting WinSW in service mode
+2026-10-06 10:29:27,580 INFO  - Starting rtsp-simple-server.exe 
+2026-10-06 10:29:27,615 INFO  - Started process 6924
+2026-10-06 10:29:27,634 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-08 10:59:23,228 DEBUG - Starting WinSW in service mode
+2026-10-08 10:59:23,379 INFO  - Starting rtsp-simple-server.exe 
+2026-10-08 10:59:23,413 INFO  - Started process 7628
+2026-10-08 10:59:23,430 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-10 12:30:22,592 DEBUG - Starting WinSW in service mode
+2026-10-10 12:30:22,741 INFO  - Starting rtsp-simple-server.exe 
+2026-10-10 12:30:22,767 INFO  - Started process 7532
+2026-10-10 12:30:22,781 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-12 10:49:52,172 DEBUG - Starting WinSW in service mode
+2026-10-12 10:49:52,318 INFO  - Starting rtsp-simple-server.exe 
+2026-10-12 10:49:52,351 INFO  - Started process 7572
+2026-10-12 10:49:52,367 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-14 10:58:56,099 DEBUG - Starting WinSW in service mode
+2026-10-14 10:58:56,363 INFO  - Starting rtsp-simple-server.exe 
+2026-10-14 10:58:56,406 INFO  - Started process 7680
+2026-10-14 10:58:56,425 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-14 17:59:38,421 DEBUG - Starting WinSW in service mode
+2026-10-14 17:59:38,699 INFO  - Starting rtsp-simple-server.exe 
+2026-10-14 17:59:38,744 INFO  - Started process 8144
+2026-10-14 17:59:38,778 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-14 18:00:43,645 DEBUG - Starting WinSW in service mode
+2026-10-14 18:00:43,942 INFO  - Starting rtsp-simple-server.exe 
+2026-10-14 18:00:43,980 INFO  - Started process 7892
+2026-10-14 18:00:43,995 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-14 18:01:20,478 DEBUG - Starting WinSW in service mode
+2026-10-14 18:01:20,743 INFO  - Starting rtsp-simple-server.exe 
+2026-10-14 18:01:20,772 INFO  - Started process 7980
+2026-10-14 18:01:20,790 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-15 10:33:14,063 DEBUG - Starting WinSW in service mode
+2026-10-15 10:33:14,407 INFO  - Starting rtsp-simple-server.exe 
+2026-10-15 10:33:14,440 INFO  - Started process 8112
+2026-10-15 10:33:14,459 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-16 17:13:02,716 DEBUG - Starting WinSW in service mode
+2026-10-16 17:13:03,155 INFO  - Starting rtsp-simple-server.exe 
+2026-10-16 17:13:03,224 INFO  - Started process 8772
+2026-10-16 17:13:03,283 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-17 10:37:58,807 DEBUG - Starting WinSW in service mode
+2026-10-17 10:37:59,004 INFO  - Starting rtsp-simple-server.exe 
+2026-10-17 10:37:59,042 INFO  - Started process 7548
+2026-10-17 10:37:59,061 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-10-29 10:32:52,473 DEBUG - Starting WinSW in service mode
+2026-10-29 10:32:52,603 INFO  - Starting rtsp-simple-server.exe 
+2026-10-29 10:32:52,637 INFO  - Started process 7876
+2026-10-29 10:32:52,656 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-11-19 15:10:21,688 DEBUG - Starting WinSW in service mode
+2026-11-19 15:10:21,984 INFO  - Starting rtsp-simple-server.exe 
+2026-11-19 15:10:22,048 INFO  - Started process 7564
+2026-11-19 15:10:22,065 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-11-19 15:11:27,152 DEBUG - Starting WinSW in service mode
+2026-11-19 15:11:27,501 INFO  - Starting rtsp-simple-server.exe 
+2026-11-19 15:11:27,538 INFO  - Started process 7920
+2026-11-19 15:11:27,556 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-11-19 15:12:03,863 DEBUG - Starting WinSW in service mode
+2026-11-19 15:12:04,235 INFO  - Starting rtsp-simple-server.exe 
+2026-11-19 15:12:04,270 INFO  - Started process 7928
+2026-11-19 15:12:04,294 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-11-20 12:41:48,993 DEBUG - Starting WinSW in service mode
+2026-11-20 12:41:49,275 INFO  - Starting rtsp-simple-server.exe 
+2026-11-20 12:41:49,314 INFO  - Started process 8024
+2026-11-20 12:41:49,340 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender
+2026-11-21 10:26:55,721 DEBUG - Starting WinSW in service mode
+2026-11-21 10:26:56,011 INFO  - Starting rtsp-simple-server.exe 
+2026-11-21 10:26:56,055 INFO  - Started process 3668
+2026-11-21 10:26:56,070 DEBUG - Forwarding logs of the process System.Diagnostics.Process (rtsp-simple-server) to WinSW.DefaultLogAppender

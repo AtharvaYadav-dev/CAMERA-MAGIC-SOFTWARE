@@ -1,0 +1,162 @@
+CRITICAL: 
+Dock Removed for 2026-01-03-02-1025  at   06-10-2026 10:37:51
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 10:38:00
+
+CRITICAL: 
+Camera connected 0 THERMCAM 640 192.168.1.115 2026-01-03-04-1115  at   06-10-2026 10:38:58
+
+CRITICAL: 
+Dock added for 2026-01-03-04-1115  at   06-10-2026 10:38:58
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 10:39:00
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 10:39:00
+
+CRITICAL: 
+No camera selected bu user.  at   06-10-2026 12:08:31
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   06-10-2026 12:36:26
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   06-10-2026 12:36:26
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   06-10-2026 12:36:26
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   06-10-2026 12:36:26
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 12:36:28
+
+CRITICAL: 
+Succesfully removed 2026-01-03-04-1115  at   06-10-2026 12:36:28
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 12:56:14
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 12:56:23
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 12:56:23
+
+CRITICAL: 
+Camera connected 0 THERMCAM 640 192.168.1.115 2026-01-03-04-1115  at   06-10-2026 12:56:28
+
+CRITICAL: 
+Dock added for 2026-01-03-04-1115  at   06-10-2026 12:56:28
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 12:56:31
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 12:56:31
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 12:57:07
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 12:57:07
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   06-10-2026 13:16:11
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   06-10-2026 13:16:11
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   06-10-2026 13:16:12
+
+CRITICAL: 
+Streaming is stopped 2026-01-03-04-1115  at   06-10-2026 13:16:13
+
+CRITICAL: 
+Camera is disconnected successfully 2026-01-03-04-1115  at   06-10-2026 13:16:13
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 13:16:13
+
+CRITICAL: 
+No camera selected bu user.  at   06-10-2026 13:16:26
+
+CRITICAL: 
+Camera connected 0 THERMCAM 640 192.168.1.115 2026-01-03-04-1115  at   06-10-2026 13:16:48
+
+CRITICAL: 
+Dock added for 2026-01-03-04-1115  at   06-10-2026 13:16:48
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 13:16:50
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 13:16:50
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   06-10-2026 13:27:28
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   06-10-2026 13:27:28
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   06-10-2026 13:27:28
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   06-10-2026 13:27:28
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 13:27:29
+
+CRITICAL: 
+Succesfully removed 2026-01-03-04-1115  at   06-10-2026 13:27:29
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 16:37:51
+
+CRITICAL: 
+Camera connected 0 THERMCAM 640 192.168.1.115 2026-01-03-04-1115  at   06-10-2026 16:38:09
+
+CRITICAL: 
+Dock added for 2026-01-03-04-1115  at   06-10-2026 16:38:09
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 16:51:32
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 16:51:32
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 16:51:47
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 16:51:47
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   06-10-2026 16:51:50
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   06-10-2026 16:51:50
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   06-10-2026 17:22:09
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   06-10-2026 17:22:09
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   06-10-2026 17:22:09
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   06-10-2026 17:22:09
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   06-10-2026 17:22:10
+
+CRITICAL: 
+Succesfully removed 2026-01-03-04-1115  at   06-10-2026 17:22:10
+

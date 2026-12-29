@@ -1,0 +1,3483 @@
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   06-10-2026 10:30:45
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   06-10-2026 10:31:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:31:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:31:03
+
+CRITICAL: 
+I am in  discoverCamera():  at   06-10-2026 10:31:27
+
+
+1Finding camers for IP :192.168.1.1  at   06-10-2026 10:31:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:31:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:31:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:32:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:32:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:33:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:33:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:33:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:33:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:36:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:36:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:37:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:37:18
+
+CRITICAL: 
+I am in  discoverCamera():  at   06-10-2026 10:37:45
+
+CRITICAL: 
+No camera found for IP :169.254.118.37  at   06-10-2026 10:37:46
+
+CRITICAL: 
+No camera found for IP :192.168.1.20  at   06-10-2026 10:37:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:37:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:37:58
+
+CRITICAL: 
+I am in  discoverCamera():  at   06-10-2026 10:38:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:38:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:38:38
+
+CRITICAL: 
+Discover Camera Model :  THERMCAM 640   Camera IP :    192.168.1.115 Camera serial Number  2026-01-03-04-1115  at   06-10-2026 10:38:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 10:39:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.03 °C   Application  Private Memory Usage:  874576 KB   at   06-10-2026 10:39:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:39:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:39:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.52 °C   Application  Private Memory Usage:  884980 KB   at   06-10-2026 10:39:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.92 °C   Application  Private Memory Usage:  885036 KB   at   06-10-2026 10:39:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:39:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:39:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.16 °C   Application  Private Memory Usage:  910612 KB   at   06-10-2026 10:40:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.70 °C   Application  Private Memory Usage:  909564 KB   at   06-10-2026 10:40:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.96 °C   Application  Private Memory Usage:  903380 KB   at   06-10-2026 10:40:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:40:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:40:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.26 °C   Application  Private Memory Usage:  924400 KB   at   06-10-2026 10:40:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.45 °C   Application  Private Memory Usage:  930716 KB   at   06-10-2026 10:41:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.79 °C   Application  Private Memory Usage:  923320 KB   at   06-10-2026 10:41:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:41:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:41:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.05 °C   Application  Private Memory Usage:  939552 KB   at   06-10-2026 10:41:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.31 °C   Application  Private Memory Usage:  933228 KB   at   06-10-2026 10:41:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:41:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:41:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.43 °C   Application  Private Memory Usage:  949484 KB   at   06-10-2026 10:42:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.68 °C   Application  Private Memory Usage:  948944 KB   at   06-10-2026 10:42:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.87 °C   Application  Private Memory Usage:  955384 KB   at   06-10-2026 10:42:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:42:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:42:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.03 °C   Application  Private Memory Usage:  965500 KB   at   06-10-2026 10:42:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.24 °C   Application  Private Memory Usage:  978188 KB   at   06-10-2026 10:43:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.42 °C   Application  Private Memory Usage:  962372 KB   at   06-10-2026 10:43:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:43:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:43:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.53 °C   Application  Private Memory Usage:  978704 KB   at   06-10-2026 10:43:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.69 °C   Application  Private Memory Usage:  978304 KB   at   06-10-2026 10:43:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:43:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:43:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.83 °C   Application  Private Memory Usage:  994732 KB   at   06-10-2026 10:44:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.97 °C   Application  Private Memory Usage:  994924 KB   at   06-10-2026 10:44:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.12 °C   Application  Private Memory Usage:  1002444 KB   at   06-10-2026 10:44:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:44:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:44:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.19 °C   Application  Private Memory Usage:  1011184 KB   at   06-10-2026 10:44:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.31 °C   Application  Private Memory Usage:  1010820 KB   at   06-10-2026 10:45:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.35 °C   Application  Private Memory Usage:  1011696 KB   at   06-10-2026 10:45:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:45:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:45:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.53 °C   Application  Private Memory Usage:  1027452 KB   at   06-10-2026 10:45:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.69 °C   Application  Private Memory Usage:  1028464 KB   at   06-10-2026 10:45:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:45:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:45:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.76 °C   Application  Private Memory Usage:  1043800 KB   at   06-10-2026 10:46:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.82 °C   Application  Private Memory Usage:  1043832 KB   at   06-10-2026 10:46:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.86 °C   Application  Private Memory Usage:  1044284 KB   at   06-10-2026 10:46:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:46:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:46:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.04 °C   Application  Private Memory Usage:  1068180 KB   at   06-10-2026 10:46:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.12 °C   Application  Private Memory Usage:  1060848 KB   at   06-10-2026 10:47:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.23 °C   Application  Private Memory Usage:  1060912 KB   at   06-10-2026 10:47:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:47:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:47:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.28 °C   Application  Private Memory Usage:  1083300 KB   at   06-10-2026 10:47:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.42 °C   Application  Private Memory Usage:  1077116 KB   at   06-10-2026 10:47:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:47:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:47:59
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 10:48:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:48:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:48:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:48:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:48:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:48:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:49:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:49:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:49:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:49:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:49:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:49:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:49:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:49:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:50:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:50:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:50:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:50:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:50:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:50:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:51:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:51:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:51:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:51:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:51:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:51:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:51:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:51:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:52:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:52:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:52:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:52:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:52:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:52:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:53:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:53:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:53:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:53:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:53:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:53:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:53:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:54:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:54:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:54:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:54:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:54:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:54:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:54:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:55:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:55:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:55:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:55:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:55:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:55:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:56:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:56:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:56:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:56:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:56:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:56:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:56:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:56:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:57:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:57:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:57:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:57:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:57:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:57:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:58:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:58:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:58:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:58:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:58:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:58:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:58:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:58:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:59:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:59:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 10:59:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 10:59:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:59:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 10:59:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:00:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:00:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:00:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:00:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:00:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:00:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:00:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:00:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:01:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:01:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:01:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:01:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:01:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:01:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:02:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:02:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:02:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:02:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:02:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:02:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:02:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:02:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:03:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:03:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:03:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:03:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:03:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:03:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:04:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:04:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:04:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:04:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:04:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:04:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:04:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:04:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:05:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:05:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:05:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:05:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:05:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:05:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:06:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:06:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:06:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:06:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:06:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:06:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:06:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:06:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:07:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:07:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:07:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:07:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:07:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:07:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:08:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:08:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:08:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:08:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:08:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:08:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:08:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:08:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:09:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:09:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:09:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:09:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:09:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:09:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:10:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:10:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:10:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:10:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:10:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:10:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:10:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:10:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:11:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:11:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:11:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:11:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:11:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:11:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:12:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:12:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:12:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:12:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:12:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:12:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:12:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:12:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:13:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:13:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:13:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:13:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:13:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:13:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:14:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:14:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:14:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:14:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:14:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:14:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:14:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:14:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:15:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:15:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:15:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:15:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:15:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:15:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:16:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:16:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:16:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:16:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:16:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:16:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:16:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:16:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:17:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:17:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:17:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:17:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:17:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:17:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:18:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:18:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:18:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:18:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:18:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:18:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:18:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:18:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:19:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:19:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:19:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:19:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:19:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:19:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:20:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:20:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:20:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:20:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:20:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:20:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:20:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:20:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:21:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:21:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:21:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:21:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:21:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:21:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:22:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:22:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:22:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:22:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:22:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:22:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:22:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:22:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:23:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:23:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:23:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:23:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:23:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:23:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:24:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:24:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:24:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:24:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:24:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:24:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:24:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:24:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:25:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:25:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:25:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:25:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:25:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:25:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:26:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:26:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:26:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:26:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:26:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:26:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:26:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:26:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:27:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:27:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:27:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:27:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:27:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:27:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:28:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:28:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:28:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  19.06 °C   Application  Private Memory Usage:  2049264 KB   at   06-10-2026 11:28:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  20.36 °C   Application  Private Memory Usage:  2048560 KB   at   06-10-2026 11:28:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:28:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:28:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  21.21 °C   Application  Private Memory Usage:  2072464 KB   at   06-10-2026 11:28:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  22.09 °C   Application  Private Memory Usage:  2064940 KB   at   06-10-2026 11:29:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  22.70 °C   Application  Private Memory Usage:  2064952 KB   at   06-10-2026 11:29:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:29:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:29:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  23.25 °C   Application  Private Memory Usage:  2114032 KB   at   06-10-2026 11:29:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  23.77 °C   Application  Private Memory Usage:  2080916 KB   at   06-10-2026 11:29:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.19 °C   Application  Private Memory Usage:  2080916 KB   at   06-10-2026 11:30:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:30:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:30:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.57 °C   Application  Private Memory Usage:  2109980 KB   at   06-10-2026 11:30:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.88 °C   Application  Private Memory Usage:  2097388 KB   at   06-10-2026 11:30:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:30:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:30:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.07 °C   Application  Private Memory Usage:  2121128 KB   at   06-10-2026 11:30:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.48 °C   Application  Private Memory Usage:  2114864 KB   at   06-10-2026 11:31:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.73 °C   Application  Private Memory Usage:  2126836 KB   at   06-10-2026 11:31:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:31:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:31:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.93 °C   Application  Private Memory Usage:  2142148 KB   at   06-10-2026 11:31:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.19 °C   Application  Private Memory Usage:  2149360 KB   at   06-10-2026 11:31:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.37 °C   Application  Private Memory Usage:  2143044 KB   at   06-10-2026 11:32:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:32:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:32:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.55 °C   Application  Private Memory Usage:  2166816 KB   at   06-10-2026 11:32:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.72 °C   Application  Private Memory Usage:  2158992 KB   at   06-10-2026 11:32:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:32:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:32:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.94 °C   Application  Private Memory Usage:  2175396 KB   at   06-10-2026 11:32:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.05 °C   Application  Private Memory Usage:  2175432 KB   at   06-10-2026 11:33:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.16 °C   Application  Private Memory Usage:  2175460 KB   at   06-10-2026 11:33:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:33:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:33:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.34 °C   Application  Private Memory Usage:  2191704 KB   at   06-10-2026 11:33:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.34 °C   Application  Private Memory Usage:  2191440 KB   at   06-10-2026 11:33:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.52 °C   Application  Private Memory Usage:  2191388 KB   at   06-10-2026 11:34:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:34:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:34:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.60 °C   Application  Private Memory Usage:  2207884 KB   at   06-10-2026 11:34:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.71 °C   Application  Private Memory Usage:  2207884 KB   at   06-10-2026 11:34:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:34:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:34:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.83 °C   Application  Private Memory Usage:  2223352 KB   at   06-10-2026 11:34:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.03 °C   Application  Private Memory Usage:  2223920 KB   at   06-10-2026 11:35:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.97 °C   Application  Private Memory Usage:  2224080 KB   at   06-10-2026 11:35:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:35:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:35:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.08 °C   Application  Private Memory Usage:  2245836 KB   at   06-10-2026 11:35:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.21 °C   Application  Private Memory Usage:  2245836 KB   at   06-10-2026 11:35:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.27 °C   Application  Private Memory Usage:  2253112 KB   at   06-10-2026 11:36:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:36:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:36:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.39 °C   Application  Private Memory Usage:  2268460 KB   at   06-10-2026 11:36:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.37 °C   Application  Private Memory Usage:  2261728 KB   at   06-10-2026 11:36:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:36:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:36:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.47 °C   Application  Private Memory Usage:  2278128 KB   at   06-10-2026 11:36:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.56 °C   Application  Private Memory Usage:  2278256 KB   at   06-10-2026 11:37:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.59 °C   Application  Private Memory Usage:  2272040 KB   at   06-10-2026 11:37:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:37:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:37:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.67 °C   Application  Private Memory Usage:  2296676 KB   at   06-10-2026 11:37:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.64 °C   Application  Private Memory Usage:  2288896 KB   at   06-10-2026 11:37:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.89 °C   Application  Private Memory Usage:  2288824 KB   at   06-10-2026 11:38:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:38:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:38:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.94 °C   Application  Private Memory Usage:  2311668 KB   at   06-10-2026 11:38:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.96 °C   Application  Private Memory Usage:  2311636 KB   at   06-10-2026 11:38:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:38:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:38:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.95 °C   Application  Private Memory Usage:  2320664 KB   at   06-10-2026 11:38:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.06 °C   Application  Private Memory Usage:  2329156 KB   at   06-10-2026 11:39:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.09 °C   Application  Private Memory Usage:  2321312 KB   at   06-10-2026 11:39:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:39:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:39:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.20 °C   Application  Private Memory Usage:  2343028 KB   at   06-10-2026 11:39:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.28 °C   Application  Private Memory Usage:  2336940 KB   at   06-10-2026 11:39:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.26 °C   Application  Private Memory Usage:  2370596 KB   at   06-10-2026 11:40:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:40:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:40:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.33 °C   Application  Private Memory Usage:  2360456 KB   at   06-10-2026 11:40:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.47 °C   Application  Private Memory Usage:  2366740 KB   at   06-10-2026 11:40:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:40:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:40:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.47 °C   Application  Private Memory Usage:  2369452 KB   at   06-10-2026 11:40:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.50 °C   Application  Private Memory Usage:  2369128 KB   at   06-10-2026 11:41:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.55 °C   Application  Private Memory Usage:  2370092 KB   at   06-10-2026 11:41:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:41:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:41:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.58 °C   Application  Private Memory Usage:  2392000 KB   at   06-10-2026 11:41:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.64 °C   Application  Private Memory Usage:  2392384 KB   at   06-10-2026 11:41:47
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 11:42:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:42:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:42:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:42:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:42:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:42:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:42:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:42:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:43:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:43:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:43:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:43:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:43:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:43:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:44:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:44:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:44:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:44:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:44:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:44:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:44:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:44:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:45:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:45:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:45:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:45:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:45:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:45:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:46:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:46:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:46:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:46:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:46:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:46:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:46:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:46:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:47:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:47:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:47:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:47:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:47:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:47:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:48:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:48:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:48:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:48:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:48:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:48:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:48:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:48:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:49:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:49:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:49:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:49:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:49:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:49:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:50:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:50:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:50:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:50:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:50:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:50:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:50:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:50:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:51:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:51:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:51:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:51:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:51:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:51:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:52:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:52:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:52:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:52:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:52:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:52:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:52:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:52:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:53:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:53:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:53:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:53:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:53:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:53:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:54:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:54:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:54:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:54:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  20.49 °C   Application  Private Memory Usage:  2697296 KB   at   06-10-2026 11:54:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:54:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:54:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  21.96 °C   Application  Private Memory Usage:  2707416 KB   at   06-10-2026 11:54:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  22.80 °C   Application  Private Memory Usage:  2704176 KB   at   06-10-2026 11:55:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  23.47 °C   Application  Private Memory Usage:  2711772 KB   at   06-10-2026 11:55:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:55:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:55:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.16 °C   Application  Private Memory Usage:  2721304 KB   at   06-10-2026 11:55:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.72 °C   Application  Private Memory Usage:  2719408 KB   at   06-10-2026 11:55:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.19 °C   Application  Private Memory Usage:  2719536 KB   at   06-10-2026 11:56:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:56:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:56:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.64 °C   Application  Private Memory Usage:  2747652 KB   at   06-10-2026 11:56:21
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 11:56:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:56:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:56:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:56:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:57:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:57:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:57:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:57:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:57:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 11:57:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  23.76 °C   Application  Private Memory Usage:  2789248 KB   at   06-10-2026 11:58:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:58:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:58:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.61 °C   Application  Private Memory Usage:  2798000 KB   at   06-10-2026 11:58:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.16 °C   Application  Private Memory Usage:  2798000 KB   at   06-10-2026 11:58:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:58:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:58:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.75 °C   Application  Private Memory Usage:  2846988 KB   at   06-10-2026 11:58:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.11 °C   Application  Private Memory Usage:  2814212 KB   at   06-10-2026 11:59:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.54 °C   Application  Private Memory Usage:  2814272 KB   at   06-10-2026 11:59:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 11:59:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 11:59:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.78 °C   Application  Private Memory Usage:  2863260 KB   at   06-10-2026 11:59:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.06 °C   Application  Private Memory Usage:  2830484 KB   at   06-10-2026 11:59:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.32 °C   Application  Private Memory Usage:  2837660 KB   at   06-10-2026 12:00:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:00:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:00:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.62 °C   Application  Private Memory Usage:  2846508 KB   at   06-10-2026 12:00:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.80 °C   Application  Private Memory Usage:  2846636 KB   at   06-10-2026 12:00:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:00:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:00:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.05 °C   Application  Private Memory Usage:  2863756 KB   at   06-10-2026 12:00:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.24 °C   Application  Private Memory Usage:  2863816 KB   at   06-10-2026 12:01:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.41 °C   Application  Private Memory Usage:  2862596 KB   at   06-10-2026 12:01:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:01:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:01:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.45 °C   Application  Private Memory Usage:  2878052 KB   at   06-10-2026 12:01:37
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 12:01:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:05:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:05:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:05:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:06:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:06:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:06:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:06:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:06:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  22.42 °C   Application  Private Memory Usage:  2907964 KB   at   06-10-2026 12:06:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  23.63 °C   Application  Private Memory Usage:  2932060 KB   at   06-10-2026 12:07:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:07:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:07:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.54 °C   Application  Private Memory Usage:  2925876 KB   at   06-10-2026 12:07:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.21 °C   Application  Private Memory Usage:  2931740 KB   at   06-10-2026 12:07:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:07:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  25.88 °C   Application  Private Memory Usage:  2934648 KB   at   06-10-2026 12:07:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:07:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.36 °C   Application  Private Memory Usage:  2946752 KB   at   06-10-2026 12:08:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.80 °C   Application  Private Memory Usage:  2941500 KB   at   06-10-2026 12:08:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:08:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:08:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.15 °C   Application  Private Memory Usage:  2972684 KB   at   06-10-2026 12:08:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.50 °C   Application  Private Memory Usage:  2975536 KB   at   06-10-2026 12:08:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.86 °C   Application  Private Memory Usage:  2965424 KB   at   06-10-2026 12:09:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:09:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:09:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.16 °C   Application  Private Memory Usage:  2987960 KB   at   06-10-2026 12:09:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.42 °C   Application  Private Memory Usage:  2981800 KB   at   06-10-2026 12:09:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.68 °C   Application  Private Memory Usage:  2988208 KB   at   06-10-2026 12:09:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:09:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:09:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.91 °C   Application  Private Memory Usage:  2997952 KB   at   06-10-2026 12:10:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.15 °C   Application  Private Memory Usage:  3018372 KB   at   06-10-2026 12:10:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:10:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:10:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.33 °C   Application  Private Memory Usage:  3036864 KB   at   06-10-2026 12:10:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.51 °C   Application  Private Memory Usage:  3036716 KB   at   06-10-2026 12:10:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.71 °C   Application  Private Memory Usage:  3037724 KB   at   06-10-2026 12:11:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:11:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:11:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.81 °C   Application  Private Memory Usage:  3047436 KB   at   06-10-2026 12:11:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.00 °C   Application  Private Memory Usage:  3047408 KB   at   06-10-2026 12:11:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.18 °C   Application  Private Memory Usage:  3055420 KB   at   06-10-2026 12:11:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:11:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:11:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.32 °C   Application  Private Memory Usage:  3079164 KB   at   06-10-2026 12:12:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.43 °C   Application  Private Memory Usage:  3062580 KB   at   06-10-2026 12:12:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:12:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:12:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.54 °C   Application  Private Memory Usage:  3087844 KB   at   06-10-2026 12:12:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.65 °C   Application  Private Memory Usage:  3084836 KB   at   06-10-2026 12:12:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.86 °C   Application  Private Memory Usage:  3090288 KB   at   06-10-2026 12:13:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:13:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:13:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.94 °C   Application  Private Memory Usage:  3100840 KB   at   06-10-2026 12:13:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.04 °C   Application  Private Memory Usage:  3100100 KB   at   06-10-2026 12:13:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.17 °C   Application  Private Memory Usage:  3101980 KB   at   06-10-2026 12:13:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:13:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:13:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.22 °C   Application  Private Memory Usage:  3127360 KB   at   06-10-2026 12:14:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.38 °C   Application  Private Memory Usage:  3127316 KB   at   06-10-2026 12:14:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:14:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:14:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.45 °C   Application  Private Memory Usage:  3148440 KB   at   06-10-2026 12:14:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.59 °C   Application  Private Memory Usage:  3146468 KB   at   06-10-2026 12:14:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.71 °C   Application  Private Memory Usage:  3147124 KB   at   06-10-2026 12:15:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:15:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:15:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.76 °C   Application  Private Memory Usage:  3157772 KB   at   06-10-2026 12:15:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.83 °C   Application  Private Memory Usage:  3151004 KB   at   06-10-2026 12:15:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.88 °C   Application  Private Memory Usage:  3158828 KB   at   06-10-2026 12:15:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:15:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:15:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.01 °C   Application  Private Memory Usage:  3174844 KB   at   06-10-2026 12:16:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.14 °C   Application  Private Memory Usage:  3168568 KB   at   06-10-2026 12:16:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:16:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:16:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.19 °C   Application  Private Memory Usage:  3204800 KB   at   06-10-2026 12:16:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.27 °C   Application  Private Memory Usage:  3185276 KB   at   06-10-2026 12:16:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.40 °C   Application  Private Memory Usage:  3183744 KB   at   06-10-2026 12:17:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:17:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:17:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.42 °C   Application  Private Memory Usage:  3323128 KB   at   06-10-2026 12:17:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.53 °C   Application  Private Memory Usage:  3340976 KB   at   06-10-2026 12:17:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.56 °C   Application  Private Memory Usage:  3317916 KB   at   06-10-2026 12:17:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:17:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:17:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.75 °C   Application  Private Memory Usage:  3415228 KB   at   06-10-2026 12:18:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.72 °C   Application  Private Memory Usage:  3349804 KB   at   06-10-2026 12:18:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:18:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:18:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.83 °C   Application  Private Memory Usage:  3389432 KB   at   06-10-2026 12:18:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.91 °C   Application  Private Memory Usage:  3382692 KB   at   06-10-2026 12:18:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.96 °C   Application  Private Memory Usage:  3361756 KB   at   06-10-2026 12:19:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:19:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:19:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.11 °C   Application  Private Memory Usage:  3402968 KB   at   06-10-2026 12:19:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.16 °C   Application  Private Memory Usage:  3388588 KB   at   06-10-2026 12:19:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.32 °C   Application  Private Memory Usage:  3389700 KB   at   06-10-2026 12:19:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:19:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:19:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.33 °C   Application  Private Memory Usage:  3389428 KB   at   06-10-2026 12:20:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.47 °C   Application  Private Memory Usage:  3392244 KB   at   06-10-2026 12:20:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:20:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:20:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.48 °C   Application  Private Memory Usage:  3393964 KB   at   06-10-2026 12:20:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.57 °C   Application  Private Memory Usage:  3440644 KB   at   06-10-2026 12:20:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.68 °C   Application  Private Memory Usage:  3441708 KB   at   06-10-2026 12:21:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:21:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:21:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.67 °C   Application  Private Memory Usage:  3451848 KB   at   06-10-2026 12:21:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.83 °C   Application  Private Memory Usage:  3430868 KB   at   06-10-2026 12:21:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.88 °C   Application  Private Memory Usage:  3425264 KB   at   06-10-2026 12:21:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:21:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:21:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.96 °C   Application  Private Memory Usage:  3458956 KB   at   06-10-2026 12:22:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.06 °C   Application  Private Memory Usage:  3455540 KB   at   06-10-2026 12:22:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:22:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:22:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.14 °C   Application  Private Memory Usage:  3480728 KB   at   06-10-2026 12:22:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.17 °C   Application  Private Memory Usage:  3466152 KB   at   06-10-2026 12:22:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.26 °C   Application  Private Memory Usage:  3474248 KB   at   06-10-2026 12:23:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:23:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:23:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.31 °C   Application  Private Memory Usage:  3489144 KB   at   06-10-2026 12:23:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.38 °C   Application  Private Memory Usage:  3507252 KB   at   06-10-2026 12:23:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.48 °C   Application  Private Memory Usage:  3481144 KB   at   06-10-2026 12:23:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:23:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:23:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.54 °C   Application  Private Memory Usage:  3477220 KB   at   06-10-2026 12:24:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.60 °C   Application  Private Memory Usage:  3438972 KB   at   06-10-2026 12:24:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:24:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:24:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.71 °C   Application  Private Memory Usage:  3456464 KB   at   06-10-2026 12:24:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.79 °C   Application  Private Memory Usage:  3450096 KB   at   06-10-2026 12:24:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.86 °C   Application  Private Memory Usage:  3451128 KB   at   06-10-2026 12:25:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:25:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:25:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.84 °C   Application  Private Memory Usage:  3471488 KB   at   06-10-2026 12:25:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.95 °C   Application  Private Memory Usage:  3472008 KB   at   06-10-2026 12:25:40
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 12:25:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:25:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:25:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:26:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:26:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:26:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:26:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:26:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:26:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:27:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:27:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:27:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:27:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:28:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:28:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:28:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:28:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:28:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:28:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:29:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:29:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:29:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:29:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:29:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:29:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:29:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:29:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:30:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:30:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:30:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:30:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:30:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:31:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:31:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:31:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:31:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:31:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:31:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:31:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:31:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:32:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:32:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:32:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:32:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:32:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:32:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:33:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:33:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:33:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:33:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:33:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:33:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:33:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:33:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:34:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:34:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:34:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:34:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:34:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:34:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:35:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:35:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:35:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:35:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:35:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:35:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:35:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:35:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:36:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 12:36:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:36:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   06-10-2026 12:36:24
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   06-10-2026 12:36:28
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   06-10-2026 12:46:43
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   06-10-2026 12:46:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:47:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:47:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:48:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:49:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:49:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:50:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:51:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:51:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:52:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:53:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:53:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:54:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:55:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 12:55:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 12:56:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 12:56:31
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   06-10-2026 12:56:51
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   06-10-2026 12:57:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 12:57:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.17 °C   Application  Private Memory Usage:  600600 KB   at   06-10-2026 12:57:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.52 °C   Application  Private Memory Usage:  621728 KB   at   06-10-2026 12:57:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.95 °C   Application  Private Memory Usage:  625844 KB   at   06-10-2026 12:57:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.32 °C   Application  Private Memory Usage:  621832 KB   at   06-10-2026 12:58:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.59 °C   Application  Private Memory Usage:  621012 KB   at   06-10-2026 12:58:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.88 °C   Application  Private Memory Usage:  632564 KB   at   06-10-2026 12:58:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.14 °C   Application  Private Memory Usage:  627464 KB   at   06-10-2026 12:58:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.39 °C   Application  Private Memory Usage:  625244 KB   at   06-10-2026 12:59:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.65 °C   Application  Private Memory Usage:  624544 KB   at   06-10-2026 12:59:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.76 °C   Application  Private Memory Usage:  639440 KB   at   06-10-2026 12:59:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.05 °C   Application  Private Memory Usage:  632628 KB   at   06-10-2026 12:59:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.27 °C   Application  Private Memory Usage:  628324 KB   at   06-10-2026 13:00:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.37 °C   Application  Private Memory Usage:  654196 KB   at   06-10-2026 13:00:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.63 °C   Application  Private Memory Usage:  642656 KB   at   06-10-2026 13:00:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.78 °C   Application  Private Memory Usage:  633384 KB   at   06-10-2026 13:00:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.84 °C   Application  Private Memory Usage:  634428 KB   at   06-10-2026 13:01:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.00 °C   Application  Private Memory Usage:  634644 KB   at   06-10-2026 13:01:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.16 °C   Application  Private Memory Usage:  637488 KB   at   06-10-2026 13:01:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.27 °C   Application  Private Memory Usage:  654876 KB   at   06-10-2026 13:01:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.34 °C   Application  Private Memory Usage:  640860 KB   at   06-10-2026 13:02:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.53 °C   Application  Private Memory Usage:  640356 KB   at   06-10-2026 13:02:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.68 °C   Application  Private Memory Usage:  643648 KB   at   06-10-2026 13:02:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.78 °C   Application  Private Memory Usage:  644528 KB   at   06-10-2026 13:02:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.86 °C   Application  Private Memory Usage:  647212 KB   at   06-10-2026 13:03:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.92 °C   Application  Private Memory Usage:  641048 KB   at   06-10-2026 13:03:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.01 °C   Application  Private Memory Usage:  641644 KB   at   06-10-2026 13:03:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.14 °C   Application  Private Memory Usage:  641900 KB   at   06-10-2026 13:03:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.29 °C   Application  Private Memory Usage:  660396 KB   at   06-10-2026 13:04:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.29 °C   Application  Private Memory Usage:  644864 KB   at   06-10-2026 13:04:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.40 °C   Application  Private Memory Usage:  641572 KB   at   06-10-2026 13:04:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.52 °C   Application  Private Memory Usage:  647780 KB   at   06-10-2026 13:04:52
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 13:05:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:05:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:05:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:06:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:06:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:06:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:06:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:07:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:07:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:07:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:07:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:08:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:08:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:08:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:08:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:09:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:09:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  24.96 °C   Application  Private Memory Usage:  669968 KB   at   06-10-2026 13:09:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.14 °C   Application  Private Memory Usage:  637148 KB   at   06-10-2026 13:09:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  26.98 °C   Application  Private Memory Usage:  649904 KB   at   06-10-2026 13:10:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  27.57 °C   Application  Private Memory Usage:  637436 KB   at   06-10-2026 13:10:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.18 °C   Application  Private Memory Usage:  763844 KB   at   06-10-2026 13:10:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  28.63 °C   Application  Private Memory Usage:  755272 KB   at   06-10-2026 13:10:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.03 °C   Application  Private Memory Usage:  764776 KB   at   06-10-2026 13:11:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.53 °C   Application  Private Memory Usage:  764704 KB   at   06-10-2026 13:11:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.76 °C   Application  Private Memory Usage:  771432 KB   at   06-10-2026 13:11:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.11 °C   Application  Private Memory Usage:  773832 KB   at   06-10-2026 13:11:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.32 °C   Application  Private Memory Usage:  764672 KB   at   06-10-2026 13:12:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.65 °C   Application  Private Memory Usage:  776536 KB   at   06-10-2026 13:12:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.76 °C   Application  Private Memory Usage:  764788 KB   at   06-10-2026 13:12:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.12 °C   Application  Private Memory Usage:  765704 KB   at   06-10-2026 13:12:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.24 °C   Application  Private Memory Usage:  769744 KB   at   06-10-2026 13:13:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.36 °C   Application  Private Memory Usage:  764916 KB   at   06-10-2026 13:13:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.58 °C   Application  Private Memory Usage:  765700 KB   at   06-10-2026 13:13:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.68 °C   Application  Private Memory Usage:  773224 KB   at   06-10-2026 13:13:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.87 °C   Application  Private Memory Usage:  765696 KB   at   06-10-2026 13:14:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.04 °C   Application  Private Memory Usage:  764928 KB   at   06-10-2026 13:14:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.09 °C   Application  Private Memory Usage:  773152 KB   at   06-10-2026 13:14:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.21 °C   Application  Private Memory Usage:  734792 KB   at   06-10-2026 13:14:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.32 °C   Application  Private Memory Usage:  716288 KB   at   06-10-2026 13:15:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.32 °C   Application  Private Memory Usage:  711828 KB   at   06-10-2026 13:15:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.32 °C   Application  Private Memory Usage:  712408 KB   at   06-10-2026 13:15:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.32 °C   Application  Private Memory Usage:  709500 KB   at   06-10-2026 13:15:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.32 °C   Application  Private Memory Usage:  733316 KB   at   06-10-2026 13:16:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 13:16:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.14 °C   Application  Private Memory Usage:  825876 KB   at   06-10-2026 13:17:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.23 °C   Application  Private Memory Usage:  822020 KB   at   06-10-2026 13:17:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.32 °C   Application  Private Memory Usage:  818528 KB   at   06-10-2026 13:17:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.43 °C   Application  Private Memory Usage:  826084 KB   at   06-10-2026 13:17:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.48 °C   Application  Private Memory Usage:  816908 KB   at   06-10-2026 13:18:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.61 °C   Application  Private Memory Usage:  825512 KB   at   06-10-2026 13:18:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.62 °C   Application  Private Memory Usage:  818124 KB   at   06-10-2026 13:18:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.76 °C   Application  Private Memory Usage:  818252 KB   at   06-10-2026 13:18:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.78 °C   Application  Private Memory Usage:  830880 KB   at   06-10-2026 13:19:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.86 °C   Application  Private Memory Usage:  818248 KB   at   06-10-2026 13:19:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.91 °C   Application  Private Memory Usage:  818532 KB   at   06-10-2026 13:19:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.99 °C   Application  Private Memory Usage:  818216 KB   at   06-10-2026 13:19:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.12 °C   Application  Private Memory Usage:  818072 KB   at   06-10-2026 13:20:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.12 °C   Application  Private Memory Usage:  818136 KB   at   06-10-2026 13:20:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.17 °C   Application  Private Memory Usage:  818300 KB   at   06-10-2026 13:20:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  34.32 °C   Application  Private Memory Usage:  818368 KB   at   06-10-2026 13:20:50
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 13:21:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:21:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:21:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:21:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:22:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:22:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:22:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:22:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:23:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:23:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:23:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:23:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:24:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:24:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:24:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:24:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:25:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:25:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:25:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:25:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:26:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:26:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:26:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:26:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:27:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 13:27:23
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   06-10-2026 13:27:29
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   06-10-2026 16:36:48
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   06-10-2026 16:36:49
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   06-10-2026 16:37:04
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   06-10-2026 16:37:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:37:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:37:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:37:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:37:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:38:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:38:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:38:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:38:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:39:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:39:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:39:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:39:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:39:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:40:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:40:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:40:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:40:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:41:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:41:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:41:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:41:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:41:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:42:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:42:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:42:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:42:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:43:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:43:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:43:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:43:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:43:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:44:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:44:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:44:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:44:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:45:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:45:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:45:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:45:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:45:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:46:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:46:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:46:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:46:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:47:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:47:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:47:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:47:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:47:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:48:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:48:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:48:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:48:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:49:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:49:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:49:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:49:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:49:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:50:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:50:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:50:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:50:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:51:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   06-10-2026 16:51:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 16:51:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 16:51:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.89 °C   Application  Private Memory Usage:  1115568 KB   at   06-10-2026 16:51:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect Sucessfully   at   06-10-2026 16:51:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.89 °C   Application  Private Memory Usage:  1184012 KB   at   06-10-2026 16:52:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.86 °C   Application  Private Memory Usage:  1177696 KB   at   06-10-2026 16:52:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.94 °C   Application  Private Memory Usage:  769748 KB   at   06-10-2026 16:52:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.96 °C   Application  Private Memory Usage:  1158220 KB   at   06-10-2026 16:52:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  29.93 °C   Application  Private Memory Usage:  1158220 KB   at   06-10-2026 16:52:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.01 °C   Application  Private Memory Usage:  769064 KB   at   06-10-2026 16:52:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.04 °C   Application  Private Memory Usage:  782136 KB   at   06-10-2026 16:52:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.07 °C   Application  Private Memory Usage:  795532 KB   at   06-10-2026 16:52:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.11 °C   Application  Private Memory Usage:  781568 KB   at   06-10-2026 16:53:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.10 °C   Application  Private Memory Usage:  781644 KB   at   06-10-2026 16:53:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.14 °C   Application  Private Memory Usage:  781568 KB   at   06-10-2026 16:53:35
+
+CRITICAL: 
+rtsp://@@@@:@@@@/@@@@ RTSP Streaming URL  at   06-10-2026 16:53:39
+
+CRITICAL: 
+rtsp://@@@@:@@@@/@@@@ RTSP Streaming could be started  at   06-10-2026 16:53:39
+
+CRITICAL: 
+ RTSP Streaming started1  at   06-10-2026 16:53:39
+
+CRITICAL: 
+ RTSP Streaming stopped  at   06-10-2026 16:53:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.27 °C   Application  Private Memory Usage:  1062488 KB   at   06-10-2026 16:53:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.29 °C   Application  Private Memory Usage:  1014092 KB   at   06-10-2026 16:54:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.33 °C   Application  Private Memory Usage:  1021772 KB   at   06-10-2026 16:54:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.36 °C   Application  Private Memory Usage:  1021940 KB   at   06-10-2026 16:54:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.39 °C   Application  Private Memory Usage:  1022036 KB   at   06-10-2026 16:54:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.44 °C   Application  Private Memory Usage:  1014780 KB   at   06-10-2026 16:55:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.52 °C   Application  Private Memory Usage:  1020776 KB   at   06-10-2026 16:55:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.50 °C   Application  Private Memory Usage:  1014588 KB   at   06-10-2026 16:55:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.59 °C   Application  Private Memory Usage:  1021084 KB   at   06-10-2026 16:55:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.72 °C   Application  Private Memory Usage:  1014800 KB   at   06-10-2026 16:56:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.71 °C   Application  Private Memory Usage:  1014836 KB   at   06-10-2026 16:56:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.81 °C   Application  Private Memory Usage:  1014540 KB   at   06-10-2026 16:56:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.88 °C   Application  Private Memory Usage:  1014572 KB   at   06-10-2026 16:56:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.96 °C   Application  Private Memory Usage:  1014924 KB   at   06-10-2026 16:57:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  30.96 °C   Application  Private Memory Usage:  1014896 KB   at   06-10-2026 16:57:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.06 °C   Application  Private Memory Usage:  1028072 KB   at   06-10-2026 16:57:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.10 °C   Application  Private Memory Usage:  1027728 KB   at   06-10-2026 16:57:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.15 °C   Application  Private Memory Usage:  1027824 KB   at   06-10-2026 16:58:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.21 °C   Application  Private Memory Usage:  1027756 KB   at   06-10-2026 16:58:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.28 °C   Application  Private Memory Usage:  1034172 KB   at   06-10-2026 16:58:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.37 °C   Application  Private Memory Usage:  1040524 KB   at   06-10-2026 16:58:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.40 °C   Application  Private Memory Usage:  1034984 KB   at   06-10-2026 16:59:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.53 °C   Application  Private Memory Usage:  1028768 KB   at   06-10-2026 16:59:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.65 °C   Application  Private Memory Usage:  1027820 KB   at   06-10-2026 16:59:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.69 °C   Application  Private Memory Usage:  1027820 KB   at   06-10-2026 16:59:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.74 °C   Application  Private Memory Usage:  1027816 KB   at   06-10-2026 17:00:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.89 °C   Application  Private Memory Usage:  1027368 KB   at   06-10-2026 17:00:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.87 °C   Application  Private Memory Usage:  1035024 KB   at   06-10-2026 17:00:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.98 °C   Application  Private Memory Usage:  1027696 KB   at   06-10-2026 17:00:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  31.99 °C   Application  Private Memory Usage:  1027720 KB   at   06-10-2026 17:01:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.14 °C   Application  Private Memory Usage:  1035252 KB   at   06-10-2026 17:01:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.12 °C   Application  Private Memory Usage:  1027332 KB   at   06-10-2026 17:01:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.17 °C   Application  Private Memory Usage:  1027448 KB   at   06-10-2026 17:01:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.28 °C   Application  Private Memory Usage:  1027668 KB   at   06-10-2026 17:02:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.34 °C   Application  Private Memory Usage:  1027700 KB   at   06-10-2026 17:02:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.38 °C   Application  Private Memory Usage:  1027708 KB   at   06-10-2026 17:02:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.48 °C   Application  Private Memory Usage:  1027868 KB   at   06-10-2026 17:02:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.54 °C   Application  Private Memory Usage:  1034152 KB   at   06-10-2026 17:03:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.66 °C   Application  Private Memory Usage:  1029004 KB   at   06-10-2026 17:03:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.66 °C   Application  Private Memory Usage:  1027836 KB   at   06-10-2026 17:03:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.67 °C   Application  Private Memory Usage:  1008068 KB   at   06-10-2026 17:03:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.71 °C   Application  Private Memory Usage:  1007772 KB   at   06-10-2026 17:04:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.78 °C   Application  Private Memory Usage:  1007648 KB   at   06-10-2026 17:04:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.95 °C   Application  Private Memory Usage:  1007776 KB   at   06-10-2026 17:04:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  32.96 °C   Application  Private Memory Usage:  1007836 KB   at   06-10-2026 17:04:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.05 °C   Application  Private Memory Usage:  1007964 KB   at   06-10-2026 17:05:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.09 °C   Application  Private Memory Usage:  1008028 KB   at   06-10-2026 17:05:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.16 °C   Application  Private Memory Usage:  1008028 KB   at   06-10-2026 17:05:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Working good    Camera VTEMP  33.17 °C   Application  Private Memory Usage:  1007744 KB   at   06-10-2026 17:05:50
+
+CRITICAL: 
+Camera THERMCAM 640,serial number - 2026-01-03-04-1115,ip - 192.168.1.115, detected under cam state 4 and counter reached to 1.  at   06-10-2026 17:06:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:06:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:06:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:06:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:07:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:07:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:07:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:07:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:08:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:08:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:08:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:08:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:09:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:09:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:09:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:09:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:10:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:10:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:10:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:10:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:11:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:11:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:11:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:11:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:12:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:12:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:12:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:12:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:13:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:13:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:13:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:13:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:14:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:14:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:14:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:14:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:15:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:15:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:15:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:15:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:16:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:16:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:16:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:16:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:17:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:17:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:17:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:17:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:18:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:18:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:18:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:19:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:19:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:19:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:19:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:20:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:20:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:20:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:20:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:21:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:21:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:21:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:21:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera Status  Fail    at   06-10-2026 17:22:03
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   06-10-2026 17:22:10
+

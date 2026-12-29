@@ -1,0 +1,4473 @@
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 15:29:22
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 15:29:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:29:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:29:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:30:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:30:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:31:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:31:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:31:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:31:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:32:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:32:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:33:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:33:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:33:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:33:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:34:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:34:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:35:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:35:00
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 15:35:16
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 15:35:24
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 15:35:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:35:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:35:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:36:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:36:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:37:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:37:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:37:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:37:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:37:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:38:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:38:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:38:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:39:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:39:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:39:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:39:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:39:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:39:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:40:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:40:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:40:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:40:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:41:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:41:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:41:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:41:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:41:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:41:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:42:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:42:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:42:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:43:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:43:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:43:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:43:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:43:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:43:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:44:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:44:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:44:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:45:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:45:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:45:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:45:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:45:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:45:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:46:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:46:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:46:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:47:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:47:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:47:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:47:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:47:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:47:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:48:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:48:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:48:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:49:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:49:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:49:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:49:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:49:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:49:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:50:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:50:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:50:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:51:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:51:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:51:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:51:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:51:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:51:43
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 15:52:18
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 15:52:21
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 15:52:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:52:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:52:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:53:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:53:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:53:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:53:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:54:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:54:37
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 15:54:58
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 15:55:20
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 15:55:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:55:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:55:36
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 15:55:40
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 15:56:46
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 15:57:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 15:57:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 15:57:02
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 15:57:11
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 16:01:04
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 16:01:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:01:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:01:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:02:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:02:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:02:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:02:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:03:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:03:20
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 16:03:32
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 16:24:16
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 16:24:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:24:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:24:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:25:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:25:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:25:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:25:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:26:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:26:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:27:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:27:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:27:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:27:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:28:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:28:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:29:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:29:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:29:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:29:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:30:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:30:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:31:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:31:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:31:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:31:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:32:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:32:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:33:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:33:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:33:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:33:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:34:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:34:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:35:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:35:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:35:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:35:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:36:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:36:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:37:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:37:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:37:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:37:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:38:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:38:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:38:57
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 16:39:04
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 16:41:02
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 16:41:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:41:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:41:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:41:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:41:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:42:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:42:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:42:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:43:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:43:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:43:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:43:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:43:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:44:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:44:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:44:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:45:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:45:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:45:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:46:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:46:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:46:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:46:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:46:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:47:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:47:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:47:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:48:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:48:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:48:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:48:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:48:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:49:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:49:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:49:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:50:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:50:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:50:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:50:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:50:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:51:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:51:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:51:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:52:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:52:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:52:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:52:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:52:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:53:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:53:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:53:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:54:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:54:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:54:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:54:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:54:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:55:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:55:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:55:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:56:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:56:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:56:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:56:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:56:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:57:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:57:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:57:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:58:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:58:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:58:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:58:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:58:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:59:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 16:59:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 16:59:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:00:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:00:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:00:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:00:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:00:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:01:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:01:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:01:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:07
+
+CRITICAL: 
+  ACCUOPT  Infraview  2.5 Started Sucessfully     at   05-10-2026 17:02:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:02:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:02:09
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:16
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:21
+
+CRITICAL: 
+Successfully initialized streaming docks, initializeStreamingDock() returns true.  at   05-10-2026 17:02:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:02:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:28
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:35
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:42
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:02:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:02:50
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:57
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:02:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:03:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:04
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:11
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:23
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:24
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:25
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:26
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:27
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:29
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:03:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:03:30
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:31
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:32
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:33
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:34
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:36
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:37
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:38
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:39
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:40
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:41
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:03:43
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:44
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:45
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:46
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:47
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:48
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:49
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:51
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:52
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:53
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:54
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:55
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:56
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:58
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:03:59
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:00
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:01
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:02
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:03
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:05
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:06
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:07
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:08
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:04:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 160    2026-01-03-02-1025    Camera  connect  Fail    at   05-10-2026 17:04:10
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:11
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 17:04:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:12
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:13
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:14
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:15
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:17
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:18
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:19
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:20
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:21
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:22
+
+CRITICAL: 
+  ACCUOPT     THERMCAM 640    2026-01-03-04-1115    Camera  connect  Fail    at   05-10-2026 17:04:23
+
+CRITICAL: 
+ACCUOPT  Infraview  2.0 Software Closed by User.  at   05-10-2026 17:04:24
+

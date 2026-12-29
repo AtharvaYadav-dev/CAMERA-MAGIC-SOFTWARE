@@ -1,0 +1,8 @@
+192.168.1.109: Tue Dec 29 11:16:13 2026
+
+SetSystemIP() executed: Tue Dec 29 11:16:13 2026
+
+Bind success, code : 0 for broadcast between PC IP: 192.168.1.109, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Tue Dec 29 11:16:13 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Tue Dec 29 11:16:16 2026
+

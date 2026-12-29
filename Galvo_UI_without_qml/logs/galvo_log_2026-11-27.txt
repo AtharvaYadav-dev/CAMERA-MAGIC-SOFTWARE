@@ -1,0 +1,75 @@
+[15:07:25] INIT_CARD (MOCK)
+[15:07:25] ENSURE_GALVO_READY
+[15:07:25] SET_IO pin=0 state=0
+[15:07:25] LASER_OFF (DO1=0)
+[15:07:25] MOVE_XY 32767 32767 SPEED=20000
+[15:07:25] SEND_BUFFER
+[15:22:49] 
+========================================
+[15:22:49] EXECUTION BATCH START (Loops: 1)
+[15:22:49] ========================================
+[15:22:49] EXECUTION FINISHED: Sent 4 Mark commands and 1 Jump commands in 0.12 seconds.
+[15:22:49] ========================================
+
+[15:22:50] 
+========================================
+[15:22:50] EXECUTION BATCH START (Loops: 1)
+[15:22:50] ========================================
+[15:22:50] EXECUTION FINISHED: Sent 4 Mark commands and 1 Jump commands in 0.12 seconds.
+[15:22:50] ========================================
+
+[15:22:51] 
+========================================
+[15:22:51] EXECUTION BATCH START (Loops: 1)
+[15:22:51] ========================================
+[15:22:51] EXECUTION FINISHED: Sent 4 Mark commands and 1 Jump commands in 0.13 seconds.
+[15:22:51] ========================================
+
+[16:57:26] INIT_CARD (MOCK)
+[16:57:26] ENSURE_GALVO_READY
+[16:57:26] SET_IO pin=0 state=0
+[16:57:26] LASER_OFF (DO1=0)
+[16:57:26] MOVE_XY 32767 32767 SPEED=20000
+[16:57:26] SEND_BUFFER
+[16:57:56] INIT_CARD (MOCK)
+[16:57:56] ENSURE_GALVO_READY
+[16:57:56] SET_IO pin=0 state=0
+[16:57:56] LASER_OFF (DO1=0)
+[16:57:56] MOVE_XY 32767 32767 SPEED=20000
+[16:57:56] SEND_BUFFER
+[16:58:44] INIT_CARD (MOCK)
+[16:58:44] ENSURE_GALVO_READY
+[16:58:44] SET_IO pin=0 state=0
+[16:58:44] LASER_OFF (DO1=0)
+[16:58:44] MOVE_XY 32767 32767 SPEED=20000
+[16:58:44] SEND_BUFFER
+[17:12:11] INIT_CARD (MOCK)
+[17:12:11] ENSURE_GALVO_READY
+[17:12:11] SET_IO pin=0 state=0
+[17:12:11] LASER_OFF (DO1=0)
+[17:12:11] MOVE_XY 32767 32767 SPEED=20000
+[17:12:11] SEND_BUFFER
+[17:14:55] INIT_CARD (MOCK)
+[17:14:55] ENSURE_GALVO_READY
+[17:14:55] SET_IO pin=0 state=0
+[17:14:55] LASER_OFF (DO1=0)
+[17:14:55] MOVE_XY 32767 32767 SPEED=20000
+[17:14:55] SEND_BUFFER
+[17:14:59] INIT_CARD (MOCK)
+[17:14:59] ENSURE_GALVO_READY
+[17:14:59] SET_IO pin=0 state=0
+[17:14:59] LASER_OFF (DO1=0)
+[17:14:59] MOVE_XY 32767 32767 SPEED=20000
+[17:14:59] SEND_BUFFER
+[17:15:19] INIT_CARD (MOCK)
+[17:15:19] ENSURE_GALVO_READY
+[17:15:19] SET_IO pin=0 state=0
+[17:15:19] LASER_OFF (DO1=0)
+[17:15:19] MOVE_XY 32767 32767 SPEED=20000
+[17:15:19] SEND_BUFFER
+[17:15:28] INIT_CARD (MOCK)
+[17:15:28] ENSURE_GALVO_READY
+[17:15:28] SET_IO pin=0 state=0
+[17:15:28] LASER_OFF (DO1=0)
+[17:15:28] MOVE_XY 32767 32767 SPEED=20000
+[17:15:28] SEND_BUFFER

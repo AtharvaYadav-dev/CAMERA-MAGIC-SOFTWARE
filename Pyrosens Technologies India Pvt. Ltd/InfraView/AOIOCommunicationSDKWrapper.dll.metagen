@@ -1,0 +1,38 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly AOIOCommunicationSDKWrapper, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class AOIOCommunicationSDKWrapper.AO_IO_DETAILS: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 ID : Public
+    Int32 m_handle : Public
+    System.String m_ipAddress : Public
+    System.String m_serialNumber : Public
+    System.String m_systemIP : Public
+    Int32 m_ioPort : Public
+    System.String ioName : Public
+    Int32 status : Public
+    Boolean lastPingStatus : Public
+    Int32 isActive : Public
+Class AOIOCommunicationSDKWrapper.AOIOCommunicationSDK: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    discoverIOModules(String): PrivateScope, Public, HideBySig
+    getDiscoveredIOCount(): PrivateScope, Public, HideBySig
+    getDiscoveredIOList(AO_IO_DETAILS[]): PrivateScope, Public, HideBySig
+    initializeIO(String, Int32): PrivateScope, Public, HideBySig
+    setSystemIP(Int32, String): PrivateScope, Public, HideBySig
+    startIOCommunication(Int32): PrivateScope, Public, HideBySig
+    stopIOCommunicaiton(Int32): PrivateScope, Public, HideBySig
+    sendAnalogData(Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    sendDOData(Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    setAnalogParameters(Int32, Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    getDIData(Int32, Int32): PrivateScope, Public, HideBySig

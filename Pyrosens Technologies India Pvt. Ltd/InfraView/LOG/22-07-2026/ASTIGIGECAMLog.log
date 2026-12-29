@@ -1,0 +1,24 @@
+192.168.1.1: Wed Jul 22 12:30:50 2026
+
+SetSystemIP() executed: Wed Jul 22 12:30:50 2026
+
+Bind success, code : 0 for broadcast between PC IP: 192.168.1.1, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Wed Jul 22 12:30:50 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Wed Jul 22 12:30:53 2026
+
+192.168.1.1: Wed Jul 22 14:42:41 2026
+
+SetSystemIP() executed: Wed Jul 22 14:42:41 2026
+
+Bind success, code : 0 for broadcast between PC IP: 192.168.1.1, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Wed Jul 22 14:42:41 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Wed Jul 22 14:42:44 2026
+
+192.168.1.1: Wed Jul 22 14:45:12 2026
+
+SetSystemIP() executed: Wed Jul 22 14:45:12 2026
+
+Bind success, code : 0 for broadcast between PC IP: 192.168.1.1, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Wed Jul 22 14:45:12 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Wed Jul 22 14:45:15 2026
+

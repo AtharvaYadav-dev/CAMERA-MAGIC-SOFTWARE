@@ -1,0 +1,80 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly AOCameraSDKWrapper, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly AOThermalData, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class AOCameraSDKWrapper.CACCUOPTCamWrapper: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    discoverCameras(String): PrivateScope, Public, HideBySig
+    getDiscoveredCameraCount(): PrivateScope, Public, HideBySig
+    getDiscoveredCameraList(AO_CAMERA_DETAILS[]): PrivateScope, Public, HideBySig
+    initializeCamera(String, String, Int32): PrivateScope, Public, HideBySig
+    getCameraType(Int32): PrivateScope, Public, HideBySig
+    setSystemIP(Int32, String): PrivateScope, Public, HideBySig
+    setSystemMacAddress(Int32, String): PrivateScope, Public, HideBySig
+    setCameraIP(Int32, String): PrivateScope, Public, HideBySig
+    startCamera(Int32): PrivateScope, Public, HideBySig
+    startStreaming(Int32): PrivateScope, Public, HideBySig
+    stopStreaming(Int32): PrivateScope, Public, HideBySig
+    disconnectCamera(Int32): PrivateScope, Public, HideBySig
+    setTemperatureRange(Int32, Int32): PrivateScope, Public, HideBySig
+    getTemperatureRange(Int32, Single&, Single&): PrivateScope, Public, HideBySig
+    operateShutter(Int32): PrivateScope, Public, HideBySig
+    sendHeartbeatCommand(Int32): PrivateScope, Public, HideBySig
+    focusIN(Int32): PrivateScope, Public, HideBySig
+    focusOUT(Int32): PrivateScope, Public, HideBySig
+    setThermalPallete(Int32, Int32): PrivateScope, Public, HideBySig
+    startDataArchiving(Int32): PrivateScope, Public, HideBySig
+    stopDataArchiving(Int32): PrivateScope, Public, HideBySig
+    getCameraTemperature(Int32): PrivateScope, Public, HideBySig
+    setEmissivity(Int32, Double): PrivateScope, Public, HideBySig
+    getCurrentFrame(Int32, Single[], Byte[]): PrivateScope, Public, HideBySig
+    setDataStorageDirectory(Int32, String): PrivateScope, Public, HideBySig
+    setMirrorImage(Int32, Int32): PrivateScope, Public, HideBySig
+    setFlipImage(Int32, Int32): PrivateScope, Public, HideBySig
+    setPaletteInvert(Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    changeCameraIP(Int32, String): PrivateScope, Public, HideBySig
+    setTemperatureUnit(Int32, Int32): PrivateScope, Public, HideBySig
+    getTemperatureUnit(Int32): PrivateScope, Public, HideBySig
+    getFrameTemperature(Int32, Single&, Single&): PrivateScope, Public, HideBySig
+    getCameraParameters(Int32, Int32): PrivateScope, Public, HideBySig
+    setAutoPaletting(Int32, Boolean(HasFieldMarshal), Single, Single): PrivateScope, Public, HideBySig
+    getTemperatureRangeDetail(Int32, Int32, Single&, Single&): PrivateScope, Public, HideBySig
+    setAnalogSetting(Int32, Int32): PrivateScope, Public, HideBySig
+    setAlarmSettings(Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    getCameraParams(Int32, AO_CAMERA_PARAMS): PrivateScope, Public, HideBySig
+    sendAnalogData(Int32, Int32): PrivateScope, Public, HideBySig
+    setIsotherms(Int32, AO_ISOTHERM_SETTINGS[], Int32): PrivateScope, Public, HideBySig
+    getCameraStatus(Int32): PrivateScope, Public, HideBySig
+    enableLinescanning(Int32): PrivateScope, Public, HideBySig
+    disableLinescanning(Int32): PrivateScope, Public, HideBySig
+    checkIfLinesacnning(Int32): PrivateScope, Public, HideBySig
+    computeLsImage(Int32, Int32&, Int32&): PrivateScope, Public, HideBySig
+    getLsFrame(Int32, Single[], Byte[], Int32&, Int32&): PrivateScope, Public, HideBySig
+    saveROIIndexInDatabase(Int32, Int32, Int32, Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    deleteROIData(Int32, Int32): PrivateScope, Public, HideBySig
+    updateRoiIndexData(Int32, Int32, Int32, Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    computationFlag(Int32, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    setCameraID(Int32, Int32): PrivateScope, Public, HideBySig
+    getSDKVersion(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    updateTemperatureRange(Int32, Int32): PrivateScope, Public, HideBySig
+    getThermalPallete(Int32, Int32&): PrivateScope, Public, HideBySig
+    updateEmissivity(Int32, Double): PrivateScope, Public, HideBySig
+    getEmissivity(Int32, Single&): PrivateScope, Public, HideBySig
+    setVisualCamImage(Int32, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    getVisualCamImage(Int32): PrivateScope, Public, HideBySig
+    getROIList(Int32, AO_ROI_LIST_DATA[], Int32&): PrivateScope, Public, HideBySig
+    getROIComputedDataList(Int32, AO_ROI_COMPUTED_DATA[], Int32&): PrivateScope, Public, HideBySig
+    updateROIPropertyData(Int32, Int32, AO_ROI_LIST_DATA): PrivateScope, Public, HideBySig
+    reloadROIDataInfo(Int32): PrivateScope, Public, HideBySig
+    setPolygonRoiIndexes(Int32, Int32, Int32, String): PrivateScope, Public, HideBySig
+    updateRoiListData(Int32, Int32, Int32, Int32, Int32, Int32, String): PrivateScope, Public, HideBySig

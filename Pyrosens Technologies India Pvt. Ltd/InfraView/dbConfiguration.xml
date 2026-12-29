@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AOCONFIGS>
+<CONNECTIONSTRING>Driver={ODBC Driver 17 for SQL Server};Server=DESKTOP-RR5SK3L;Initial Catalog=AOINFRAVIEWDB;UID=AOHarsh;PWD=12345678;</CONNECTIONSTRING>
+<CONNECTIONSTRING1>Data Source=DESKTOP-RR5SK3L;Initial Catalog=AOINFRAVIEWDB;User ID=AOHarsh;Password=12345678;MultipleActiveResultSets=True;</CONNECTIONSTRING1>
+<DrawROIInSDK>0</DrawROIInSDK>
+<ROIComputedDataSaveMSSQL>0</ROIComputedDataSaveMSSQL>
+<ROIComputationTimeInMS>600</ROIComputationTimeInMS>
+<DBInUse>1</DBInUse>
+<isDataBulkInsert>1</isDataBulkInsert>
+<ReadDataFromConfigManger>0</ReadDataFromConfigManger>
+</AOCONFIGS>
+ 

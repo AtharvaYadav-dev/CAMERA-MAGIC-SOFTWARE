@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="stocks.xsl"?>
+
+<temprange1>
+  <lowest>-20</lowest>
+  <highest>120</highest>
+  <isActive>1</isActive>
+<EFactor>9945</EFactor>
+<MaxCount>2310</MaxCount>
+<MinCount>-2598</MinCount>
+</temprange1>
+
+<temprange2>
+  <lowest>0</lowest>
+  <highest>250</highest>
+  <isActive>0</isActive>
+</temprange2>
+
+<temprange3>
+  <lowest>0</lowest>
+  <highest>500</highest>  
+  <isActive>0</isActive>
+</temprange3>
+
+<temprange4>
+  <lowest>100</lowest>
+  <highest>1000</highest>
+  <isActive>0</isActive>
+</temprange4>
+
+<temprange5>
+  <lowest>100</lowest>
+  <highest>1500</highest>  
+  <isActive>0</isActive>
+</temprange5>
+
+<temprange6>
+  <lowest>400</lowest>
+  <highest>1700</highest>  
+  <isActive>1</isActive>
+</temprange6>

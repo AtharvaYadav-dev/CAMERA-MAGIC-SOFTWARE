@@ -1,0 +1,6 @@
+<service>
+  <id>rtsp-simple-server</id>
+  <name>rtsp-simple-server</name>
+  <description>Simple RTSP Streamer</description>
+  <executable>rtsp-simple-server.exe</executable>
+</service>

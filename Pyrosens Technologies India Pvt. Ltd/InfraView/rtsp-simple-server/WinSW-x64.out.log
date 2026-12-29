@@ -1,0 +1,774 @@
+[90m2024/05/06 17:32:12 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2024/05/06 17:32:12 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2024/05/06 17:32:12 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2024/05/06 17:32:12 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2024/05/06 17:32:12 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47683] opened
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47683] closed (no one is publishing to path 'cam1')
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47684] opened
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [session f7929639] created by 127.0.0.1:47684
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47684] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [session f7929639] destroyed (not in use)
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47685] opened
+[90m2024/05/06 17:32:25 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47685] closed (EOF)
+[90m2024/05/06 17:32:37 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:47687] opened
+[90m2024/05/06 17:32:37 [0m[32mINF[0m [RTSP] [session c140333b] created by 192.168.1.1:47687
+[90m2024/05/06 17:32:38 [0m[32mINF[0m [RTSP] [session c140333b] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2024/05/06 17:32:52 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47696] opened
+[90m2024/05/06 17:32:52 [0m[32mINF[0m [RTSP] [session 80a0fdb9] created by 127.0.0.1:47696
+[90m2024/05/06 17:32:52 [0m[32mINF[0m [RTSP] [session 80a0fdb9] is reading from path 'cam1', with UDP, 1 track (H264)
+[90m2024/05/06 17:32:53 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:47687] closed (read tcp 192.168.1.1:8554->192.168.1.1:47687: wsarecv: An existing connection was forcibly closed by the remote host.)
+[90m2024/05/06 17:33:02 [0m[32mINF[0m [RTSP] [session 80a0fdb9] destroyed (torn down by 127.0.0.1:47696)
+[90m2024/05/06 17:33:02 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47696] closed (read tcp 127.0.0.1:8554->127.0.0.1:47696: wsarecv: An established connection was aborted by the software in your host machine.)
+[90m2024/05/06 17:33:02 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47697] opened
+[90m2024/05/06 17:33:02 [0m[32mINF[0m [RTSP] [session a87376f4] created by 127.0.0.1:47697
+[90m2024/05/06 17:33:02 [0m[32mINF[0m [RTSP] [session a87376f4] is reading from path 'cam1', with TCP, 1 track (H264)
+[90m2024/05/06 17:33:03 [0m[32mINF[0m [RTSP] [session c140333b] destroyed (session timed out)
+[90m2024/05/06 17:33:03 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47697] closed (terminated)
+[90m2024/05/06 17:33:03 [0m[32mINF[0m [RTSP] [session a87376f4] destroyed (terminated)
+[90m2024/05/06 17:33:13 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47698] opened
+[90m2024/05/06 17:33:13 [0m[32mINF[0m [RTSP] [conn 127.0.0.1:47698] closed (EOF)
+[90m2025/06/09 15:52:48 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/09 15:52:48 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/09 15:52:48 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/09 15:52:48 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/09 15:52:48 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/09 15:52:54 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:53988] opened
+[90m2025/06/09 15:52:54 [0m[32mINF[0m [RTSP] [session 6742df54] created by 192.168.1.1:53988
+[90m2025/06/09 15:52:55 [0m[32mINF[0m [RTSP] [session 6742df54] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 15:53:04 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:53988] closed (read tcp 192.168.1.1:8554->192.168.1.1:53988: wsarecv: An existing connection was forcibly closed by the remote host.)
+[90m2025/06/09 15:53:14 [0m[32mINF[0m [RTSP] [session 6742df54] destroyed (session timed out)
+[90m2025/06/09 16:00:26 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54036] opened
+[90m2025/06/09 16:00:28 [0m[32mINF[0m [RTSP] [session aa0bce71] created by 192.168.1.1:54036
+[90m2025/06/09 16:00:29 [0m[32mINF[0m [RTSP] [session aa0bce71] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 16:00:35 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54037] opened
+[90m2025/06/09 16:00:35 [0m[32mINF[0m [RTSP] [session 61d06011] created by 192.168.1.1:54037
+[90m2025/06/09 16:00:35 [0m[32mINF[0m [RTSP] [session 61d06011] is reading from path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 16:02:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54037] closed (terminated)
+[90m2025/06/09 16:02:02 [0m[32mINF[0m [RTSP] [session 61d06011] destroyed (terminated)
+[90m2025/06/09 16:02:02 [0m[32mINF[0m [RTSP] [session aa0bce71] destroyed (torn down by 192.168.1.1:54036)
+[90m2025/06/09 16:02:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54036] closed (EOF)
+[90m2025/06/09 16:02:14 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54174] opened
+[90m2025/06/09 16:02:14 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54174] closed (EOF)
+[90m2025/06/09 16:05:32 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54212] opened
+[90m2025/06/09 16:05:33 [0m[32mINF[0m [RTSP] [session fd1e7461] created by 192.168.1.1:54212
+[90m2025/06/09 16:05:34 [0m[32mINF[0m [RTSP] [session fd1e7461] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 16:05:37 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54213] opened
+[90m2025/06/09 16:05:37 [0m[32mINF[0m [RTSP] [session 5f52bac5] created by 192.168.1.1:54213
+[90m2025/06/09 16:05:37 [0m[32mINF[0m [RTSP] [session 5f52bac5] is reading from path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 16:07:46 [0m[32mINF[0m [RTSP] [session 5f52bac5] destroyed (torn down by 192.168.1.1:54213)
+[90m2025/06/09 16:07:46 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54213] closed (read tcp 192.168.1.1:8554->192.168.1.1:54213: wsarecv: An established connection was aborted by the software in your host machine.)
+[90m2025/06/09 16:17:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54212] closed (EOF)
+[90m2025/06/09 16:17:50 [0m[32mINF[0m [RTSP] [session fd1e7461] destroyed (not in use)
+[90m2025/06/09 16:18:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54706] opened
+[90m2025/06/09 16:18:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54706] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:18:46 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54707] opened
+[90m2025/06/09 16:18:46 [0m[32mINF[0m [RTSP] [session a11b191e] created by 192.168.1.1:54707
+[90m2025/06/09 16:18:46 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54707] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:18:46 [0m[32mINF[0m [RTSP] [session a11b191e] destroyed (not in use)
+[90m2025/06/09 16:18:46 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54708] opened
+[90m2025/06/09 16:18:46 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54708] closed (EOF)
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54711] opened
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54711] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54712] opened
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [session 982d25bb] created by 192.168.1.1:54712
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54712] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [session 982d25bb] destroyed (not in use)
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54713] opened
+[90m2025/06/09 16:18:57 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54713] closed (EOF)
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54714] opened
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54714] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54715] opened
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [session b4eef4c3] created by 192.168.1.1:54715
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54715] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [session b4eef4c3] destroyed (not in use)
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54716] opened
+[90m2025/06/09 16:19:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54716] closed (EOF)
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54726] opened
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54726] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54727] opened
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [session 00276abe] created by 192.168.1.1:54727
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54727] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [session 00276abe] destroyed (not in use)
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54728] opened
+[90m2025/06/09 16:19:59 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54728] closed (EOF)
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54755] opened
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54755] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54756] opened
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [session c75ea1b3] created by 192.168.1.1:54756
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54756] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [session c75ea1b3] destroyed (not in use)
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54757] opened
+[90m2025/06/09 16:22:56 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54757] closed (EOF)
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54763] opened
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54763] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54764] opened
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [session cd4ce4c0] created by 192.168.1.1:54764
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54764] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [session cd4ce4c0] destroyed (not in use)
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54765] opened
+[90m2025/06/09 16:23:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54765] closed (EOF)
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54868] opened
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54868] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54869] opened
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [session c7095a4f] created by 192.168.1.1:54869
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54869] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [session c7095a4f] destroyed (not in use)
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54870] opened
+[90m2025/06/09 16:24:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54870] closed (EOF)
+[90m2025/06/09 16:24:36 [0m[32mINF[0m shutting down gracefully
+[90m2025/06/09 16:24:36 [0m[32mINF[0m [RTSP] listener is closing
+[90m2025/06/09 16:24:36 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2025/06/09 16:24:36 [0m[32mINF[0m [HLS] listener is closing
+[90m2025/06/09 16:24:36 [0m[32mINF[0m [RTMP] listener is closing
+[90m2025/06/09 16:24:36 [0m[32mINF[0m waiting for external commands
+[90m2025/06/09 16:24:39 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/09 16:24:39 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/09 16:24:39 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/09 16:24:39 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/09 16:24:39 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54877] opened
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54877] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54878] opened
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [session 91f62462] created by 192.168.1.1:54878
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54878] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [session 91f62462] destroyed (not in use)
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54879] opened
+[90m2025/06/09 16:24:44 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54879] closed (EOF)
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54895] opened
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54895] closed (no one is publishing to path 'Cam1')
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54896] opened
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [session bf535aa3] created by 192.168.1.1:54896
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [session bf535aa3] destroyed (not in use)
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54896] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54897] opened
+[90m2025/06/09 16:26:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54897] closed (EOF)
+[90m2025/06/09 16:28:12 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54907] opened
+[90m2025/06/09 16:28:13 [0m[32mINF[0m [RTSP] [session 7d2cc583] created by 192.168.1.1:54907
+[90m2025/06/09 16:28:14 [0m[32mINF[0m [RTSP] [session 7d2cc583] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 16:28:24 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54913] opened
+[90m2025/06/09 16:28:24 [0m[32mINF[0m [RTSP] [session f5d69afd] created by 192.168.1.1:54913
+[90m2025/06/09 16:28:24 [0m[32mINF[0m [RTSP] [session f5d69afd] is reading from path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/09 16:31:16 [0m[32mINF[0m [RTSP] [session f5d69afd] destroyed (torn down by 192.168.1.1:54913)
+[90m2025/06/09 16:31:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54913] closed (read tcp 192.168.1.1:8554->192.168.1.1:54913: wsarecv: An established connection was aborted by the software in your host machine.)
+[90m2025/06/09 16:31:24 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54907] closed (terminated)
+[90m2025/06/09 16:31:24 [0m[32mINF[0m [RTSP] [session 7d2cc583] destroyed (session timed out)
+[90m2025/06/10 09:42:26 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:53445] opened
+[90m2025/06/10 09:42:27 [0m[32mINF[0m [RTSP] [session f1662dc5] created by 192.168.1.1:53445
+[90m2025/06/10 09:42:28 [0m[32mINF[0m [RTSP] [session f1662dc5] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/10 09:43:05 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:53445] closed (EOF)
+[90m2025/06/10 09:43:05 [0m[32mINF[0m [RTSP] [session f1662dc5] destroyed (not in use)
+[90m2025/06/10 09:47:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:53568] opened
+[90m2025/06/10 09:47:46 [0m[32mINF[0m [RTSP] [session e62889f8] created by 192.168.1.1:53568
+[90m2025/06/10 09:47:47 [0m[32mINF[0m [RTSP] [session e62889f8] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/10 09:51:14 [0m[32mINF[0m [RTSP] [session e62889f8] destroyed (torn down by 192.168.1.1:53568)
+[90m2025/06/10 09:51:14 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:53568] closed (EOF)
+[90m2025/06/10 11:17:06 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54482] opened
+[90m2025/06/10 11:17:07 [0m[32mINF[0m [RTSP] [session 34b7e180] created by 192.168.1.1:54482
+[90m2025/06/10 11:17:08 [0m[32mINF[0m [RTSP] [session 34b7e180] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/10 11:22:42 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54482] closed (terminated)
+[90m2025/06/10 11:22:42 [0m[32mINF[0m [RTSP] [session 34b7e180] destroyed (session timed out)
+[90m2025/06/10 11:24:08 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54656] opened
+[90m2025/06/10 11:24:09 [0m[32mINF[0m [RTSP] [session 0b577e12] created by 192.168.1.1:54656
+[90m2025/06/10 11:24:10 [0m[32mINF[0m [RTSP] [session 0b577e12] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/10 11:42:17 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54656] closed (terminated)
+[90m2025/06/10 11:42:17 [0m[32mINF[0m [RTSP] [session 0b577e12] destroyed (session timed out)
+[90m2025/06/10 11:43:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54917] opened
+[90m2025/06/10 11:43:01 [0m[32mINF[0m [RTSP] [session 5822ce55] created by 192.168.1.1:54917
+[90m2025/06/10 11:43:02 [0m[32mINF[0m [RTSP] [session 5822ce55] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/10 11:44:26 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54917] closed (EOF)
+[90m2025/06/10 11:44:26 [0m[32mINF[0m [RTSP] [session 5822ce55] destroyed (not in use)
+[90m2025/06/10 13:49:11 [0m[32mINF[0m shutting down gracefully
+[90m2025/06/10 13:49:11 [0m[32mINF[0m [RTSP] listener is closing
+[90m2025/06/10 13:49:11 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2025/06/10 13:49:11 [0m[32mINF[0m [HLS] listener is closing
+[90m2025/06/10 13:49:11 [0m[32mINF[0m [RTMP] listener is closing
+[90m2025/06/10 13:49:11 [0m[32mINF[0m waiting for external commands
+[90m2025/06/10 11:56:13 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/10 11:56:13 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/10 11:56:13 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/10 11:56:13 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/10 11:56:13 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/11 11:13:25 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64378] opened
+[90m2025/06/11 11:13:26 [0m[32mINF[0m [RTSP] [session 139a9bdd] created by 192.168.1.1:64378
+[90m2025/06/11 11:13:27 [0m[32mINF[0m [RTSP] [session 139a9bdd] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:13:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64453] opened
+[90m2025/06/11 11:13:31 [0m[32mINF[0m [RTSP] [session 968afc14] created by 192.168.1.1:64453
+[90m2025/06/11 11:13:31 [0m[32mINF[0m [RTSP] [session 968afc14] is reading from path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:15:44 [0m[32mINF[0m reloading configuration (file changed)
+[90m2025/06/11 11:16:34 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64453] closed (terminated)
+[90m2025/06/11 11:16:34 [0m[32mINF[0m [RTSP] [session 968afc14] destroyed (terminated)
+[90m2025/06/11 11:16:34 [0m[32mINF[0m [RTSP] [session 139a9bdd] destroyed (torn down by 192.168.1.1:64378)
+[90m2025/06/11 11:16:34 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64378] closed (EOF)
+[90m2025/06/11 11:16:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64512] opened
+[90m2025/06/11 11:16:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64512] closed (EOF)
+[90m2025/06/11 11:16:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64513] opened
+[90m2025/06/11 11:16:50 [0m[32mINF[0m [RTSP] [session 842ca496] created by 192.168.1.1:64513
+[90m2025/06/11 11:16:51 [0m[32mINF[0m [RTSP] [session 842ca496] is publishing to path 'Cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64590] opened
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64590] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64591] opened
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [session 6d138e86] created by 192.168.1.1:64591
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64591] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [session 6d138e86] destroyed (not in use)
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64592] opened
+[90m2025/06/11 11:17:00 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64592] closed (EOF)
+[90m2025/06/11 11:17:07 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64513] closed (EOF)
+[90m2025/06/11 11:17:07 [0m[32mINF[0m [RTSP] [session 842ca496] destroyed (not in use)
+[90m2025/06/11 11:19:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64624] opened
+[90m2025/06/11 11:19:34 [0m[32mINF[0m [RTSP] [session 39d49483] created by 192.168.1.1:64624
+[90m2025/06/11 11:19:35 [0m[32mINF[0m [RTSP] [session 39d49483] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:19:52 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64637] opened
+[90m2025/06/11 11:19:52 [0m[32mINF[0m [RTSP] [session 3cc8c501] created by 192.168.1.1:64637
+[90m2025/06/11 11:19:52 [0m[32mINF[0m [RTSP] [session 3cc8c501] is reading from path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:19:52 [0m[1;33mWAR[0m [RTSP] [session 3cc8c501] rtcp: invalid packet version
+[90m2025/06/11 11:19:52 [0m[1;33mWAR[0m [RTSP] [session 3cc8c501] rtcp: invalid packet version
+[90m2025/06/11 11:19:58 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:64639] opened
+[90m2025/06/11 11:19:58 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:64639] peer connection established, local candidate: host/udp/192.168.1.1/57795, remote candidate: prflx/udp/192.168.1.1/49696
+[90m2025/06/11 11:19:58 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:64639] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 11:29:26 [0m[32mINF[0m [RTSP] [session 39d49483] destroyed (torn down by 192.168.1.1:64624)
+[90m2025/06/11 11:29:26 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64624] closed (read tcp 192.168.1.1:8554->192.168.1.1:64624: wsarecv: An established connection was aborted by the software in your host machine.)
+[90m2025/06/11 11:29:26 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64637] closed (terminated)
+[90m2025/06/11 11:29:26 [0m[32mINF[0m [RTSP] [session 3cc8c501] destroyed (terminated)
+[90m2025/06/11 11:29:26 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:64639] closed (terminated)
+[90m2025/06/11 11:29:32 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64917] opened
+[90m2025/06/11 11:29:32 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64917] closed (session not found)
+[90m2025/06/11 11:29:32 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64918] opened
+[90m2025/06/11 11:29:32 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:64918] closed (EOF)
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65058] opened
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65058] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65059] opened
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [session c5954098] created by 192.168.1.1:65059
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65059] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [session c5954098] destroyed (not in use)
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65060] opened
+[90m2025/06/11 11:32:39 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65060] closed (EOF)
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65062] opened
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65062] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65063] opened
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [session 4674c7ca] created by 192.168.1.1:65063
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65063] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [session 4674c7ca] destroyed (not in use)
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65064] opened
+[90m2025/06/11 11:32:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65064] closed (EOF)
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65066] opened
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65066] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65067] opened
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [session bf330570] created by 192.168.1.1:65067
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65067] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [session bf330570] destroyed (not in use)
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65068] opened
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65068] closed (EOF)
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65069] opened
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65069] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65070] opened
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [session 348e1fa3] created by 192.168.1.1:65070
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65070] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [session 348e1fa3] destroyed (not in use)
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65071] opened
+[90m2025/06/11 11:32:49 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65071] closed (EOF)
+[90m2025/06/11 11:33:56 [0m[32mINF[0m shutting down gracefully
+[90m2025/06/11 11:33:56 [0m[32mINF[0m [RTSP] listener is closing
+[90m2025/06/11 11:33:56 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2025/06/11 11:33:56 [0m[32mINF[0m [HLS] listener is closing
+[90m2025/06/11 11:33:56 [0m[32mINF[0m [RTMP] listener is closing
+[90m2025/06/11 11:33:56 [0m[32mINF[0m waiting for external commands
+[90m2025/06/11 11:34:01 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/11 11:34:01 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/11 11:34:01 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/11 11:34:01 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/11 11:34:01 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65111] opened
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65111] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65112] opened
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [session 6c41416c] created by 192.168.1.1:65112
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65112] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [session 6c41416c] destroyed (not in use)
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65113] opened
+[90m2025/06/11 11:34:16 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65113] closed (EOF)
+[90m2025/06/11 11:35:33 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65214] opened
+[90m2025/06/11 11:35:35 [0m[32mINF[0m [RTSP] [session 90d6eb60] created by 192.168.1.1:65214
+[90m2025/06/11 11:35:36 [0m[32mINF[0m [RTSP] [session 90d6eb60] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:35:42 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65217] opened
+[90m2025/06/11 11:35:42 [0m[32mINF[0m [RTSP] [session fa2faefe] created by 192.168.1.1:65217
+[90m2025/06/11 11:35:42 [0m[32mINF[0m [RTSP] [session fa2faefe] is reading from path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:35:42 [0m[1;33mWAR[0m [RTSP] [session fa2faefe] rtcp: invalid packet version
+[90m2025/06/11 11:35:42 [0m[1;33mWAR[0m [RTSP] [session fa2faefe] rtcp: invalid packet version
+[90m2025/06/11 11:36:06 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65220] opened
+[90m2025/06/11 11:36:06 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65220] peer connection established, local candidate: host/udp/192.168.101.26/54819, remote candidate: prflx/udp/192.168.101.26/65398
+[90m2025/06/11 11:36:06 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65220] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 11:38:31 [0m[32mINF[0m [RTSP] [session fa2faefe] destroyed (torn down by 192.168.1.1:65217)
+[90m2025/06/11 11:38:31 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65217] closed (read tcp 192.168.1.1:8554->192.168.1.1:65217: wsarecv: An existing connection was forcibly closed by the remote host.)
+[90m2025/06/11 11:38:38 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65214] closed (terminated)
+[90m2025/06/11 11:38:38 [0m[32mINF[0m [RTSP] [session 90d6eb60] destroyed (session timed out)
+[90m2025/06/11 11:38:38 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65220] closed (terminated)
+[90m2025/06/11 11:41:05 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65450] opened
+[90m2025/06/11 11:41:07 [0m[32mINF[0m [RTSP] [session 6e6d7e2f] created by 192.168.1.1:65450
+[90m2025/06/11 11:41:08 [0m[32mINF[0m [RTSP] [session 6e6d7e2f] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:41:09 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65452] opened
+[90m2025/06/11 11:41:09 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65452] peer connection established, local candidate: host/udp/192.168.101.26/49672, remote candidate: prflx/udp/192.168.101.26/63549
+[90m2025/06/11 11:41:09 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65452] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 11:41:09 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:65452] closed (terminated)
+[90m2025/06/11 11:41:09 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:65450] closed (EOF)
+[90m2025/06/11 11:41:09 [0m[32mINF[0m [RTSP] [session 6e6d7e2f] destroyed (not in use)
+[90m2025/06/11 11:48:48 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54434] opened
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [session 2a469674] created by 192.168.1.1:54434
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54436] opened
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54436] closed (no one is publishing to path 'cam1')
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54437] opened
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [session 4d01d4cc] created by 192.168.1.1:54437
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54437] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [session 4d01d4cc] destroyed (not in use)
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54438] opened
+[90m2025/06/11 11:48:50 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54438] closed (EOF)
+[90m2025/06/11 11:48:51 [0m[32mINF[0m [RTSP] [session 2a469674] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:48:54 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59037] opened
+[90m2025/06/11 11:48:54 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59037] peer connection established, local candidate: host/udp/192.168.1.1/50388, remote candidate: prflx/udp/192.168.1.1/59086
+[90m2025/06/11 11:48:54 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59037] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 11:49:09 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:59097] opened
+[90m2025/06/11 11:49:09 [0m[32mINF[0m [RTSP] [session 1f3d39f6] created by 192.168.1.1:59097
+[90m2025/06/11 11:49:09 [0m[32mINF[0m [RTSP] [session 1f3d39f6] is reading from path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:49:16 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59037] closed (websocket error: websocket: close 1001 (going away))
+[90m2025/06/11 11:49:16 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59101] opened
+[90m2025/06/11 11:49:16 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59101] peer connection established, local candidate: host/udp/192.168.1.1/54903, remote candidate: prflx/udp/192.168.1.1/54899
+[90m2025/06/11 11:49:16 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59101] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 11:49:34 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:59097] closed (terminated)
+[90m2025/06/11 11:49:34 [0m[32mINF[0m [RTSP] [session 1f3d39f6] destroyed (terminated)
+[90m2025/06/11 11:49:34 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:59101] closed (terminated)
+[90m2025/06/11 11:49:34 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:54434] closed (EOF)
+[90m2025/06/11 11:49:34 [0m[32mINF[0m [RTSP] [session 2a469674] destroyed (not in use)
+[90m2025/06/11 11:49:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:63771] opened
+[90m2025/06/11 11:49:45 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:63771] closed (EOF)
+[90m2025/06/11 11:50:58 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:51010] opened
+[90m2025/06/11 11:50:59 [0m[32mINF[0m [RTSP] [session 0b8edb4c] created by 192.168.1.1:51010
+[90m2025/06/11 11:51:00 [0m[32mINF[0m [RTSP] [session 0b8edb4c] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 11:51:01 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:51011] opened
+[90m2025/06/11 11:51:01 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:51011] peer connection established, local candidate: host/udp/192.168.1.1/54385, remote candidate: prflx/udp/192.168.1.1/58342
+[90m2025/06/11 11:51:01 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:51011] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 11:51:02 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:51013] opened
+[90m2025/06/11 11:51:02 [0m[32mINF[0m [RTSP] [session 780a349e] created by 192.168.1.1:51013
+[90m2025/06/11 11:51:02 [0m[32mINF[0m [RTSP] [session 780a349e] is reading from path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 12:29:34 [0m[32mINF[0m reloading configuration (file changed)
+[90m2025/06/11 13:33:37 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:51013] closed (terminated)
+[90m2025/06/11 13:33:37 [0m[32mINF[0m [RTSP] [session 780a349e] destroyed (terminated)
+[90m2025/06/11 13:33:37 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:51011] closed (terminated)
+[90m2025/06/11 13:33:37 [0m[32mINF[0m [RTSP] [session 0b8edb4c] destroyed (torn down by 192.168.1.1:51010)
+[90m2025/06/11 13:33:37 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:51010] closed (EOF)
+[90m2025/06/11 13:33:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:61847] opened
+[90m2025/06/11 13:33:43 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:61847] closed (EOF)
+[90m2025/06/11 13:35:31 [0m[32mINF[0m shutting down gracefully
+[90m2025/06/11 13:35:31 [0m[32mINF[0m [RTSP] listener is closing
+[90m2025/06/11 13:35:31 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2025/06/11 13:35:31 [0m[32mINF[0m [HLS] listener is closing
+[90m2025/06/11 13:35:31 [0m[32mINF[0m [RTMP] listener is closing
+[90m2025/06/11 13:35:31 [0m[32mINF[0m waiting for external commands
+[90m2025/06/11 13:35:55 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/11 13:35:55 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/11 13:35:55 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/11 13:35:55 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/11 13:35:55 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/11 14:00:11 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:51816] opened
+[90m2025/06/11 14:00:12 [0m[32mINF[0m [RTSP] [session e8ac807b] created by 192.168.1.1:51816
+[90m2025/06/11 14:00:13 [0m[32mINF[0m [RTSP] [session e8ac807b] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 14:00:38 [0m[32mINF[0m [RTSP] [session e8ac807b] destroyed (torn down by 192.168.1.1:51816)
+[90m2025/06/11 14:00:38 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:51816] closed (EOF)
+[90m2025/06/11 14:02:47 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50283] opened
+[90m2025/06/11 14:02:49 [0m[32mINF[0m [RTSP] [session ed52c6f5] created by 192.168.1.1:50283
+[90m2025/06/11 14:02:50 [0m[32mINF[0m [RTSP] [session ed52c6f5] is publishing to path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50312] opened
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50312] closed (no one is publishing to path 'Cam1')
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50313] opened
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [session acffb054] created by 192.168.1.1:50313
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50313] closed (path of a SETUP request must end with a slash. This typically happens when VLC fails a request, and then switches to an unsupported RTSP dialect)
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [session acffb054] destroyed (not in use)
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50314] opened
+[90m2025/06/11 14:03:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50314] closed (EOF)
+[90m2025/06/11 14:03:29 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50323] opened
+[90m2025/06/11 14:03:29 [0m[32mINF[0m [RTSP] [session 49ee5168] created by 192.168.1.1:50323
+[90m2025/06/11 14:03:29 [0m[32mINF[0m [RTSP] [session 49ee5168] is reading from path 'cam1', with UDP, 1 track (H264)
+[90m2025/06/11 14:03:39 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:50339] opened
+[90m2025/06/11 14:03:39 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:50339] peer connection established, local candidate: host/udp/192.168.101.26/51926, remote candidate: prflx/udp/192.168.101.26/60252
+[90m2025/06/11 14:03:39 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:50339] is reading from path 'cam1', 1 track (H264)
+[90m2025/06/11 14:08:15 [0m[32mINF[0m [RTSP] [session ed52c6f5] destroyed (torn down by 192.168.1.1:50283)
+[90m2025/06/11 14:08:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50283] closed (read tcp 192.168.1.1:8554->192.168.1.1:50283: wsarecv: An existing connection was forcibly closed by the remote host.)
+[90m2025/06/11 14:08:15 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50323] closed (terminated)
+[90m2025/06/11 14:08:15 [0m[32mINF[0m [RTSP] [session 49ee5168] destroyed (terminated)
+[90m2025/06/11 14:08:15 [0m[32mINF[0m [WebRTC] [conn 192.168.1.1:50339] closed (terminated)
+[90m2025/06/11 14:08:19 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50685] opened
+[90m2025/06/11 14:08:19 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50685] closed (session not found)
+[90m2025/06/11 14:08:19 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50686] opened
+[90m2025/06/11 14:08:19 [0m[32mINF[0m [RTSP] [conn 192.168.1.1:50686] closed (EOF)
+[90m2025/06/11 14:11:28 [0m[32mINF[0m shutting down gracefully
+[90m2025/06/11 14:11:28 [0m[32mINF[0m [RTSP] listener is closing
+[90m2025/06/11 14:11:28 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2025/06/11 14:11:28 [0m[32mINF[0m [HLS] listener is closing
+[90m2025/06/11 14:11:28 [0m[32mINF[0m [RTMP] listener is closing
+[90m2025/06/11 14:11:28 [0m[32mINF[0m waiting for external commands
+[90m2025/06/11 15:23:13 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/11 15:23:13 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/11 15:23:13 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/11 15:23:13 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/11 15:23:13 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/12 12:23:44 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/12 12:23:44 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/12 12:23:44 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/12 12:23:44 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/12 12:23:44 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/12 13:36:30 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/12 13:36:30 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/12 13:36:30 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/12 13:36:30 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/12 13:36:30 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/13 04:07:17 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/13 04:07:17 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/13 04:07:17 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/13 04:07:17 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/13 04:07:17 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/14 09:08:07 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/14 09:08:07 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/14 09:08:07 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/14 09:08:07 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/14 09:08:07 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2025/06/14 13:53:13 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2025/06/14 13:53:13 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2025/06/14 13:53:13 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2025/06/14 13:53:13 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2025/06/14 13:53:13 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/02/10 16:54:33 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/02/10 16:54:33 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/02/10 16:54:33 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/02/10 16:54:33 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/02/10 16:54:33 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/07/22 12:27:05 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/07/22 12:27:05 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/07/22 12:27:05 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/07/22 12:27:05 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/07/22 12:27:05 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/07/22 12:27:07 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/07/22 12:27:20 [0m[32mINF[0m shutting down gracefully
+[90m2026/07/22 12:27:20 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/07/22 12:27:20 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/07/22 12:27:20 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/07/22 12:27:20 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/07/22 12:27:20 [0m[32mINF[0m waiting for external commands
+[90m2026/07/22 12:28:00 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/07/22 12:28:00 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/07/22 12:28:00 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/07/22 12:28:00 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/07/22 12:28:00 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/07/22 15:10:46 [0m[32mINF[0m shutting down gracefully
+[90m2026/07/22 15:10:47 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/07/22 15:10:47 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/07/22 15:10:47 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/07/22 15:10:47 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/07/22 15:10:47 [0m[32mINF[0m waiting for external commands
+[90m2026/07/22 15:11:22 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/07/22 15:11:22 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/07/22 15:11:22 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/07/22 15:11:22 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/07/22 15:11:22 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/07/28 14:57:30 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/07/28 14:57:30 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/07/28 14:57:30 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/07/28 14:57:30 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/07/28 14:57:30 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/08/18 17:22:29 [0m[32mINF[0m shutting down gracefully
+[90m2026/08/18 17:22:30 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/08/18 17:22:30 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/08/18 17:22:30 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/08/18 17:22:30 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/08/18 17:22:30 [0m[32mINF[0m waiting for external commands
+[90m2026/08/18 17:54:43 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/08/18 17:54:43 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/08/18 17:54:43 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/08/18 17:54:43 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/08/18 17:54:43 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/08/18 17:55:07 [0m[32mINF[0m shutting down gracefully
+[90m2026/08/18 17:55:07 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/08/18 17:55:07 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/08/18 17:55:07 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/08/18 17:55:07 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/08/18 17:55:07 [0m[32mINF[0m waiting for external commands
+[90m2026/08/18 17:55:42 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/08/18 17:55:42 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/08/18 17:55:42 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/08/18 17:55:42 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/08/18 17:55:42 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/08/18 17:56:30 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/09/03 12:09:14 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/03 12:09:14 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/03 12:09:14 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/03 12:09:14 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/03 12:09:14 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/03 12:09:14 [0m[32mINF[0m waiting for external commands
+[90m2026/09/03 12:09:53 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/03 12:09:53 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/03 12:09:53 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/03 12:09:53 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/03 12:09:53 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/03 12:12:35 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/03 12:12:35 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/03 12:12:35 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/03 12:12:35 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/03 12:12:35 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/03 12:12:35 [0m[32mINF[0m waiting for external commands
+[90m2026/09/03 12:13:11 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/03 12:13:11 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/03 12:13:11 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/03 12:13:11 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/03 12:13:11 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/04 11:32:47 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/04 11:32:47 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/04 11:32:47 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/04 11:32:47 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/04 11:32:47 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/10 02:58:34 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/10 02:58:34 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/10 02:58:34 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/10 02:58:34 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/10 02:58:34 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/10 02:58:34 [0m[32mINF[0m waiting for external commands
+[90m2026/09/10 02:59:13 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/10 02:59:13 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/10 02:59:13 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/10 02:59:13 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/10 02:59:13 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/10 02:59:37 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/10 02:59:37 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/10 02:59:37 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/10 02:59:37 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/10 02:59:37 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/10 02:59:37 [0m[32mINF[0m waiting for external commands
+[90m2026/09/10 03:00:09 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/10 03:00:09 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/10 03:00:09 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/10 03:00:09 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/10 03:00:09 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/10 03:00:15 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/09/10 03:00:16 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/10 03:00:16 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/10 03:00:16 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/10 03:00:16 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/10 03:00:16 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/10 03:00:16 [0m[32mINF[0m waiting for external commands
+[90m2026/09/10 03:00:48 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/10 03:00:48 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/10 03:00:48 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/10 03:00:48 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/10 03:00:48 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/12 10:35:22 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/12 10:35:22 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/12 10:35:22 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/12 10:35:22 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/12 10:35:22 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/13 22:14:47 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/13 22:14:48 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/13 22:14:48 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/13 22:14:48 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/13 22:14:48 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/15 12:05:21 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/15 12:05:21 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/15 12:05:21 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/15 12:05:21 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/15 12:05:21 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/23 15:30:32 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/23 15:30:32 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/23 15:30:32 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/23 15:30:32 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/23 15:30:32 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/23 15:30:48 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/23 15:30:48 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/23 15:30:48 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/23 15:30:48 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/23 15:30:48 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/23 15:30:48 [0m[32mINF[0m waiting for external commands
+[90m2026/09/23 15:31:27 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/23 15:31:27 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/23 15:31:27 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/23 15:31:27 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/23 15:31:27 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/23 15:31:33 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/09/23 15:31:37 [0m[32mINF[0m shutting down gracefully
+[90m2026/09/23 15:31:37 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/09/23 15:31:37 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/09/23 15:31:37 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/09/23 15:31:37 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/09/23 15:31:37 [0m[32mINF[0m waiting for external commands
+[90m2026/09/23 15:32:12 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/23 15:32:12 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/23 15:32:12 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/23 15:32:12 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/23 15:32:12 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/25 10:05:47 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/25 10:05:47 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/25 10:05:47 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/25 10:05:47 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/25 10:05:47 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/28 10:18:18 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/28 10:18:18 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/28 10:18:18 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/28 10:18:18 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/28 10:18:18 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/09/28 17:39:01 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/09/28 17:39:01 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/09/28 17:39:01 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/09/28 17:39:01 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/09/28 17:39:01 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/01 10:06:30 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/01 10:06:30 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/01 10:06:30 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/01 10:06:30 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/01 10:06:30 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/05 15:57:49 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/10/05 15:58:28 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/10/05 15:59:32 [0m[32mINF[0m reloading configuration (file changed)
+[90m2026/10/05 16:00:02 [0m[32mINF[0m shutting down gracefully
+[90m2026/10/05 16:00:02 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/10/05 16:00:02 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/10/05 16:00:02 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/10/05 16:00:02 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/10/05 16:00:02 [0m[32mINF[0m waiting for external commands
+[90m2026/10/05 16:00:39 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/05 16:00:39 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/05 16:00:39 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/05 16:00:39 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/05 16:00:39 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/06 10:29:27 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/06 10:29:27 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/06 10:29:27 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/06 10:29:27 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/06 10:29:27 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/08 10:59:23 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/08 10:59:23 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/08 10:59:23 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/08 10:59:23 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/08 10:59:23 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/10 12:30:22 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/10 12:30:22 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/10 12:30:22 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/10 12:30:22 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/10 12:30:22 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/12 10:49:52 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/12 10:49:52 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/12 10:49:52 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/12 10:49:52 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/12 10:49:52 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/14 10:58:56 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/14 10:58:56 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/14 10:58:56 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/14 10:58:56 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/14 10:58:56 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/14 17:58:53 [0m[32mINF[0m shutting down gracefully
+[90m2026/10/14 17:58:53 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/10/14 17:58:53 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/10/14 17:58:53 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/10/14 17:58:53 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/10/14 17:58:53 [0m[32mINF[0m waiting for external commands
+[90m2026/10/14 17:59:38 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/14 17:59:38 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/14 17:59:38 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/14 17:59:38 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/14 17:59:38 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/14 18:00:06 [0m[32mINF[0m shutting down gracefully
+[90m2026/10/14 18:00:06 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/10/14 18:00:06 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/10/14 18:00:06 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/10/14 18:00:06 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/10/14 18:00:06 [0m[32mINF[0m waiting for external commands
+[90m2026/10/14 18:00:44 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/14 18:00:44 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/14 18:00:44 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/14 18:00:44 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/14 18:00:44 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/14 18:00:47 [0m[32mINF[0m shutting down gracefully
+[90m2026/10/14 18:00:47 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/10/14 18:00:47 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/10/14 18:00:47 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/10/14 18:00:47 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/10/14 18:00:47 [0m[32mINF[0m waiting for external commands
+[90m2026/10/14 18:01:20 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/14 18:01:20 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/14 18:01:20 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/14 18:01:20 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/14 18:01:20 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/14 18:01:28 [0m[32mINF[0m shutting down gracefully
+[90m2026/10/14 18:01:28 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/10/14 18:01:28 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/10/14 18:01:28 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/10/14 18:01:28 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/10/14 18:01:28 [0m[32mINF[0m waiting for external commands
+[90m2026/10/15 10:33:14 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/15 10:33:14 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/15 10:33:14 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/15 10:33:14 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/15 10:33:14 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/16 17:13:05 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/16 17:13:05 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/16 17:13:05 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/16 17:13:05 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/16 17:13:05 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/17 10:37:59 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/17 10:37:59 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/17 10:37:59 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/17 10:37:59 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/17 10:37:59 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/10/28 18:00:56 [0m[32mINF[0m shutting down gracefully
+[90m2026/10/28 18:00:56 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/10/28 18:00:56 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/10/28 18:00:56 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/10/28 18:00:56 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/10/28 18:00:56 [0m[32mINF[0m waiting for external commands
+[90m2026/10/29 10:32:52 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/10/29 10:32:52 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/10/29 10:32:52 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/10/29 10:32:52 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/10/29 10:32:52 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/11/19 15:09:39 [0m[32mINF[0m shutting down gracefully
+[90m2026/11/19 15:09:39 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/11/19 15:09:39 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/11/19 15:09:39 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/11/19 15:09:39 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/11/19 15:09:39 [0m[32mINF[0m waiting for external commands
+[90m2026/11/19 15:10:22 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/11/19 15:10:22 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/11/19 15:10:22 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/11/19 15:10:22 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/11/19 15:10:22 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/11/19 15:10:49 [0m[32mINF[0m shutting down gracefully
+[90m2026/11/19 15:10:49 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/11/19 15:10:49 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/11/19 15:10:49 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/11/19 15:10:49 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/11/19 15:10:49 [0m[32mINF[0m waiting for external commands
+[90m2026/11/19 15:11:28 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/11/19 15:11:28 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/11/19 15:11:28 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/11/19 15:11:28 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/11/19 15:11:28 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/11/19 15:11:31 [0m[32mINF[0m shutting down gracefully
+[90m2026/11/19 15:11:31 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/11/19 15:11:31 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/11/19 15:11:31 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/11/19 15:11:31 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/11/19 15:11:31 [0m[32mINF[0m waiting for external commands
+[90m2026/11/19 15:12:04 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/11/19 15:12:04 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/11/19 15:12:04 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/11/19 15:12:04 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/11/19 15:12:04 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/11/19 15:12:11 [0m[32mINF[0m shutting down gracefully
+[90m2026/11/19 15:12:11 [0m[32mINF[0m [RTSP] listener is closing
+[90m2026/11/19 15:12:11 [0m[32mINF[0m [WebRTC] listener is closing
+[90m2026/11/19 15:12:11 [0m[32mINF[0m [HLS] listener is closing
+[90m2026/11/19 15:12:11 [0m[32mINF[0m [RTMP] listener is closing
+[90m2026/11/19 15:12:11 [0m[32mINF[0m waiting for external commands
+[90m2026/11/20 12:41:49 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/11/20 12:41:49 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/11/20 12:41:49 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/11/20 12:41:49 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/11/20 12:41:49 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)
+[90m2026/11/21 10:26:56 [0m[32mINF[0m MediaMTX / rtsp-simple-server v0.21.6
+[90m2026/11/21 10:26:56 [0m[32mINF[0m [RTSP] listener opened on :8554 (TCP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+[90m2026/11/21 10:26:56 [0m[32mINF[0m [RTMP] listener opened on :1935
+[90m2026/11/21 10:26:56 [0m[32mINF[0m [HLS] listener opened on :8888
+[90m2026/11/21 10:26:56 [0m[32mINF[0m [WebRTC] listener opened on :8889 (HTTP)

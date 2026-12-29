@@ -1,0 +1,75 @@
+[11:10:48] 
+========================================
+[11:10:48] EXECUTION BATCH START (Loops: 1)
+[11:10:48] ========================================
+[11:10:56] EXECUTION FINISHED: Sent 16235 Mark commands and 1 Jump commands in 8.16 seconds.
+[11:10:56] ========================================
+
+[11:11:28] 
+========================================
+[11:11:28] EXECUTION BATCH START (Loops: 1)
+[11:11:28] ========================================
+[11:11:57] EXECUTION FINISHED: Sent 16235 Mark commands and 1 Jump commands in 29.56 seconds.
+[11:11:57] ========================================
+
+[11:12:33] 
+========================================
+[11:12:33] EXECUTION BATCH START (Loops: 1)
+[11:12:33] ========================================
+[11:13:03] EXECUTION FINISHED: Sent 16235 Mark commands and 1 Jump commands in 29.49 seconds.
+[11:13:03] ========================================
+
+[11:15:45] 
+========================================
+[11:15:45] EXECUTION BATCH START (Loops: 1)
+[11:15:45] ========================================
+[11:15:58] EXECUTION FINISHED: Sent 2880 Mark commands and 24 Jump commands in 13.39 seconds.
+[11:15:58] ========================================
+
+[11:18:03] 
+========================================
+[11:18:03] EXECUTION BATCH START (Loops: 1)
+[11:18:03] ========================================
+[11:19:27] EXECUTION FINISHED: Sent 2189 Mark commands and 25 Jump commands in 83.51 seconds.
+[11:19:27] ========================================
+
+[11:34:12] 
+========================================
+[11:34:12] EXECUTION BATCH START (Loops: 1)
+[11:34:12] ========================================
+[11:35:36] EXECUTION FINISHED: Sent 2189 Mark commands and 25 Jump commands in 83.50 seconds.
+[11:35:36] ========================================
+
+[16:19:27] INIT_CARD (MOCK)
+[16:19:27] ENSURE_GALVO_READY
+[16:19:27] SET_IO pin=0 state=0
+[16:19:27] LASER_OFF (DO1=0)
+[16:19:27] MOVE_XY 32767 32767 SPEED=20000
+[16:19:27] SEND_BUFFER
+[16:20:37] INIT_CARD (MOCK)
+[16:20:37] ENSURE_GALVO_READY
+[16:20:37] SET_IO pin=0 state=0
+[16:20:37] LASER_OFF (DO1=0)
+[16:20:37] MOVE_XY 32767 32767 SPEED=20000
+[16:20:37] SEND_BUFFER
+[16:23:14] 
+========================================
+[16:23:14] EXECUTION BATCH START (Loops: 1)
+[16:23:14] ========================================
+[16:23:23] EXECUTION FINISHED: Sent 16235 Mark commands and 1 Jump commands in 8.16 seconds.
+[16:23:23] ========================================
+
+[16:23:46] 
+========================================
+[16:23:46] EXECUTION BATCH START (Loops: 1)
+[16:23:46] ========================================
+[16:23:54] EXECUTION FINISHED: Sent 16235 Mark commands and 1 Jump commands in 8.16 seconds.
+[16:23:54] ========================================
+
+[16:24:06] 
+========================================
+[16:24:06] EXECUTION BATCH START (Loops: 1)
+[16:24:06] ========================================
+[16:24:36] EXECUTION FINISHED: Sent 16235 Mark commands and 1 Jump commands in 29.39 seconds.
+[16:24:36] ========================================
+

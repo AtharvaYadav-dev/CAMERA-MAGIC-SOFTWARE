@@ -1,0 +1,8 @@
+Adapter name is : : Tue Dec 29 11:15:53 2026
+
+rpcap://\\Device\\NPF_{92D416CB-86C8-4DF5-9379-D955EE467EA4}: Tue Dec 29 11:15:53 2026
+
+pcap_open failed: Tue Dec 29 11:15:53 2026
+
+Error opening adapter: The system cannot find the device specified. (20): Tue Dec 29 11:15:53 2026
+

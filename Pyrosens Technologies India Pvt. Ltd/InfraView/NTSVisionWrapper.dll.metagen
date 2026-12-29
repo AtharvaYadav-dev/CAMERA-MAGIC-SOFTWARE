@@ -1,0 +1,43 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly NTSVisionWrapper, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly PylonC.NET, Version=4.2.0.0, Culture=neutral, PublicKeyToken=a77e8471c5919d5a: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class NTSVision.NTSVisionImagedata: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Fields:
+    Byte* m_currentImageBuffer : Public
+    Int32 m_imageWidth : Public
+    Int32 m_imageHeight : Public
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class NTSVision.NTSVisionWrapperClass: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    ConnectToCamera(): PrivateScope, Public, HideBySig
+    GrabANewImage(): PrivateScope, Public, HideBySig
+    CheckIfImageExists(): PrivateScope, Public, HideBySig
+    GetWidth(): PrivateScope, Public, HideBySig
+    GetHeight(): PrivateScope, Public, HideBySig
+    SetCropRawImage(Int32, Int32, Int32, Int32, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    SetCannyParameters(Double, Double, Int32): PrivateScope, Public, HideBySig
+    SetApproxPolyParameters(Double, Int32): PrivateScope, Public, HideBySig
+    SetContourDetectionParameters(Int32, Int32): PrivateScope, Public, HideBySig
+    SetTestDetails(String, Int32): PrivateScope, Public, HideBySig
+    CopyCurrentImage(Byte[]): PrivateScope, Public, HideBySig
+    GetProcImageWidth(): PrivateScope, Public, HideBySig
+    GetProcImageHeight(): PrivateScope, Public, HideBySig
+    CopyCurrentProcessedImage(Byte[]): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig

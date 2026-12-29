@@ -1,0 +1,6 @@
+/Pyrosens[[:space:]]Technologies[[:space:]]India[[:space:]]Pvt.[[:space:]]Ltd/InfraView/opencv_world430.dll filter=lfs diff=lfs merge=lfs -text
+/Pyrosens[[:space:]]Technologies[[:space:]]India[[:space:]]Pvt.[[:space:]]Ltd/InfraView/opencv_world430d.dll filter=lfs diff=lfs merge=lfs -text
+/Pyrosens[[:space:]]Technologies[[:space:]]India[[:space:]]Pvt.[[:space:]]Ltd/InfraView/opencv_world440.dll filter=lfs diff=lfs merge=lfs -text
+/Pyrosens[[:space:]]Technologies[[:space:]]India[[:space:]]Pvt.[[:space:]]Ltd/InfraView/opencv_world452.dll filter=lfs diff=lfs merge=lfs -text
+/Pyrosens_InfraView/recordings/THERMCAM_640_20261224_133306.aoraw filter=lfs diff=lfs merge=lfs -text
+/setup/Setup-InfraView.msi filter=lfs diff=lfs merge=lfs -text

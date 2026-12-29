@@ -1,0 +1,6 @@
+192.168.1.15: Sat Dec 26 17:16:58 2026
+
+SetSystemIP() executed: Sat Dec 26 17:16:58 2026
+
+Bind error, code : 10049 for broadcast between PC IP: 192.168.1.15, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Sat Dec 26 17:16:58 2026
+

@@ -1,0 +1,14 @@
+CRITICAL: 
+Exception in imageCanvas_MouseMove() System.ArgumentNullException: Value cannot be null.
+Parameter name: element
+   at System.Windows.Controls.Canvas.SetTop(UIElement element, Double length)
+   at InfraView.CommonComponents.radiometricVideo.imageCanvas_MouseMove(Object sender, MouseEventArgs e) in D:\Harsh\InfraView-Code\INFRAVIEW\InfraView\CommonComponents\radiometricVideo.xaml.cs:line 703  at   22-07-2026 15:00:47
+
+CRITICAL: 
+Exception in ComputeTemperature() System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at InfraView.CommonComponents.radiometricVideo.ComputeTemperature(Point mousePoint) in D:\Harsh\InfraView-Code\INFRAVIEW\InfraView\CommonComponents\radiometricVideo.xaml.cs:line 2239  at   22-07-2026 15:01:14
+
+CRITICAL: 
+Exception in imageCanvas_MouseMove() System.NullReferenceException: Object reference not set to an instance of an object.
+   at InfraView.CommonComponents.radiometricVideo.imageCanvas_MouseMove(Object sender, MouseEventArgs e) in D:\Harsh\InfraView-Code\INFRAVIEW\InfraView\CommonComponents\radiometricVideo.xaml.cs:line 727  at   22-07-2026 15:06:31
+

@@ -1,0 +1,32 @@
+returning false from discoverCamera function because socket not created succesfully: Tue Oct  6 10:31:27 2026
+
+returning false from discoverCamera function because socket not created succesfully: Tue Oct  6 10:37:45 2026
+
+returning false from discoverCamera function because socket not created succesfully: Tue Oct  6 10:37:46 2026
+
+Binding done for Broadcast SOCKET with IP ADDRESS: 192.168.1.20 & PORT NUMBER: 65000: Tue Oct  6 10:38:24 2026
+
+Command sent successfully to camera: Tue Oct  6 10:38:24 2026
+
+DATA SIZE: 106: Tue Oct  6 10:38:24 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:26 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:28 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:30 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:32 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:34 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:36 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:38 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:40 2026
+
+Failed to receive acknowledgment: Tue Oct  6 10:38:42 2026
+
+ACCUOPTCAMIP:192.168.001.115CTRLPORT:55001STREAMPORT:55002STANDALONEPORT:55003SERIALNUM:2026-01-03-04-1115: Tue Oct  6 10:38:42 2026
+

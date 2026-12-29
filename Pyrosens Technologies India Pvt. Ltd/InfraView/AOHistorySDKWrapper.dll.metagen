@@ -1,0 +1,34 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly AOHistorySDKWrapper, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class AOHistorySDKWrapper.AOHistorySDKWrapper: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    startHistoryCamera(): PrivateScope, Public, HideBySig
+    stopHistoryCamera(Int32): PrivateScope, Public, HideBySig
+    getCameraRunningStatus(Int32): PrivateScope, Public, HideBySig
+    FastForwardPlay(Int32, Int32): PrivateScope, Public, HideBySig
+    FastBackwardPlay(Int32, Int32): PrivateScope, Public, HideBySig
+    GetStartTimeOfPlay(Int32): PrivateScope, Public, HideBySig
+    GetEndTimeOfPlay(Int32): PrivateScope, Public, HideBySig
+    GetTotalFrameCount(Int32): PrivateScope, Public, HideBySig
+    LoadDateRange(Int32, String, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    GetProcessedFrame(Int32, Single[], Byte[]): PrivateScope, Public, HideBySig
+    getCameraParameters(Int32, Int32): PrivateScope, Public, HideBySig
+    setAutoPaletting(Int32, Boolean(HasFieldMarshal), Single, Single): PrivateScope, Public, HideBySig
+    setTemperatureUnit(Int32, Int32): PrivateScope, Public, HideBySig
+    getTemperatureUnit(Int32): PrivateScope, Public, HideBySig
+    setMirrorImage(Int32, Int32): PrivateScope, Public, HideBySig
+    setFlipImage(Int32, Int32): PrivateScope, Public, HideBySig
+    setPaletteInvert(Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    setThermalPallete(Int32, Int32): PrivateScope, Public, HideBySig
+    getFrameTemperature(Int32, Single&, Single&): PrivateScope, Public, HideBySig
+    loadNextFile(Int32): PrivateScope, Public, HideBySig

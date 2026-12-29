@@ -1,0 +1,22 @@
+serial Number: 2026-01-03-04-1115, folder already exists : Tue Dec 29 11:16:17 2026
+
+System IP : 192.168.1.109 set.: Tue Dec 29 11:16:17 2026
+
+Controlling Port : 65000, streaming Port : 65001, StandAlone Port: 65002, Camera Control Port : 55001, Camera Streaming Port : 55002, Camera StandAlong Port: 55001 set/configured: Tue Dec 29 11:16:17 2026
+
+Trying to start camera: Tue Dec 29 11:16:17 2026
+
+Controlling Socket (8948) created with System IP: 192.168.1.109 and Port : 65000 :: Tue Dec 29 11:16:17 2026
+
+Controlling Socket Binding  failed: IP: 192.168.1.109 , SOCKET No: 8948, Port: 65000: Tue Dec 29 11:16:17 2026
+
+ETH_CAM_IDENTITY_CMD sent successfully : Tue Dec 29 11:16:17 2026
+
+FAILED to recieve ACK for COMMAND : ACCUOPT0033IDENTIFY, as using SOCKET : 8948: Tue Dec 29 11:16:27 2026
+
+Loading SL data1 : Tue Dec 29 11:16:27 2026
+
+camera identity could not be fetched, probably, camera not responding: Tue Dec 29 11:16:27 2026
+
+Sockets closed, camera stopped: Tue Dec 29 11:16:27 2026
+

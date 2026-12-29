@@ -1,0 +1,72 @@
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   08-10-2026 10:59:57
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   08-10-2026 10:59:57
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   08-10-2026 15:34:18
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   08-10-2026 15:34:18
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   08-10-2026 15:34:18
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   08-10-2026 15:34:18
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   08-10-2026 15:34:20
+
+CRITICAL: 
+Succesfully removed 2026-01-03-04-1115  at   08-10-2026 15:34:20
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   08-10-2026 15:36:15
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   08-10-2026 15:36:15
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   08-10-2026 17:12:23
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   08-10-2026 17:12:23
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   08-10-2026 17:12:23
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   08-10-2026 17:12:23
+
+CRITICAL: 
+Streaming is stopped 2026-01-03-04-1115  at   08-10-2026 17:12:24
+
+CRITICAL: 
+Camera is disconnected successfully 2026-01-03-04-1115  at   08-10-2026 17:12:24
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   08-10-2026 17:12:24
+
+CRITICAL: 
+Succesfully removed 2026-01-03-04-1115  at   08-10-2026 17:12:24
+
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   08-10-2026 17:17:23
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   08-10-2026 17:17:23
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   08-10-2026 17:23:00
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   08-10-2026 17:23:00
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   08-10-2026 17:23:00
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   08-10-2026 17:23:00
+

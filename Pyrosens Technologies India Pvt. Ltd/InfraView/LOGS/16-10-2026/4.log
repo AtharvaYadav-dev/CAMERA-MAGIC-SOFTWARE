@@ -1,0 +1,24 @@
+CRITICAL: 
+initialization success for camera :2026-01-03-04-1115  at   16-10-2026 14:34:57
+
+CRITICAL: 
+Streaming started successfully for camera :2026-01-03-04-1115  at   16-10-2026 14:34:57
+
+CRITICAL: 
+Start removing camera 2026-01-03-04-1115  at   16-10-2026 17:07:13
+
+CRITICAL: 
+Flag true camera is streaming 2026-01-03-04-1115  at   16-10-2026 17:07:13
+
+CRITICAL: 
+acquired thread exited 2026-01-03-04-1115, loop status = 1  at   16-10-2026 17:07:13
+
+CRITICAL: 
+accquired thread is false for 2026-01-03-04-1115 , now can stop camera  at   16-10-2026 17:07:13
+
+CRITICAL: 
+Dock Removed for 2026-01-03-04-1115  at   16-10-2026 17:07:24
+
+CRITICAL: 
+Succesfully removed 2026-01-03-04-1115  at   16-10-2026 17:07:24
+

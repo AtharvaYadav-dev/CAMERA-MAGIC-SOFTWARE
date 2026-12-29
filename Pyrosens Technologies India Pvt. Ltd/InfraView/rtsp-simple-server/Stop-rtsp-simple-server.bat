@@ -1,0 +1,13 @@
+@echo off
+
+echo Stopping service...
+sc stop rtsp-simple-server
+
+echo Waiting...
+ping 127.0.0.1 -n 6 > nul
+
+echo Deleting service...
+sc delete rtsp-simple-server
+
+echo Running MSI uninstall...
+msiexec /x {95DB8B79-9BF7-4C3E-A58B-708579DC81FF} /qn

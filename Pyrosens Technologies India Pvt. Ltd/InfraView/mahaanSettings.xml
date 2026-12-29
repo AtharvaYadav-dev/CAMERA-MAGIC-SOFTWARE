@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MahaanSettings>
+
+  <!-- RTSP Stream URL -->
+  <RTSPURL>
+ rtsp://admin:Admin@123@192.168.1.250:554/video/live?channel=1&amp;subtype=0
+  </RTSPURL>
+
+  <!-- OCR Cropping Configuration - Value 1 -->
+  <OCRCroppedValue1>
+     <StartX>349</StartX>
+    <StartY>344</StartY>
+    <Height>271</Height>
+    <Width>518</Width>
+  </OCRCroppedValue1>
+
+  <!-- OCR Cropping Configuration - Value 2 -->
+  <OCRCroppedValue2>
+   <StartX>349</StartX>
+    <StartY>344</StartY>
+    <Height>271</Height>
+    <Width>518</Width>
+  </OCRCroppedValue2>
+
+  <ScoreValue>50</ScoreValue>
+
+  <!-- Total Laddle Count -->
+  <TotalLaddleCount>20</TotalLaddleCount>
+
+</MahaanSettings>

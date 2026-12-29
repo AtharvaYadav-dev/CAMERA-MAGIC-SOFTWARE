@@ -1,0 +1,26 @@
+192.168.1.1: Tue Oct  6 10:31:27 2026
+
+SetSystemIP() executed: Tue Oct  6 10:31:27 2026
+
+Bind error, code : 10049 for broadcast between PC IP: 192.168.1.1, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Tue Oct  6 10:31:27 2026
+
+169.254.118.37: Tue Oct  6 10:37:45 2026
+
+SetSystemIP() executed: Tue Oct  6 10:37:45 2026
+
+Bind error, code : 10049 for broadcast between PC IP: 169.254.118.37, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Tue Oct  6 10:37:45 2026
+
+192.168.1.20: Tue Oct  6 10:37:46 2026
+
+SetSystemIP() executed: Tue Oct  6 10:37:46 2026
+
+Bind error, code : 10049 for broadcast between PC IP: 192.168.1.20, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Tue Oct  6 10:37:46 2026
+
+192.168.1.20: Tue Oct  6 10:38:42 2026
+
+SetSystemIP() executed: Tue Oct  6 10:38:42 2026
+
+Bind success, code : 0 for broadcast between PC IP: 192.168.1.20, Port: 57177, Camera IP:169.254.255.255, Camera Port: 3956: Tue Oct  6 10:38:42 2026
+
+Socket closed after recieing broadcast Message in BroadCastMessage(): Tue Oct  6 10:38:45 2026
+

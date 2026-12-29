@@ -1,0 +1,28 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly AOVisualCAMSDKWrapper, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class AOVisualCAMSDKWrapper.CAOVisualCAMSDKWrapper: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    createCamera(): PrivateScope, Public, HideBySig
+    findandInitializeVisualCamera(Int32): PrivateScope, Public, HideBySig
+    setCameraURL(Int32, String, String): PrivateScope, Public, HideBySig
+    startStreaming(Int32): PrivateScope, Public, HideBySig
+    getCurrentFrame(Int32): PrivateScope, Public, HideBySig
+    getCurrentFrame(Int32, Byte[]): PrivateScope, Public, HideBySig
+    stopStreaming(Int32): PrivateScope, Public, HideBySig
+    getCameraStatus(Int32): PrivateScope, Public, HideBySig
+    setImageSize(Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    getImageSize(Int32, Int32&, Int32&): PrivateScope, Public, HideBySig
+    setMirrorImage(Int32, Int32): PrivateScope, Public, HideBySig
+    setFlipImage(Int32, Int32): PrivateScope, Public, HideBySig
