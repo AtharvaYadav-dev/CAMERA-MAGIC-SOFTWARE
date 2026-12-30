@@ -1,0 +1,11 @@
+001. Analyzed original InfraView 2.0 application inside "Pyrosens Technologies India Pvt. Ltd\InfraView".
+002. Audited AOCameraSDKWrapper.dll (.NET C++/CLI wrapper) to map camera discovery, streaming, and control APIs.
+003. Audited AORadiometricSDKWrapper.dll for radiometric snapshot extraction and temperature data handling.
+004. Audited AOHistorySDKWrapper.dll, AOIOCommunicationSDKWrapper.dll, AOVisualCAMSDKWrapper.dll, and AOThermalData.dll.
+005. Mapped camera hardware types (THERMCAM 80, 160, 384, PRO, 640, TE 700) and native sensor resolutions.
+
+006. Reverse-engineered AO_CAMERA_DETAILS and AO_ISOTHERM_SETTINGS native data structures.
+007. Extracted all 11 official InfraView thermal palettes and colorpalette/psuedocolor.dat lookup tables.
+008. Extracted factory temperature range definitions from AODefaultTempRanges.xml (-20..120 C to 400..1700 C).
+009. Inspected legacy SQLite database schema across AOIVData.db for camera, ROI, alarm, IO, visual, and isotherm tables.
+010. Analyzed reference project "Galvo_UI_without_qml" to match its dark industrial UI aesthetic, cards, colors, and typography.

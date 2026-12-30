@@ -1,0 +1,196 @@
+================================================================================
+THERMCAM (PYROSENS_INFRAVIEW) - COMPLETE SEQUENTIAL WORK LOG (DETAILED LINE-BY-LINE)
+================================================================================
+
+[PHASE 1: REVERSE ENGINEERING & UI DESIGN INSPIRATION]
+001. Analyzed original InfraView 2.0 application inside "Pyrosens Technologies India Pvt. Ltd\InfraView".
+002. Audited AOCameraSDKWrapper.dll (.NET C++/CLI wrapper) to map camera discovery, streaming, and control APIs.
+003. Audited AORadiometricSDKWrapper.dll for radiometric snapshot extraction and temperature data handling.
+004. Audited AOHistorySDKWrapper.dll, AOIOCommunicationSDKWrapper.dll, AOVisualCAMSDKWrapper.dll, and AOThermalData.dll.
+005. Mapped camera hardware types (THERMCAM 80, 160, 384, PRO, 640, TE 700) and native sensor resolutions.
+006. Reverse-engineered AO_CAMERA_DETAILS and AO_ISOTHERM_SETTINGS native data structures.
+007. Extracted all 11 official InfraView thermal palettes and colorpalette/psuedocolor.dat lookup tables.
+008. Extracted factory temperature range definitions from AODefaultTempRanges.xml (-20..120 C to 400..1700 C).
+009. Inspected legacy SQLite database schema across AOIVData.db for camera, ROI, alarm, IO, visual, and isotherm tables.
+010. Analyzed reference project "Galvo_UI_without_qml" to match its dark industrial UI aesthetic, cards, colors, and typography.
+011. Designed standalone Python + PySide6 + Qt Quick (QML) architecture inside workspace folder "Pyrosens_InfraView".
+
+[PHASE 2: APPLICATION ENTRY POINT, THEME & PACKAGING]
+012. Built main.py with Qt High-DPI PassThrough scale policy for sharp rendering across monitors.
+013. Configured Qt Quick Controls2 "Basic" style globally for predictable custom dark/light widget rendering.
+014. Created branded QSplashScreen startup window (380x230) displaying logo, application title, and SDK initialization status.
+015. Loaded bundled MaterialIcons-Regular.ttf icon font cleanly into QFontDatabase at startup.
+016. Loaded assets/logo.ico application icon and exposed appLogoUrl cleanly to the QML root context.
+017. Built ThemeManager QObject using ctypes + dwmapi (DwmSetWindowAttribute) to sync Windows titlebar dark/light attributes.
+018. Registered 7 custom Python QQuickPaintedItem types under QML URI "PyrosensVision 1.0".
+019. Exposed core bridges to QML context: cameraBridge, playbackBridge, deviceBridge, notifications, and themeManager.
+020. Implemented graceful shutdown hook on app.aboutToQuit to stop playback, worker threads, recorders, CSV exporters, and SDK handles.
+021. Added Launch_Pyrosens_InfraView.bat one-click Windows launcher and requirements.txt dependency specification.
+
+[PHASE 3: CONSTANTS, ENUMS & SQLITE DATABASE ENGINE]
+022. Created core/constants.py defining CamType, RoiType, ThermalPalette, TempUnit, and CameraParams IntEnums.
+023. Added CAM_MODEL_RESOLUTIONS mapping for all 80x64, 160x120, 384x288, and 640x480 camera variants.
+024. Defined PALETTE_LIST mapping IDs 0-10 (Iron, Semi-Icon, Multi-Color, Spectrum, Thermo, Grey, Hot-Metal, Light, Midgrey, Greyred, Glowbow).
+025. Added DEFAULT_TEMP_RANGES and 10 material EMISSIVITY_PRESETS (Blackbody 1.00 to Polished Aluminum 0.09).
+026. Implemented unit conversion helpers c_to_unit() and unit_to_c() supporting Celsius, Fahrenheit, and Kelvin.
+027. Created core/database.py (DatabaseManager) with thread-safe SQLite access and automatic schema creation (_ensure_schema).
+028. Built camera registry CRUD: get_configured_cameras(), upsert_configured_camera(), and set_camera_status().
+029. Built per-camera settings persistence: get_camera_settings(), save_camera_settings(), and _default_camera_settings().
+030. Persisted 15+ per-camera HUD & imaging toggles (ShowStatus, ShowMinTemp, ShowMaxTemp, ShowVTemp, ShowFPS, Mirror, Flip, etc.).
+031. Built global settings persistence: get_global_camera_settings(), save_global_camera_settings(), get_global_config(), set_global_config().
+032. Built complete ROI database CRUD: get_rois(), create_roi(), update_roi_coords(), update_roi_properties(), delete_roi().
+033. Stored per-ROI properties in AO_ROI_Property: Emissivity, Distance, DisplayMin/Avg/Max, HotCold, IsHidden, Boundary/Label/Alarm/Chart colors, OPC_TAG.
+034. Built alarm rule & event logging DB APIs: get_alarm_rules(), add_alarm_rule(), delete_alarm_rule(), log_alarm_event(), get_alarm_logs(), acknowledge_alarm_logs(), clear_alarm_logs().
+035. Built isotherm, visual camera, user auth, OPC tag, and feature config helpers (get_isotherms, save_isotherms, get_visual_cameras, authenticate_user).
+
+[PHASE 4: PALETTE LUT & COLORIZATION ENGINE (core/palette_manager.py)]
+036. Created PaletteManager loading psuedocolor.dat and palette preview strips into 256-entry uint8 RGB Lookup Tables.
+037. Added get_lut_rgb(palette_id, invert) supporting instant forward and inverted color mapping.
+038. Implemented pre-allocated scratch buffers (_get_scratch) avoiding per-frame array allocations during colorization.
+039. Implemented vectorized colorize() normalizing float32 temperatures against span_min_c and span_max_c into RGB images.
+040. Added real-time thermal image contrast boost enhancement inside colorize().
+041. Added real-time kernel-based image sharpening option inside colorize().
+042. Implemented live multi-isotherm overlay masking (Above, Below, Between temperature band coloring) directly on RGB frames.
+043. Implemented make_scale_qimage() to generate vertical gradient LUT bitmaps for the live Thermal Scale Bar.
+
+[PHASE 5: NATIVE SDK BRIDGE & RADIOMETRIC SIMULATOR (core/sdk_bridge.py)]
+044. Created NativeSDKLoader loading pythonnet (clr) and importing all 6 AccuOpt .NET wrapper assemblies.
+045. Implemented sdk_cwd() context lock + os.add_dll_directory() + PATH injection so relative native DLL lookups succeed reliably.
+046. Defined CameraRuntimeState dataclass storing runtime handle, IP, serial, span, emissivity, unit, NUC, focus, pan/zoom, and telemetry.
+047. Built ThermalSimulator with precomputed NumPy axis grids and 16-frame seeded random noise buffer pool.
+048. Implemented separable-Gaussian thermal hot-spot rendering (_add_gauss) for high-FPS zero-allocation frame synthesis.
+049. Built 4 realistic selectable demo scenes: 0=Laser Melt Pool, 1=PCB Hotspots, 2=Furnace/Ladle, 3=Rotary Kiln.
+050. Added simulated optical defocus Gaussian blur tied to focus_pos, emissivity scaling, mirror/flip, and NUC shutter flash.
+051. Built unified CameraEngine managing concurrent hardware GigE/USB cameras and demo simulator cameras.
+052. Implemented discover_hardware_cameras(system_ip) calling native discoverCameras() and parsing AO_CAMERA_DETAILS structs.
+053. Fixed hardware connect_hardware_camera() calling initializeCamera(ip, serial, camType) with validated handle range checks.
+054. Wired startCamera(), startStreaming(), setSystemIP(), and getCameraParameters(IMAGE_WIDTH / IMAGE_HEIGHT).
+055. Built apply_all_hardware_settings() pushing palette, invert, emissivity, temp range, unit, mirror, flip, span, and isotherms on connect.
+056. Pre-allocated reusable .NET Single[] and Byte[] arrays (_get_hw_buffers) with Marshal.Copy to eliminate per-frame marshaling GC pressure.
+057. Built acquire_frame() normalizing hardware Fahrenheit/Kelvin/Celsius frames into unified internal float32 Celsius buffers.
+058. Added optional 3x3 Gaussian denoise filter on temperature arrays before min/max and ROI analytics.
+059. Implemented rolling 2D-to-1D-strip time-based Line Scan processor (_apply_line_scan) supporting Top, Bottom, Left, Right directions.
+060. Added periodic 2-second hardware heartbeat (sendHeartbeatCommand) and internal camera body sensor polling (getCameraTemperature).
+061. Added unexpected disconnect tracking (consecutive_failures counter) and automatic cleanup on disconnect_camera().
+
+[PHASE 6: ROI ANALYTICS, ALARMS & RECORDING ENGINES]
+062. Built core/roi_engine.py (RoiEngine) computing Min, Max, Avg temperatures and exact hotspot/coldspot pixel coordinates.
+063. Implemented vectorized POINT_ROI sampling returning single-pixel temperature and coordinates.
+064. Implemented LINE_ROI Bresenham-like linspace sampling along arbitrary start-to-end segments.
+065. Implemented RECT_ROI bounding-slice numpy min/max/avg extraction with argmin/argmax coordinate decoding.
+066. Implemented ELP_ROI elliptical meshgrid mask evaluation inside bounding boxes.
+067. Implemented POLY_ROI arbitrary vertex polygon evaluation using parse_polygon_vertices() and cv2.fillPoly raster masks.
+068. Implemented per-ROI emissivity and distance scaling relative to camera emissivity in RoiEngine.compute_all().
+069. Built core/alarm_engine.py (AlarmEngine) evaluating active camera/ROI alarm rules continuously.
+070. Supported condition modes: Above threshold, Below threshold, Delta from frame average, and Rate-of-Change (RoC).
+071. Added Windows WAV audio playback (_play_audio / _stop_audio) mapped to Warning (audio1.wav) and Critical (audio2.wav) severities.
+072. Added alarm mute toggle, auto-snapshot on alarm, auto-record trigger, and SQLite alarm event history logging.
+073. Built core/recording_engine.py (RadiometricRecorder) writing dual streams: H.264/MP4 visual video + float32 radiometric .aoraw archive.
+074. Built RadiometricPlayer supporting random-access frame seeking across binary .aoraw headers/frames and fallback .mp4/.avi videos.
+075. Implemented save_radiometric_snapshot() exporting both .aot radiometric binary thermal data and palette-rendered .jpg images.
+076. Implemented CsvExporter streaming timestamped Frame Min/Max, Camera VTemp, and all ROI Min/Avg/Max columns to .csv.
+077. Implemented generate_html_report() generating self-contained HTML inspection reports with KPI cards, embedded thermal PNG, and ROI table.
+
+[PHASE 7: QML BRIDGES & CUSTOM HIGH-SPEED PAINT ITEMS]
+078. Created bridges/notification_bridge.py exposing toast notification queue with severity styling to QML.
+079. Created bridges/camera_bridge.py (CameraBridge) with AcquisitionWorker background QThread acquiring all cameras off the UI thread.
+080. Added FPS measurement counters per camera (actual_fps) and pipeline timing telemetry (acquire_ms).
+081. Implemented Auto-NUC scheduler tracking nuc_interval_min per camera and triggering shutter NUC automatically.
+082. Exposed reactive properties: connectedCameras, cameraStates, globalCameraConfig, liveTelemetry, liveRoiStats, activeCamId, selectedRoiId, hasClipboardRoi, toolMode.
+083. Implemented ROI clipboard & keyboard workflows: copySelectedRoi, cutSelectedRoi, pasteRoi, duplicateSelectedRoi, nudgeSelectedRoi, deleteRoi.
+084. Implemented Trend Chart data aggregator (_push_chart_data) tracking time-series history for selected ROIs with configurable sample intervals.
+085. Implemented Pixel Histogram binner (_update_histogram) supporting active ROI or full frame distribution.
+086. Implemented Spatial Line Profile extractor (_update_line_profile) feeding Line ROI or center scan line values to LineProfilePlotItem.
+087. Implemented 3D Surface sampler (_update_surface_3d) feeding 26x26 thermal elevation + RGB grids to Thermal3DPlotItem.
+088. Implemented Highlight Banner aggregator (_update_highlight) tracking Frame/ROI Min, Avg, Max, or VTemp metrics.
+089. Created bridges/device_bridge.py containing PlaybackBridge for full playback transport, seeking, speed, palette switching, and point temp lookup.
+090. Built DeviceBridge modules for Visual RTSP camera attachment, Digital/Analog I/O (4-20mA / DO relay), OPC UA endpoint/tags, and Retraction shroud control.
+091. Built PDF Quick Reference User Manual generator (_ensure_builtin_manual_pdf) using QPdfWriter + QPainter.
+092. Created bridges/video_items.py with 7 custom QQuickPaintedItem classes:
+093. ThermalVideoItem: renders live RGB thermal frames with digital zoom, pan offsets, and image fit transforms.
+094. ThermalScaleBarItem: renders vertical color palette bar with min/mid/max temperature ticks.
+095. ChartPlotItem: custom QPainter multi-series trend chart with gridlines, filled gradient area, legend dots, and interactive hover crosshair.
+096. HistogramPlotItem: custom QPainter bar-chart distribution plot with auto-scaled axes and peak labels.
+097. LineProfilePlotItem: custom QPainter spatial line graph showing Min/Avg/Max annotations and distance axis.
+098. Thermal3DPlotItem: interactive mouse-drag 3D isometric thermal wireframe/surface plotter with elevation & rotation angles.
+099. VisualVideoItem: custom QQuickPaintedItem rendering live RTSP/optical companion video feeds.
+
+[PHASE 8: QML USER INTERFACE, COMPONENTS & ALL MODALS]
+100. Created qml/Theme.qml centralizing dark/light color tokens, surfaces, accents, borders, and font styling.
+101. Created qml/components/AppIcon.qml rendering crisp Material Icons glyphs with dynamic coloring.
+102. Created qml/components/ModernButton.qml with hover/pressed states, primary accent highlights, and icon+label layout.
+103. Created qml/components/StyledComboBox.qml and qml/components/ToastOverlay.qml matching Galvo-inspired UI controls.
+104. Built qml/components/ThermalViewport.qml supporting multi-camera grid layouts (1x1, 2x2, 3x2, 3x3) and double-click fullscreen mode.
+105. Built interactive Canvas ROI overlay in ThermalViewport.qml drawing live Spot, Line, Ellipse, Rectangle, and Polygon ROIs.
+106. Drawn per-ROI live temp labels, hot/cold internal markers, alarm severity badges, and dashed/highlighted selection indicators.
+107. Implemented interactive ROI Move/Drag handle logic directly mapping screen pointer coords to native thermal sensor coords.
+108. Added real-time floating mouse-hover coordinate and temperature pill badge on thermal video canvas.
+109. Added per-camera Viewport HUD overlays (online/demo badge, FPS, min/max temps, VTemp, focus/zoom badges, thermal scale bar).
+110. Built qml/main.qml main workstation layout with header bar, ROI tool strip, imaging toolbar, central grid, bottom Trend Chart, and tabbed Right Dock.
+111. Built Right Dock tabs: Active ROIs ListView, Pixel Histogram, Line Profile, 3D Thermal Surface, and Live Alarms/Log.
+112. Built qml/views/DiscoveryModal.qml: Auto-Discover NIC/IP selector, configured DB cameras table, Direct IP connect form, Demo camera creator, and layout switcher.
+113. Built qml/views/CameraSettingsModal.qml: Temp Range, Temp Unit, Emissivity preset/custom, FPS, Auto/Manual Span, Auto-NUC controls, and 15 HUD checkboxes.
+114. Built qml/views/RoiSettingsModal.qml: ROI Name edit, Custom Emissivity, Distance (m), Min/Avg/Max/HotCold display toggles, Boundary/Label/Chart color pickers.
+115. Built qml/views/AlarmAnalysisModal.qml: Alarm threshold rules table (Above/Below/Delta/RoC), WAV audio selection, severity config, and live alarm history viewer.
+116. Built qml/views/GlobalCamAndLineScanModal.qml: Global Camera Settings (apply to all cameras) + Line Scan direction/trigger/X/Y/FPS config.
+117. Built qml/views/IoVisualGlobalModal.qml: Visual Camera RTSP tab, External I/O (DO/AO 4-20mA) tab, OPC Server tab, Retraction Shroud tab, and Help Manual tab.
+118. Built qml/views/PlaybackModal.qml: Open .aoraw/.mp4/.aot files, play/pause/step/seek scrubber, playback palette selector, temp hover readout, and snapshot export.
+
+[PHASE 9: BUG FIXES & UX IMPROVEMENTS]
+119. Fixed Context2D "invalid font family SegoeUI" console spam across QML Canvas elements.
+120. Resolved pyrefly and runtime import issues for dynamically imported .NET AccuOpt SDK assemblies in sdk_bridge.py.
+121. Fixed viewport destruction on settings updates by separating structural connectedCameras vs reactive cameraStates signals.
+122. Fixed hardware SDK call bugs: initializeCamera parameter order and setPaletteInvert 3-argument signature.
+123. Fixed ROI click hit-testing across Line, Rectangle, Ellipse, Point, and Polygon geometries.
+124. Fixed Point ROI movement failure when dragging with the Move tool (immutable QVariantMap property update bug).
+125. Eliminated unintended blue vertex control dots appearing near unselected ROIs and cleaned up ROI graph curves.
+126. Fixed ChartPlotItem QPainter brush state leak causing multi-series fill artifacts and locked Trend Chart to a 60s rolling window.
+127. Fixed playback file URL decoding for Windows paths (file:/// conversion in PlaybackModal / PlaybackBridge).
+128. Added global QML shortcuts: 1-7 tools, Del/Backspace delete, Ctrl+C/X/V/D ROI clipboard, Arrow/Shift+Arrow nudge, Space NUC, S/Ctrl+S snapshot, R record.
+129. Answered and verified hardware connectivity workflows for direct Ethernet GigE cables and USB-to-Ethernet adapters.
+
+[PHASE 10: PERFORMANCE & SMOOTHNESS OPTIMIZATIONS]
+130. Implemented worker frame coalescing (_stage_worker_payload / _flush_worker_payload) via Qt.QueuedConnection to stop UI queue backlog.
+131. Reduced _ui_timer telemetry rate from 200ms (5 Hz) to 250ms (4 Hz).
+132. Cached _cached_global_cfg and _cached_alarm_rules in CameraBridge, removing SQLite disk reads from _on_ui_tick().
+133. Added cache invalidation hook (invalidate_caches()) whenever Global Settings are saved in DeviceBridge.
+134. Added .isVisible() guards on Histogram, Line Profile, and 3D Surface plot items to skip background math for hidden tabs.
+135. Replaced 5 Hz roiSummaryChanged full-list rebuilds with incremental liveRoiStats map bindings, eliminating QML ListView delegate churn.
+136. Removed redundant 5 Hz ROI polling inside ThermalViewport.qml; cloned ROI geometry only on onRoisChanged / onToolModeChanged.
+137. Replaced UI hover state mutations with direct queryHoverTemp(cam_id, px, py) slot (~1.75 us average latency).
+138. Throttled RoiEngine.compute_all() in AcquisitionWorker.run() from 30 Hz down to ~10 Hz (0.095s interval).
+139. Added include_pixels flag to RoiEngine.compute_all() so RECT_ROI skips copying pixel arrays when Histogram/Line Profile tabs are hidden.
+140. Added immediate on-demand include_pixels=True evaluation inside onRightTabChanged(1 | 2) on tab switch.
+141. Enabled setOpaquePainting(True), setMipmap(False), and setAntialiasing(False) on ThermalVideoItem & VisualVideoItem.
+142. Added dynamic 1:1 native thermal setTextureSize at zoom <= 1.05 so Direct3D11 GPU handles smooth upscaling instead of CPU.
+143. Added C-contiguous frame buffer reuse inside ThermalVideoItem & VisualVideoItem to reduce memory copies.
+144. Switched Thermal3DPlotItem line rasterization from cv2.LINE_AA to cv2.LINE_8 (cutting 3D paint time from 10.30 ms to 6.01 ms).
+145. Verified smooth execution via live benchmark: 98 UI timer ticks (avg 16.6ms, >40ms=1, >80ms=0), _on_ui_tick avg 3.74ms, 0 QML/Qt warnings.
+
+[PHASE 11: TEMPERATURE ACCURACY & CALIBRATION AUDIT]
+146. Audited hardware temperature path: full-frame float32 Celsius matrix comes directly from AccuOpt SDK getCurrentFrame().
+147. Audited demo simulator accuracy: synthetic Gaussian profiles with 0.22 C Gaussian noise.
+148. Audited current persisted DB defaults: Emissivity = 1.0, TempRange = 0 (-20 to 120 C), TempUnit = 1 (Celsius), NUCInterval = 10 min.
+149. Audited rounding precision: float32 internal math & .aoraw archives, 0.1 degree HUD/hover display, 0.01 degree ROI stats & CSV exports.
+150. Documented caveat: per-ROI emissivity/distance compensation uses linear scaling around 24 C without reflected/ambient/humidity Planck terms.
+151. Documented effect of Denoise filter: applies 3x3 Gaussian smoothing to temp_c matrix, slightly attenuating single-pixel peaks.
+
+[PHASE 12: GIT LFS MIGRATION & GITHUB PUSH]
+152. Audited root git repository at "d:\Atharva\CAMERA MAGIC SOFTWARE" pointing to remote origin (AtharvaYadav-dev/CAMERA-MAGIC-SOFTWARE.git).
+153. Identified 3 files in commit 3d1e7bd exceeding GitHub's 100 MB limit and 6 files total exceeding 50 MB (~1.1 GB combined).
+154. Installed local Git LFS hooks and ran "git lfs migrate import --everything --above=50MB" across commit history.
+155. Configured exact-path LFS rules in .gitattributes for Setup-InfraView.msi (652 MB), THERMCAM_640_20261224_133306.aoraw (162 MB), and 4 opencv_world*.dlls.
+156. Verified clean git status, 6 LFS pointer objects tracked, and 0 non-LFS blobs > 45 MB remaining in history.
+157. Uploaded 6/6 LFS objects (1.1 GB) and pushed main -> origin/main cleanly (verified commit f5567e73214c987b0b75aa1efadd6f798dff0f65).
+
+[PHASE 13: THERMCAM REBRANDING & LATEST VERIFICATION (LOCAL)]
+158. Updated main.py splash screen heading from "PYROSENS INFRAVIEW STUDIO" to "THERMCAM".
+159. Updated QApplication name & organization in main.py to "Thermcam" and startup banner to "THERMCAM (PySide6 QML) STARTED".
+160. Updated ApplicationWindow title in qml/main.qml to "Thermcam - Thermal Imaging & Radiometric Workstation".
+161. Updated top header bar branding text in qml/main.qml from "PYROSENS INFRAVIEW" to "THERMCAM".
+162. Updated Help & User Manual heading and summary text in qml/views/IoVisualGlobalModal.qml to "Thermcam".
+163. Updated PDF Quick Reference title and header in bridges/device_bridge.py to "Thermcam".
+164. Updated HTML Inspection Report heading in core/recording_engine.py from "PYROSENS INFRAVIEW" to "THERMCAM".
+165. Verified rebrand + entire codebase via compileall and live QML startup check (0 Qt/QML warnings, exit code 0).
+166. Recorded local state: Phase 13 Thermcam rebrand edits + this work log are ready in local working tree for commit/push.
+================================================================================
