@@ -1,4 +1,4 @@
-"""Native AccuOpt / Pyrosens Camera SDK Bridge + High-Fidelity Thermal Physics Simulator."""
+"""Native AccuOpt / ThermCam Camera SDK Bridge + High-Fidelity Thermal Physics Simulator."""
 
 from contextlib import contextmanager
 from dataclasses import dataclass, field
@@ -75,7 +75,7 @@ class CameraRuntimeState:
     line_scan_y: int = 240
     line_scan_x: int = 320
     line_scan_dir: str = "Top"
-    demo_scene: int = 0  # 0=Laser Melt Pool, 1=PCB Hotspots, 2=Furnace/Ladle, 3=Rotary Kiln
+    demo_scene: int = 0  # 0=Steel Mill (Live), 1=PCB Hotspots, 2=Furnace/Ladle, 3=Rotary Kiln
     contrast_boost: bool = False
     sharpen_image: bool = False
     denoise_image: bool = False
@@ -205,8 +205,195 @@ class ThermalSimulator:
         self._axes: Dict[Tuple[int, int], Tuple[np.ndarray, np.ndarray]] = {}
         self._noise_pool: Dict[Tuple[int, int], List[np.ndarray]] = {}
         self._bufs: Dict[Tuple[int, int], Tuple[np.ndarray, np.ndarray]] = {}
+        self._steel_cache: Dict[Tuple[int, int], Optional[Dict[str, np.ndarray]]] = {}
+        self._pcb_cache: Dict[Tuple[int, int], Optional[Dict[str, np.ndarray]]] = {}
         self._noise_idx = 0
         self._t0 = time.perf_counter()
+
+    def _get_steel_scene(self, w: int, h: int) -> Optional[Dict[str, np.ndarray]]:
+        key = (w, h)
+        if key in self._steel_cache:
+            return self._steel_cache[key]
+
+        img_path = os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "assets",
+            "demo_steel_mill.jpg",
+        )
+        if not os.path.isfile(img_path):
+            self._steel_cache[key] = None
+            return None
+
+        img = cv2.imread(img_path)
+        if img is None:
+            self._steel_cache[key] = None
+            return None
+
+        img = cv2.resize(img, (w, h), interpolation=cv2.INTER_AREA)
+        b, g, r = cv2.split(img.astype(np.float32) / np.float32(255.0))
+        lum = np.float32(0.114) * b + np.float32(0.587) * g + np.float32(0.299) * r
+
+        # Detect glowing hot steel (red/orange/yellow) and white-hot molten pour
+        warm = np.clip((r - b) * np.float32(1.45), 0.0, 1.0) * np.clip((r - np.float32(0.32)) / np.float32(0.68), 0.0, 1.0)
+        white_hot = np.clip((np.minimum(r, g) - np.float32(0.70)) / np.float32(0.30), 0.0, 1.0) * np.clip((b - np.float32(0.32)) / np.float32(0.68), 0.0, 1.0)
+
+        # Suppress bright cool skylights/windows so only molten metal & hot steel glow hot
+        yy = np.arange(h, dtype=np.float32)[:, np.newaxis] / np.float32(max(h, 1))
+        xx = np.arange(w, dtype=np.float32)[np.newaxis, :] / np.float32(max(w, 1))
+        cool_sky = (yy < np.float32(0.38)) & ((r - b) < np.float32(0.18))
+        side_windows = (xx < np.float32(0.20)) & (yy > np.float32(0.42)) & (yy < np.float32(0.62)) & ((r - b) < np.float32(0.35))
+        white_hot[cool_sky | side_windows] = 0.0
+        warm[side_windows] *= np.float32(0.25)
+
+        heat = np.clip(np.maximum(warm * np.float32(0.95), white_hot * np.float32(1.25)), 0.0, 1.0)
+        # Soft radiant heat halo around hot steel products
+        halo = cv2.GaussianBlur(heat, (0, 0), sigmaX=max(2.0, w * 0.012), sigmaY=max(2.0, h * 0.012))
+
+        # Preserve clear factory structure in cooler regions while letting glowing steel dominate
+        base_norm = np.clip(
+            np.float32(0.14) * lum + np.float32(0.20) * halo + np.float32(0.88) * (heat ** np.float32(0.82)),
+            0.0,
+            1.0,
+        ).astype(np.float32)
+
+        slab_mask = np.clip((heat - np.float32(0.18)) / np.float32(0.55), 0.0, 1.0).astype(np.float32)
+        pour_mask = np.clip((heat - np.float32(0.68)) / np.float32(0.32), 0.0, 1.0).astype(np.float32)
+
+        scene = {
+            "base_norm": base_norm,
+            "slab_mask": slab_mask,
+            "pour_mask": pour_mask,
+        }
+        self._steel_cache[key] = scene
+        return scene
+
+    def _get_pcb_scene(self, w: int, h: int) -> Optional[Dict[str, np.ndarray]]:
+        key = (w, h)
+        if key in self._pcb_cache:
+            return self._pcb_cache[key]
+
+        img_path = os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "assets",
+            "demo_pcb.jpg",
+        )
+        if not os.path.isfile(img_path):
+            self._pcb_cache[key] = None
+            return None
+
+        src = cv2.imread(img_path)
+        if src is None:
+            self._pcb_cache[key] = None
+            return None
+
+        # Fit PCB image centered with aspect ratio preserved so components are never squashed
+        sh, sw = src.shape[:2]
+        scale = min(w / float(sw), h / float(sh))
+        rw = max(1, int(round(sw * scale)))
+        rh = max(1, int(round(sh * scale)))
+        x0 = (w - rw) // 2
+        y0 = (h - rh) // 2
+
+        resized = cv2.resize(src, (rw, rh), interpolation=cv2.INTER_AREA)
+        gray_r = cv2.cvtColor(resized, cv2.COLOR_BGR2GRAY).astype(np.float32) / np.float32(255.0)
+        b_r, g_r, r_r = cv2.split(resized.astype(np.float32) / np.float32(255.0))
+
+        # Subtle structural silhouette map (board, holes, traces, silkscreen, parts)
+        detail = np.zeros((h, w), dtype=np.float32)
+        edges = cv2.Laplacian(gray_r, cv2.CV_32F, ksize=3)
+        edges = np.clip(np.abs(edges) * np.float32(1.4), 0.0, 1.0)
+        detail[y0 : y0 + rh, x0 : x0 + rw] = np.clip(
+            np.float32(0.55) * (np.float32(1.0) - gray_r) + np.float32(0.45) * edges,
+            0.0,
+            1.0,
+        )
+
+        # Board mask (exclude outer background fingers/fabric outside the green PCB)
+        board_mask = np.zeros((h, w), dtype=np.float32)
+        bx0, bx1 = int(x0 + rw * 0.03), int(x0 + rw * 0.96)
+        by0, by1 = int(y0 + rh * 0.24), int(y0 + rh * 0.98)
+        board_mask[by0:by1, bx0:bx1] = 1.0
+        # Include the potentiometer body protruding above the board
+        px0, px1 = int(x0 + rw * 0.38), int(x0 + rw * 0.64)
+        py0, py1 = int(y0 + rh * 0.01), int(y0 + rh * 0.29)
+        board_mask[py0:py1, px0:px1] = 1.0
+        board_mask = cv2.GaussianBlur(board_mask, (0, 0), sigmaX=max(2.0, rw * 0.015), sigmaY=max(2.0, rh * 0.012))
+
+        # Base ambient temperature map (°C): cool background (24.5), slightly warmed board (~29.5)
+        base_temp = np.full((h, w), np.float32(24.5), dtype=np.float32)
+        base_temp += board_mask * np.float32(4.2)
+        # Fine visual texture from PCB photo so every hole, resistor & connector is recognizable
+        base_temp += detail * board_mask * np.float32(3.6)
+
+        # Detect blue resistors & dark components inside the board for subtle localized warmth
+        blue_res = np.clip((b_r - r_r) * np.float32(2.2), 0.0, 1.0) * np.clip((b_r - np.float32(0.28)) / np.float32(0.5), 0.0, 1.0)
+        res_map = np.zeros((h, w), dtype=np.float32)
+        res_map[y0 : y0 + rh, x0 : x0 + rw] = cv2.GaussianBlur(blue_res, (0, 0), sigmaX=max(2.0, rw * 0.018), sigmaY=max(2.0, rh * 0.012))
+        base_temp += res_map * board_mask * np.float32(7.5)
+
+        xx = np.arange(w, dtype=np.float32)[np.newaxis, :]
+        yy = np.arange(h, dtype=np.float32)[:, np.newaxis]
+
+        def add_spot(dst: np.ndarray, nx: float, ny: float, sxf: float, syf: float, delta_c: float) -> None:
+            cx = np.float32(x0 + nx * rw)
+            cy = np.float32(y0 + ny * rh)
+            sx = np.float32(max(2.5, sxf * rw))
+            sy = np.float32(max(2.5, syf * rh))
+            dst += np.float32(delta_c) * np.exp(
+                -((xx - cx) ** 2) / (np.float32(2.0) * sx * sx)
+                - ((yy - cy) ** 2) / (np.float32(2.0) * sy * sy)
+            )
+
+        # --- COLD REGIONS (connectors, potentiometer shaft/housing, green film caps) ---
+        add_spot(base_temp, 0.51, 0.14, 0.07, 0.09, -4.5)   # Potentiometer metal shaft
+        add_spot(base_temp, 0.51, 0.25, 0.10, 0.04, -3.5)   # Potentiometer metal body
+        add_spot(base_temp, 0.11, 0.62, 0.07, 0.06, -4.0)   # Upper-left green screw terminal
+        add_spot(base_temp, 0.10, 0.88, 0.07, 0.06, -4.2)   # Lower-left green screw terminal
+        add_spot(base_temp, 0.27, 0.94, 0.07, 0.04, -3.8)   # White JST connector 1
+        add_spot(base_temp, 0.44, 0.94, 0.07, 0.04, -3.8)   # White JST connector 2
+        add_spot(base_temp, 0.61, 0.94, 0.07, 0.04, -4.0)   # Bottom green screw terminal 1
+        add_spot(base_temp, 0.78, 0.94, 0.07, 0.04, -4.0)   # Bottom green screw terminal 2
+        add_spot(base_temp, 0.68, 0.50, 0.06, 0.03, -1.8)   # Green film capacitor (mid-right)
+        add_spot(base_temp, 0.81, 0.31, 0.04, 0.03, -1.5)   # Green film capacitor (top-right)
+
+        # --- HOT / WARM COMPONENT MASKS (for realistic live pulsing) ---
+        ic_mask = np.zeros((h, w), dtype=np.float32)
+        add_spot(ic_mask, 0.78, 0.42, 0.062, 0.038, 1.0)    # 8-pin DIP IC (primary hotspot)
+        add_spot(ic_mask, 0.78, 0.42, 0.13, 0.08, 0.28)     # Heat spreading into surrounding copper/FR4
+
+        cap_mask = np.zeros((h, w), dtype=np.float32)
+        add_spot(cap_mask, 0.91, 0.42, 0.055, 0.038, 1.0)   # Orange electrolytic capacitor
+
+        tr_masks = []
+        transistors = [
+            (0.38, 0.49, 0.035, 0.025, 22.0),  # Upper-mid left TO-92
+            (0.59, 0.63, 0.036, 0.026, 25.0),  # Mid-right TO-92
+            (0.33, 0.70, 0.035, 0.024, 17.5),  # Lower-left TO-92
+            (0.38, 0.75, 0.035, 0.024, 20.5),  # Lower-mid TO-92
+            (0.68, 0.74, 0.035, 0.024, 19.0),  # Lower-right TO-92
+        ]
+        for tx, ty, sx, sy, base_dc in transistors:
+            m = np.zeros((h, w), dtype=np.float32)
+            add_spot(m, tx, ty, sx, sy, 1.0)
+            add_spot(base_temp, tx, ty, sx * 2.2, sy * 2.2, base_dc * 0.28)
+            tr_masks.append((m, np.float32(base_dc)))
+
+        # Warm glass diodes
+        add_spot(base_temp, 0.44, 0.58, 0.028, 0.015, 9.5)
+        add_spot(base_temp, 0.44, 0.84, 0.028, 0.015, 8.0)
+
+        # Static warm base contribution of IC & electrolytic cap
+        base_temp += ic_mask * np.float32(34.0)
+        base_temp += cap_mask * np.float32(14.5)
+
+        scene = {
+            "base_temp": base_temp,
+            "ic_mask": ic_mask,
+            "cap_mask": cap_mask,
+            "tr_masks": tr_masks,
+        }
+        self._pcb_cache[key] = scene
+        return scene
 
     def _get_axes(self, w: int, h: int) -> Tuple[np.ndarray, np.ndarray]:
         key = (w, h)
@@ -247,26 +434,69 @@ class ThermalSimulator:
         base = self._next_base_noise(w, h)
 
         if state.demo_scene == 0:
-            np.add(base, ambient, out=field)
-            cx = w * 0.5 + math.sin(t * 1.1) * (w * 0.16)
-            cy = h * 0.5 + math.cos(t * 0.85) * (h * 0.14)
-            peak = min(hi_c - 10.0, float(ambient) + 145.0 + 18.0 * math.sin(t * 3.1))
-            self._add_gauss(field, work, x1, y1, peak - float(ambient), cx, cy, w * 0.045, w * 0.045)
-            self._add_gauss(field, work, x1, y1, 38.0, cx, cy, w * 0.14, w * 0.14)
-            tx = w * 0.5 + math.sin(t * 1.1 - 0.55) * (w * 0.16)
-            ty = h * 0.5 + math.cos(t * 0.85 - 0.55) * (h * 0.14)
-            self._add_gauss(field, work, x1, y1, 42.0, tx, ty, w * 0.07, w * 0.07)
+            scene = self._get_steel_scene(w, h)
+            if scene is not None:
+                # Scale glowing steel temperatures cleanly to the active range
+                peak_span = float(max(85.0, min(hi_c - float(ambient) - 6.0, max(165.0, (hi_c - lo_c) * 0.82))))
+                np.multiply(scene["base_norm"], np.float32(peak_span), out=field)
+                field += np.float32(ambient)
+                field += base * np.float32(0.45)
+
+                # 1. Flowing heat wave strictly along the glowing steel slabs
+                wave_phase = np.float32(t * 2.6) - x1 * np.float32(0.035) + y1 * np.float32(0.020)
+                slab_wave = np.sin(wave_phase) * np.float32(0.5) + np.float32(0.5)
+                slab_pulse = np.float32(0.075 * peak_span) * (
+                    slab_wave + np.float32(0.28 * math.sin(t * 1.9))
+                )
+                np.multiply(slab_pulse, scene["slab_mask"], out=work)
+                field += work
+
+                # 2. Subtle downward molten metal flow shimmer strictly inside the pouring core
+                pour_flow = np.sin(y1 * np.float32(0.14) - np.float32(t * 7.0)) * np.float32(0.5) + np.float32(0.5)
+                np.multiply(
+                    pour_flow * np.float32(0.10 * peak_span) + np.float32(0.04 * peak_span * math.sin(t * 3.8)),
+                    scene["pour_mask"],
+                    out=work,
+                )
+                field += work
+            else:
+                np.add(base, ambient, out=field)
+                cx = w * 0.5 + math.sin(t * 1.1) * (w * 0.16)
+                cy = h * 0.5 + math.cos(t * 0.85) * (h * 0.14)
+                peak = min(hi_c - 10.0, float(ambient) + 145.0 + 18.0 * math.sin(t * 3.1))
+                self._add_gauss(field, work, x1, y1, peak - float(ambient), cx, cy, w * 0.045, w * 0.045)
+                self._add_gauss(field, work, x1, y1, 38.0, cx, cy, w * 0.14, w * 0.14)
+                tx = w * 0.5 + math.sin(t * 1.1 - 0.55) * (w * 0.16)
+                ty = h * 0.5 + math.cos(t * 0.85 - 0.55) * (h * 0.14)
+                self._add_gauss(field, work, x1, y1, 42.0, tx, ty, w * 0.07, w * 0.07)
         elif state.demo_scene == 1:
-            np.add(base, np.float32(28.0), out=field)
-            field[int(h * 0.12):int(h * 0.88), int(w * 0.12):int(w * 0.88)] += np.float32(8.5)
-            self._add_gauss(field, work, x1, y1, 48.0, w * 0.45, h * 0.48, w * 0.055, w * 0.055)
-            self._add_gauss(field, work, x1, y1, 65.0 + 6.0 * math.sin(t * 2.0), w * 0.25, h * 0.30, w * 0.028, w * 0.028)
-            self._add_gauss(field, work, x1, y1, 62.0 + 5.0 * math.cos(t * 2.3), w * 0.25, h * 0.44, w * 0.028, w * 0.028)
-            trace_y = np.exp(-((y1 - np.float32(h * 0.68)) ** 2) / np.float32(2.0 * (h * 0.02) ** 2))
-            trace_x = ((x1 > w * 0.22) & (x1 < w * 0.78)).astype(np.float32)
-            np.multiply(trace_y, trace_x, out=work)
-            work *= np.float32(22.0)
-            field += work
+            pcb = self._get_pcb_scene(w, h)
+            if pcb is not None:
+                np.add(pcb["base_temp"], base * np.float32(0.35), out=field)
+                # Primary hotspot: 8-pin DIP IC (~64–70°C) with gentle load breathing
+                ic_pulse = np.float32(3.2 * math.sin(t * 1.4) + 1.1 * math.sin(t * 3.7))
+                np.multiply(pcb["ic_mask"], ic_pulse, out=work)
+                field += work
+                # Mildly warm electrolytic capacitor near the IC
+                cap_pulse = np.float32(1.4 * math.sin(t * 0.9 - 0.8))
+                np.multiply(pcb["cap_mask"], cap_pulse, out=work)
+                field += work
+                # Switching TO-92 transistors pulsing gently out of phase
+                for idx, (tm, base_dc) in enumerate(pcb["tr_masks"]):
+                    amp = base_dc + np.float32(2.6 * math.sin(t * (1.6 + idx * 0.35) + idx * 1.2))
+                    np.multiply(tm, amp, out=work)
+                    field += work
+            else:
+                np.add(base, np.float32(28.0), out=field)
+                field[int(h * 0.12):int(h * 0.88), int(w * 0.12):int(w * 0.88)] += np.float32(8.5)
+                self._add_gauss(field, work, x1, y1, 48.0, w * 0.45, h * 0.48, w * 0.055, w * 0.055)
+                self._add_gauss(field, work, x1, y1, 65.0 + 6.0 * math.sin(t * 2.0), w * 0.25, h * 0.30, w * 0.028, w * 0.028)
+                self._add_gauss(field, work, x1, y1, 62.0 + 5.0 * math.cos(t * 2.3), w * 0.25, h * 0.44, w * 0.028, w * 0.028)
+                trace_y = np.exp(-((y1 - np.float32(h * 0.68)) ** 2) / np.float32(2.0 * (h * 0.02) ** 2))
+                trace_x = ((x1 > w * 0.22) & (x1 < w * 0.78)).astype(np.float32)
+                np.multiply(trace_y, trace_x, out=work)
+                work *= np.float32(22.0)
+                field += work
         elif state.demo_scene == 2:
             r2 = ((x1 - np.float32(w * 0.5)) / np.float32(w * 0.28)) ** 2 + ((y1 - np.float32(h * 0.52)) / np.float32(h * 0.34)) ** 2
             np.copyto(field, np.where(r2 < 1.0, np.float32(260.0) * (np.float32(1.0) - np.float32(0.35) * r2), np.float32(34.0)))

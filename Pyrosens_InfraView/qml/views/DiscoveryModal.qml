@@ -219,7 +219,7 @@ Popup {
                                 Text { text: "Scene:"; color: Theme.textSecondary; font.pixelSize: 11; Layout.preferredWidth: 55 }
                                 ComboBox {
                                     id: demoSceneCombo; Layout.fillWidth: true; implicitHeight: 28
-                                    model: ["Laser Melt Pool", "PCB Hotspots", "Furnace Ladle", "Rotary Kiln"]
+                                    model: ["Steel Mill (Live)", "PCB Hotspots", "Furnace Ladle", "Rotary Kiln"]
                                 }
                             }
                             ModernButton {

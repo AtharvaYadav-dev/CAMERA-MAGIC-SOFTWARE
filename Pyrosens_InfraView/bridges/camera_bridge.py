@@ -1,4 +1,4 @@
-"""Optimized Pyrosens InfraView QML Bridge with background QThread acquisition & vectorized analytics."""
+"""Optimized ThermCam Studio QML Bridge with background QThread acquisition & vectorized analytics."""
 
 from collections import deque
 from datetime import datetime
@@ -30,6 +30,7 @@ from core.recording_engine import (
     CsvExporter,
     RadiometricRecorder,
     generate_html_report,
+    render_rois_on_rgb,
     save_radiometric_snapshot,
 )
 from core.roi_engine import RoiEngine
@@ -80,23 +81,35 @@ class AcquisitionWorker(QThread):
                 else:
                     fps_counters[cam_id] = (cnt, t0)
 
-                # Write recorder off UI thread
+                # Compute ROIs off UI thread at ~10 Hz (avoids redundant 30 Hz CPU/GC churn)
+                rois = self.bridge.get_rois_snapshot(cam_id)
+                if rois and (now - last_roi_calc.get(cam_id, 0.0)) >= 0.095:
+                    last_roi_calc[cam_id] = now
+                    need_px = self.bridge.needs_roi_pixels()
+                    computed = self.bridge.roi_engine.compute_all(
+                        temp_c, rois, st.temp_unit, st.emissivity, include_pixels=need_px
+                    )
+                    for item in computed:
+                        roi_stats_batch[(cam_id, item["roiID"])] = item
+
+                # Write recorder off UI thread (clean MP4 + ROI-annotated MP4 + radiometric RAW)
                 with self.bridge._rec_lock:
                     rec = self.bridge._recorders.get(cam_id)
                     if rec is not None:
-                        rec.write_frame(temp_c, rgb)
-
-                # Compute ROIs off UI thread at ~10 Hz (avoids redundant 30 Hz CPU/GC churn)
-                if (now - last_roi_calc.get(cam_id, 0.0)) >= 0.095:
-                    rois = self.bridge.get_rois_snapshot(cam_id)
-                    if rois:
-                        last_roi_calc[cam_id] = now
-                        need_px = self.bridge.needs_roi_pixels()
-                        computed = self.bridge.roi_engine.compute_all(
-                            temp_c, rois, st.temp_unit, st.emissivity, include_pixels=need_px
-                        )
-                        for item in computed:
-                            roi_stats_batch[(cam_id, item["roiID"])] = item
+                        roi_rgb = None
+                        if rois:
+                            cur_stats = {
+                                rid: val
+                                for (cid, rid), val in roi_stats_batch.items()
+                                if cid == cam_id
+                            }
+                            if not cur_stats:
+                                for item in self.bridge.roi_engine.compute_all(
+                                    temp_c, rois, st.temp_unit, st.emissivity, include_pixels=False
+                                ):
+                                    cur_stats[item["roiID"]] = item
+                            roi_rgb = render_rois_on_rgb(rgb, rois, cur_stats, st.temp_unit)
+                        rec.write_frame(temp_c, rgb, roi_rgb=roi_rgb)
 
             if frames_payload and self._running:
                 if self.bridge._stage_worker_payload(frames_payload, roi_stats_batch):
@@ -1033,7 +1046,7 @@ class CameraBridge(QObject):
         self._discovered_cameras = self.engine.discover_hardware_cameras(system_ip)
         self.discoveredChanged.emit()
         if self._discovered_cameras:
-            self.notifications.push("Discovery Complete", f"Found {len(self._discovered_cameras)} Pyrosens camera(s).", "success")
+            self.notifications.push("Discovery Complete", f"Found {len(self._discovered_cameras)} ThermCam camera(s).", "success")
         else:
             self.notifications.push("No Physical Camera Found", "0 cameras detected on network/USB. You can add a Demo Camera to test all tools.", "info")
 
@@ -1853,8 +1866,21 @@ class CameraBridge(QObject):
             "spanMaxC": st.span_max_c,
             "capturedAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         }
-        jpg_path, aot_path = save_radiometric_snapshot(snap_dir, st.name, temp_c, rgb, meta)
-        self.notifications.push("Snapshot Saved", f"Saved {os.path.basename(jpg_path)} & radiometric {os.path.basename(aot_path)}", "success")
+        rois = self.get_rois_snapshot(cam_id)
+        roi_stats_map = {}
+        if rois:
+            for item in self.roi_engine.compute_all(temp_c, rois, st.temp_unit, st.emissivity, include_pixels=False):
+                roi_stats_map[item["roiID"]] = item
+        roi_rgb = render_rois_on_rgb(rgb, rois, roi_stats_map, st.temp_unit)
+        jpg_path, aot_path, roi_jpg_path = save_radiometric_snapshot(snap_dir, st.name, temp_c, rgb, meta, roi_rgb=roi_rgb)
+        if roi_jpg_path:
+            self.notifications.push(
+                "Snapshot Saved",
+                f"Saved {os.path.basename(jpg_path)}, {os.path.basename(roi_jpg_path)} & {os.path.basename(aot_path)}",
+                "success",
+            )
+        else:
+            self.notifications.push("Snapshot Saved", f"Saved {os.path.basename(jpg_path)} & radiometric {os.path.basename(aot_path)}", "success")
 
     @Slot(int)
     def toggleRecording(self, cam_id: int) -> None:
@@ -1881,10 +1907,14 @@ class CameraBridge(QObject):
         with self._rec_lock:
             rec = self._recorders.pop(cam_id, None)
         if rec:
-            mp4, raw = rec.close()
+            mp4, raw, roi_mp4 = rec.close()
             self.recordingChanged.emit()
             self.cameraPropsChanged.emit()
-            self.notifications.push("Recording Saved", f"Saved {os.path.basename(mp4)} & {os.path.basename(raw)}", "success")
+            self.notifications.push(
+                "Recording Saved",
+                f"Saved {os.path.basename(mp4)}, {os.path.basename(roi_mp4)} & {os.path.basename(raw)}",
+                "success",
+            )
 
     @Slot(int)
     def toggleCsvExport(self, cam_id: int) -> None:

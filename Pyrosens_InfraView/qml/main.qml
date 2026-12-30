@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
-import PyrosensVision 1.0
+import ThermCamVision 1.0
 import "components"
 import "views"
 
@@ -12,7 +12,7 @@ ApplicationWindow {
     height: 920
     minimumWidth: 1120
     minimumHeight: 720
-    title: "Pyrosens InfraView Studio — Thermal Imaging & Radiometric Workstation"
+    title: "ThermCam Studio — Thermal Imaging & Radiometric Workstation"
     color: Theme.bgApp
 
     FontLoader {
@@ -145,7 +145,7 @@ ApplicationWindow {
                     Column {
                         anchors.verticalCenter: parent.verticalCenter
                         Text {
-                            text: "PYROSENS INFRAVIEW"
+                            text: "THERMCAM STUDIO"
                             color: Theme.textPrimary
                             font.pixelSize: 13
                             font.weight: Font.Bold

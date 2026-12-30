@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Dialogs
 import QtQuick.Layouts
-import PyrosensVision 1.0
+import ThermCamVision 1.0
 import ".."
 import "../components"
 

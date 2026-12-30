@@ -408,7 +408,7 @@ class DeviceBridge(QObject):
         # OPC Server state
         self._opc_enabled = False
         self._opc_endpoint = "opc.tcp://localhost:4840/InfraView/Server"
-        self._opc_prefix = "Pyrosens.Cam1"
+        self._opc_prefix = "ThermCam.Cam1"
 
         # Retraction & PCB Controller state
         self._retract_state = "Extended (Monitoring)"
@@ -887,12 +887,12 @@ class DeviceBridge(QObject):
         try:
             os.makedirs(os.path.dirname(pdf_path), exist_ok=True)
             writer = QPdfWriter(pdf_path)
-            writer.setTitle("Pyrosens InfraView Studio — Quick Reference Manual")
+            writer.setTitle("ThermCam Studio — Quick Reference Manual")
             writer.setResolution(96)
             painter = QPainter(writer)
             painter.setPen(QColor("#0F172A"))
             painter.setFont(QFont("Segoe UI", 18, QFont.Bold))
-            painter.drawText(QRectF(40, 40, 700, 36), Qt.AlignLeft, "Pyrosens InfraView Studio — User Guide")
+            painter.drawText(QRectF(40, 40, 700, 36), Qt.AlignLeft, "ThermCam Studio — User Guide")
             painter.setFont(QFont("Segoe UI", 10))
             lines = [
                 "1. Cameras & Discovery: Click Connect/Discover in top bar to attach GigE hardware or Demo scenes.",

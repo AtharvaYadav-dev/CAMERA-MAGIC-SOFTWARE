@@ -1,1 +1,1 @@
-# PySide6 QML Bridges for Pyrosens InfraView Studio
+# PySide6 QML Bridges for ThermCam Studio

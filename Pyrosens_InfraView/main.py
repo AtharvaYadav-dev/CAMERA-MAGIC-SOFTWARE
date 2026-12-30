@@ -1,4 +1,4 @@
-"""Pyrosens InfraView Studio (PySide6 + QML Edition) — Entry Point."""
+"""ThermCam Studio (PySide6 + QML Edition) — Entry Point."""
 
 import os
 import sys
@@ -77,8 +77,8 @@ def main():
     QQuickStyle.setStyle("Basic")
 
     app = QApplication(sys.argv)
-    app.setApplicationName("Pyrosens InfraView Studio")
-    app.setOrganizationName("Pyrosens")
+    app.setApplicationName("ThermCam Studio")
+    app.setOrganizationName("ThermCam")
 
     # Galvo-themed Splash Screen
     splash = None
@@ -97,7 +97,7 @@ def main():
 
         p.setPen(QColor("#FFFFFF"))
         p.setFont(QFont("Segoe UI", 13, QFont.Bold))
-        p.drawText(0, 112, 380, 26, Qt.AlignCenter, "PYROSENS INFRAVIEW STUDIO")
+        p.drawText(0, 112, 380, 26, Qt.AlignCenter, "THERMCAM STUDIO")
 
         p.setPen(QColor("#94A3B8"))
         p.setFont(QFont("Segoe UI", 9))
@@ -123,13 +123,13 @@ def main():
         app.setWindowIcon(QIcon(ico_path))
 
     # Register QML Custom Painted Items
-    qmlRegisterType(ThermalVideoItem, "PyrosensVision", 1, 0, "ThermalVideoItem")
-    qmlRegisterType(ThermalScaleBarItem, "PyrosensVision", 1, 0, "ThermalScaleBarItem")
-    qmlRegisterType(ChartPlotItem, "PyrosensVision", 1, 0, "ChartPlotItem")
-    qmlRegisterType(HistogramPlotItem, "PyrosensVision", 1, 0, "HistogramPlotItem")
-    qmlRegisterType(LineProfilePlotItem, "PyrosensVision", 1, 0, "LineProfilePlotItem")
-    qmlRegisterType(Thermal3DPlotItem, "PyrosensVision", 1, 0, "Thermal3DPlotItem")
-    qmlRegisterType(VisualVideoItem, "PyrosensVision", 1, 0, "VisualVideoItem")
+    qmlRegisterType(ThermalVideoItem, "ThermCamVision", 1, 0, "ThermalVideoItem")
+    qmlRegisterType(ThermalScaleBarItem, "ThermCamVision", 1, 0, "ThermalScaleBarItem")
+    qmlRegisterType(ChartPlotItem, "ThermCamVision", 1, 0, "ChartPlotItem")
+    qmlRegisterType(HistogramPlotItem, "ThermCamVision", 1, 0, "HistogramPlotItem")
+    qmlRegisterType(LineProfilePlotItem, "ThermCamVision", 1, 0, "LineProfilePlotItem")
+    qmlRegisterType(Thermal3DPlotItem, "ThermCamVision", 1, 0, "Thermal3DPlotItem")
+    qmlRegisterType(VisualVideoItem, "ThermCamVision", 1, 0, "VisualVideoItem")
 
     # Initialize Core Services & Bridges
     db = DatabaseManager(os.path.join(_app_dir, "data", "AOIVData.db"))
@@ -185,7 +185,7 @@ def main():
     app.aboutToQuit.connect(_on_quit)
 
     print("==================================================")
-    print(" PYROSENS INFRAVIEW STUDIO (PySide6 QML) STARTED")
+    print(" THERMCAM STUDIO (PySide6 QML) STARTED")
     print("==================================================")
 
     ret = app.exec()

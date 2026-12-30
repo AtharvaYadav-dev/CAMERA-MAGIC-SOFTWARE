@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
-import PyrosensVision 1.0
+import ThermCamVision 1.0
 import ".."
 import "../components"
 
@@ -420,12 +420,12 @@ Popup {
                             anchors.fill: parent; anchors.margins: 14; spacing: 8
                             RowLayout {
                                 Layout.fillWidth: true
-                                Text { text: "PYROSENS INFRAVIEW STUDIO — HELP & USER MANUAL"; color: Theme.accentCyan; font.pixelSize: 12; font.weight: Font.Bold }
+                                Text { text: "THERMCAM STUDIO — HELP & USER MANUAL"; color: Theme.accentCyan; font.pixelSize: 12; font.weight: Font.Bold }
                                 Item { Layout.fillWidth: true }
                                 ModernButton { text: "Open User Manual (PDF)"; iconName: "menu_book"; primary: true; implicitHeight: 32; onClicked: deviceBridge.openUserManual() }
                             }
                             Text {
-                                text: "Complete PySide6 + QML replacement for InfraView 2.0 supporting AccuOpt/Pyrosens GigE & USB thermal cameras (AOCameraSDKWrapper.dll), 11 palettes, Spot/Line/Ellipse/Rect/Polygon ROIs, Isotherms, LineScan, Charts, Histogram, Line Profile, 3D Thermal Surface, Above/Below/Delta/RoC Alarms, Radiometric Snapshots/Playback, OPC, I/O Modules, Retraction/PCB, Visual RTSP, and HTML Inspection Reports."
+                                text: "Complete PySide6 + QML replacement for InfraView 2.0 supporting AccuOpt/ThermCam GigE & USB thermal cameras (AOCameraSDKWrapper.dll), 11 palettes, Spot/Line/Ellipse/Rect/Polygon ROIs, Isotherms, LineScan, Charts, Histogram, Line Profile, 3D Thermal Surface, Above/Below/Delta/RoC Alarms, Radiometric Snapshots/Playback, OPC, I/O Modules, Retraction/PCB, Visual RTSP, and HTML Inspection Reports."
                                 color: Theme.textSecondary; font.pixelSize: 11; wrapMode: Text.Wrap; Layout.fillWidth: true
                             }
                         }

@@ -1,4 +1,4 @@
-"""GPU Direct-Texture QQuickItem & Analytics Plot Surfaces for Pyrosens InfraView Studio."""
+"""GPU Direct-Texture QQuickItem & Analytics Plot Surfaces for ThermCam Studio."""
 
 import math
 from typing import Any, Dict, List, Optional, Tuple

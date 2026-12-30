@@ -1,1 +1,1 @@
-# Core engines for Pyrosens InfraView Studio
+# Core engines for ThermCam Studio

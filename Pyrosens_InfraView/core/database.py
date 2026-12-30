@@ -265,7 +265,7 @@ class DatabaseManager:
                         NAME TEXT,
                         PASSWORD TEXT,
                         EMAIL TEXT DEFAULT '',
-                        COMPANY TEXT DEFAULT 'Pyrosens',
+                        COMPANY TEXT DEFAULT 'ThermCam',
                         IsActive INTEGER DEFAULT 1,
                         CREATED_DATE TEXT
                     )
@@ -302,8 +302,8 @@ class DatabaseManager:
                     cur.executemany(
                         "INSERT INTO AO_User_Data (USER_TYPE, NAME, PASSWORD, EMAIL, COMPANY, IsActive, CREATED_DATE) VALUES (?, ?, ?, ?, ?, 1, ?)",
                         [
-                            (1, "admin", "admin", "admin@pyrosens.local", "Pyrosens", now),
-                            (2, "demo", "demo", "demo@pyrosens.local", "Pyrosens", now),
+                            (1, "admin", "admin", "admin@thermcam.local", "ThermCam", now),
+                            (2, "demo", "demo", "demo@thermcam.local", "ThermCam", now),
                         ],
                     )
                 if cur.execute("SELECT COUNT(*) FROM AO_Software_Features_Data WHERE ISACTIVE=1").fetchone()[0] == 0:

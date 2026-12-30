@@ -13,14 +13,121 @@ from typing import Any, Dict, List, Optional, Tuple
 import cv2
 import numpy as np
 
-from .constants import TEMP_UNIT_SYMBOL, c_to_unit
+from .constants import RoiType, TEMP_UNIT_SYMBOL, c_to_unit
+from .roi_engine import parse_polygon_vertices
 
 
 RAW_MAGIC = b"AORAW001"
 
 
+def _draw_label(img: np.ndarray, text: str, x: int, y: int, fg: Tuple[int, int, int] = (255, 255, 255)) -> None:
+    """Draws crisp text with a dark translucent-style pill background on a BGR image."""
+    h, w = img.shape[:2]
+    font = cv2.FONT_HERSHEY_SIMPLEX
+    scale = 0.42
+    thickness = 1
+    (tw, th), baseline = cv2.getTextSize(text, font, scale, thickness)
+    pad_x, pad_y = 4, 3
+    tx = int(np.clip(x, 2, max(2, w - tw - pad_x * 2 - 2)))
+    ty = int(np.clip(y, th + pad_y * 2 + 2, max(th + pad_y * 2 + 2, h - 2)))
+    x0, y0 = tx, ty - th - pad_y * 2
+    x1, y1 = min(w - 1, tx + tw + pad_x * 2), min(h - 1, ty + baseline)
+    cv2.rectangle(img, (x0, y0), (x1, y1), (18, 18, 22), -1)
+    cv2.rectangle(img, (x0, y0), (x1, y1), (0, 210, 255), 1)
+    cv2.putText(img, text, (tx + pad_x, ty - pad_y), font, scale, fg, thickness, cv2.LINE_AA)
+
+
+def render_rois_on_rgb(
+    rgb: np.ndarray,
+    rois: List[Dict[str, Any]],
+    roi_stats: Dict[int, Dict[str, Any]],
+    temp_unit: int,
+) -> np.ndarray:
+    """Returns a copy of rgb with all active ROIs, hot/cold markers, and temperature labels drawn."""
+    bgr = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR)
+    if not rois:
+        return cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+    h, w = bgr.shape[:2]
+    unit_sym = TEMP_UNIT_SYMBOL.get(int(temp_unit), "C").replace("°", "")
+    line_color = (255, 215, 0)  # Cyan-ish in BGR
+    hot_color = (60, 70, 255)   # Red-orange in BGR
+    cold_color = (255, 190, 40) # Cool blue in BGR
+
+    for roi in rois:
+        rid = int(roi.get("roiID", -1))
+        rtype = int(roi.get("roiType", RoiType.POINT_ROI))
+        sx = int(np.clip(roi.get("startX", 0), 0, w - 1))
+        sy = int(np.clip(roi.get("startY", 0), 0, h - 1))
+        ex = int(np.clip(roi.get("endX", sx), 0, w - 1))
+        ey = int(np.clip(roi.get("endY", sy), 0, h - 1))
+        stat = roi_stats.get(rid) or {}
+        name = roi.get("defineName") or roi.get("roiName") or stat.get("roiName") or f"ROI{rid}"
+
+        if rtype == RoiType.POINT_ROI:
+            cv2.drawMarker(bgr, (sx, sy), line_color, cv2.MARKER_CROSS, 14, 1, cv2.LINE_AA)
+            cv2.circle(bgr, (sx, sy), 3, line_color, -1, cv2.LINE_AA)
+            if "avg_disp" in stat:
+                label = f"{name}: {stat['avg_disp']:.1f} {unit_sym}"
+            else:
+                label = str(name)
+            _draw_label(bgr, label, sx + 8, sy - 6)
+        elif rtype == RoiType.LINE_ROI:
+            cv2.line(bgr, (sx, sy), (ex, ey), line_color, 2, cv2.LINE_AA)
+            lx, ly = min(sx, ex), min(sy, ey) - 6
+            if "max_disp" in stat:
+                label = f"{name} Max:{stat['max_disp']:.1f} Min:{stat['min_disp']:.1f} {unit_sym}"
+                cv2.circle(bgr, (int(stat.get("max_x", ex)), int(stat.get("max_y", ey))), 3, hot_color, -1, cv2.LINE_AA)
+                cv2.circle(bgr, (int(stat.get("min_x", sx)), int(stat.get("min_y", sy))), 3, cold_color, -1, cv2.LINE_AA)
+            else:
+                label = str(name)
+            _draw_label(bgr, label, lx, ly)
+        elif rtype == RoiType.RECT_ROI:
+            x0, x1 = min(sx, ex), max(sx, ex)
+            y0, y1 = min(sy, ey), max(sy, ey)
+            cv2.rectangle(bgr, (x0, y0), (x1, y1), line_color, 2, cv2.LINE_AA)
+            if "max_disp" in stat:
+                label = f"{name} Max:{stat['max_disp']:.1f} Min:{stat['min_disp']:.1f} Avg:{stat['avg_disp']:.1f} {unit_sym}"
+                cv2.circle(bgr, (int(stat.get("max_x", x1)), int(stat.get("max_y", y0))), 3, hot_color, -1, cv2.LINE_AA)
+                cv2.circle(bgr, (int(stat.get("min_x", x0)), int(stat.get("min_y", y1))), 3, cold_color, -1, cv2.LINE_AA)
+            else:
+                label = str(name)
+            _draw_label(bgr, label, x0, y0 - 6)
+        elif rtype == RoiType.ELP_ROI:
+            x0, x1 = min(sx, ex), max(sx, ex)
+            y0, y1 = min(sy, ey), max(sy, ey)
+            cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
+            rx, ry = max(1, (x1 - x0) // 2), max(1, (y1 - y0) // 2)
+            cv2.ellipse(bgr, (cx, cy), (rx, ry), 0, 0, 360, line_color, 2, cv2.LINE_AA)
+            if "max_disp" in stat:
+                label = f"{name} Max:{stat['max_disp']:.1f} Min:{stat['min_disp']:.1f} Avg:{stat['avg_disp']:.1f} {unit_sym}"
+                cv2.circle(bgr, (int(stat.get("max_x", cx)), int(stat.get("max_y", cy))), 3, hot_color, -1, cv2.LINE_AA)
+                cv2.circle(bgr, (int(stat.get("min_x", cx)), int(stat.get("min_y", cy))), 3, cold_color, -1, cv2.LINE_AA)
+            else:
+                label = str(name)
+            _draw_label(bgr, label, x0, y0 - 6)
+        elif rtype == RoiType.POLY_ROI:
+            pts = parse_polygon_vertices(roi.get("polyVertices", ""))
+            if len(pts) >= 2:
+                pts_arr = np.array(pts, dtype=np.int32)
+                pts_arr[:, 0] = np.clip(pts_arr[:, 0], 0, w - 1)
+                pts_arr[:, 1] = np.clip(pts_arr[:, 1], 0, h - 1)
+                cv2.polylines(bgr, [pts_arr], len(pts) >= 3, line_color, 2, cv2.LINE_AA)
+                lx, ly = int(np.min(pts_arr[:, 0])), int(np.min(pts_arr[:, 1])) - 6
+            else:
+                lx, ly = sx, sy - 6
+            if "max_disp" in stat:
+                label = f"{name} Max:{stat['max_disp']:.1f} Min:{stat['min_disp']:.1f} Avg:{stat['avg_disp']:.1f} {unit_sym}"
+                cv2.circle(bgr, (int(stat.get("max_x", sx)), int(stat.get("max_y", sy))), 3, hot_color, -1, cv2.LINE_AA)
+                cv2.circle(bgr, (int(stat.get("min_x", sx)), int(stat.get("min_y", sy))), 3, cold_color, -1, cv2.LINE_AA)
+            else:
+                label = str(name)
+            _draw_label(bgr, label, lx, ly)
+
+    return cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+
+
 class RadiometricRecorder:
-    """Writes simultaneous MP4 visual video and radiometric float32 RAW frame archive."""
+    """Writes simultaneous clean MP4, ROI-annotated MP4, and radiometric float32 RAW frame archive."""
 
     def __init__(self, out_dir: str, cam_name: str, width: int, height: int, fps: int = 20):
         self.out_dir = out_dir
@@ -28,6 +135,7 @@ class RadiometricRecorder:
         ts = datetime.now().strftime("%Y%m%d_%H%M%S_%f")[:-3]
         safe_name = "".join(c if c.isalnum() or c in "_-" else "_" for c in cam_name)
         self.mp4_path = os.path.join(out_dir, f"{safe_name}_{ts}.mp4")
+        self.roi_mp4_path = os.path.join(out_dir, f"{safe_name}_{ts}_roi.mp4")
         self.raw_path = os.path.join(out_dir, f"{safe_name}_{ts}.aoraw")
         self.width = max(1, int(width))
         self.height = max(1, int(height))
@@ -40,16 +148,26 @@ class RadiometricRecorder:
         if not self._vw.isOpened():
             self._vw.release()
             self._vw = None
+        self._roi_vw = cv2.VideoWriter(self.roi_mp4_path, fourcc, float(self.fps), (self.width, self.height))
+        if not self._roi_vw.isOpened():
+            self._roi_vw.release()
+            self._roi_vw = None
         self._raw_f = open(self.raw_path, "wb")
         # Header: magic(8s), width(I), height(I), fps(I)
         self._raw_f.write(struct.pack("<8sIII", RAW_MAGIC, self.width, self.height, self.fps))
 
-    def write_frame(self, temp_c: np.ndarray, rgb: np.ndarray) -> None:
+    def write_frame(self, temp_c: np.ndarray, rgb: np.ndarray, roi_rgb: Optional[np.ndarray] = None) -> None:
         if self._vw is not None and self._vw.isOpened():
             bgr = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR)
             if bgr.shape[1] != self.width or bgr.shape[0] != self.height:
                 bgr = cv2.resize(bgr, (self.width, self.height))
             self._vw.write(bgr)
+        if self._roi_vw is not None and self._roi_vw.isOpened():
+            src = roi_rgb if roi_rgb is not None else rgb
+            rbgr = cv2.cvtColor(src, cv2.COLOR_RGB2BGR)
+            if rbgr.shape[1] != self.width or rbgr.shape[0] != self.height:
+                rbgr = cv2.resize(rbgr, (self.width, self.height))
+            self._roi_vw.write(rbgr)
         if self._raw_f is not None:
             t_rel = time.time() - self.start_time
             f32 = np.ascontiguousarray(temp_c, dtype=np.float32)
@@ -60,15 +178,18 @@ class RadiometricRecorder:
             self._raw_f.write(f32.tobytes())
         self.frame_count += 1
 
-    def close(self) -> Tuple[str, str]:
+    def close(self) -> Tuple[str, str, str]:
         if self._vw is not None:
             self._vw.release()
             self._vw = None
+        if self._roi_vw is not None:
+            self._roi_vw.release()
+            self._roi_vw = None
         if self._raw_f is not None:
             self._raw_f.flush()
             self._raw_f.close()
             self._raw_f = None
-        return self.mp4_path, self.raw_path
+        return self.mp4_path, self.raw_path, self.roi_mp4_path
 
 
 class RadiometricPlayer:
@@ -192,16 +313,23 @@ def save_radiometric_snapshot(
     temp_c: np.ndarray,
     rgb: np.ndarray,
     metadata: Dict[str, Any],
-) -> Tuple[str, str]:
-    """Saves both visual .jpg and radiometric .aot (.npz) snapshot."""
+    roi_rgb: Optional[np.ndarray] = None,
+) -> Tuple[str, str, Optional[str]]:
+    """Saves clean visual .jpg, optional ROI-annotated _roi.jpg, and radiometric .aot (.npz) snapshot."""
     os.makedirs(out_dir, exist_ok=True)
     ts = datetime.now().strftime("%Y%m%d_%H%M%S_%f")[:-3]
     safe = "".join(c if c.isalnum() or c in "_-" else "_" for c in cam_name)
     jpg_path = os.path.join(out_dir, f"{safe}_{ts}.jpg")
+    roi_jpg_path: Optional[str] = None
     aot_path = os.path.join(out_dir, f"{safe}_{ts}.aot")
 
     bgr = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR)
     cv2.imwrite(jpg_path, bgr, [int(cv2.IMWRITE_JPEG_QUALITY), 95])
+
+    if roi_rgb is not None:
+        roi_jpg_path = os.path.join(out_dir, f"{safe}_{ts}_roi.jpg")
+        rbgr = cv2.cvtColor(roi_rgb, cv2.COLOR_RGB2BGR)
+        cv2.imwrite(roi_jpg_path, rbgr, [int(cv2.IMWRITE_JPEG_QUALITY), 95])
 
     with open(aot_path, "wb") as f:
         np.savez_compressed(
@@ -210,7 +338,7 @@ def save_radiometric_snapshot(
             rgb=rgb.astype(np.uint8),
             meta=np.array([json.dumps(metadata)], dtype=object),
         )
-    return jpg_path, aot_path
+    return jpg_path, aot_path, roi_jpg_path
 
 
 def load_radiometric_snapshot(path: str) -> Tuple[bool, Dict[str, Any]]:
@@ -357,7 +485,7 @@ th, td {{ padding:10px 12px; border-bottom:1px solid #1E2C4A; text-align:left; }
 th {{ color:#00E5FF; background:#0F172A; }}
 </style></head><body>
 <div class='card'>
-  <h1>PYROSENS INFRAVIEW — THERMAL INSPECTION REPORT</h1>
+  <h1>THERMCAM STUDIO — THERMAL INSPECTION REPORT</h1>
   <div class='meta'>Camera: <b>{html.escape(cam_name)}</b> ({html.escape(model)} • {html.escape(ip)}) &nbsp;|&nbsp; Emissivity: {emissivity:.2f} &nbsp;|&nbsp; Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}</div>
   <div class='kpis'>
     <div class='kpi'><div class='lbl'>Frame Max</div><div class='val' style='color:#EF4444'>{frame_max_disp:.1f} {html.escape(unit_sym)}</div></div>

@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
-import PyrosensVision 1.0
+import ThermCamVision 1.0
 import ".."
 
 Rectangle {
@@ -297,7 +297,7 @@ Rectangle {
                     visible: Boolean(camInfo.isDemo)
                     Layout.preferredWidth: 122
                     Layout.preferredHeight: 24
-                    model: ["Laser Melt Pool", "PCB Hotspots", "Furnace Ladle", "Rotary Kiln"]
+                    model: ["Steel Mill (Live)", "PCB Hotspots", "Furnace Ladle", "Rotary Kiln"]
                     currentIndex: camInfo.demoScene !== undefined ? camInfo.demoScene : 0
                     onActivated: if (typeof cameraBridge !== "undefined") cameraBridge.setDemoScene(camId, currentIndex)
                 }
