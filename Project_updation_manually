@@ -9,3 +9,9 @@
 008. Extracted factory temperature range definitions from AODefaultTempRanges.xml (-20..120 C to 400..1700 C).
 009. Inspected legacy SQLite database schema across AOIVData.db for camera, ROI, alarm, IO, visual, and isotherm tables.
 010. Analyzed reference project "Galvo_UI_without_qml" to match its dark industrial UI aesthetic, cards, colors, and typography.
+
+011. Designed standalone Python + PySide6 + Qt Quick (QML) architecture inside workspace folder "Pyrosens_InfraView".
+012. Built main.py with Qt High-DPI PassThrough scale policy for sharp rendering across monitors.
+013. Configured Qt Quick Controls2 "Basic" style globally for predictable custom dark/light widget rendering.
+014. Created branded QSplashScreen startup window (380x230) displaying logo, application title, and SDK initialization status.
+015. Loaded bundled MaterialIcons-Regular.ttf icon font cleanly into QFontDatabase at startup.
