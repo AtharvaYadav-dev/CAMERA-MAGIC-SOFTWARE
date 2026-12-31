@@ -15,3 +15,9 @@
 013. Configured Qt Quick Controls2 "Basic" style globally for predictable custom dark/light widget rendering.
 014. Created branded QSplashScreen startup window (380x230) displaying logo, application title, and SDK initialization status.
 015. Loaded bundled MaterialIcons-Regular.ttf icon font cleanly into QFontDatabase at startup.
+
+016. Loaded assets/logo.ico application icon and exposed appLogoUrl cleanly to the QML root context.
+017. Built ThemeManager QObject using ctypes + dwmapi (DwmSetWindowAttribute) to sync Windows titlebar dark/light attributes.
+018. Registered 7 custom Python QQuickPaintedItem types under QML URI "PyrosensVision 1.0".
+019. Exposed core bridges to QML context: cameraBridge, playbackBridge, deviceBridge, notifications, and themeManager.
+020. Implemented graceful shutdown hook on app.aboutToQuit to stop playback, worker threads, recorders, CSV exporters, and SDK handles.
